@@ -1,0 +1,61 @@
+.zinnia .hand-frame {
+  max-width: min(430px, 49dvh);
+}
+.zinnia .hand-tools {
+  gap: 6px;
+}
+#panel.zinnia .hand-tools button {
+  padding: 5px 7px;
+  font-size: 16px;
+}
+.zinnia .z-prompt {
+  line-height: 1.25;
+  min-height: 2.5em;
+}
+#panel.zinnia .hand-point span {
+  left: 85%;
+  bottom: 67%;
+  font-size: 15px;
+  padding: 0 4px;
+}
+#panel.zinnia .hand-point[aria-pressed='true'] span {
+  background: #ffcd48;
+}
+#panel.zinnia .hand-point[data-stage='removed'] span {
+  bottom: 35%;
+  left: 50%;
+  opacity: 0.82;
+}
+#panel.zinnia
+  .hand-point:not(.eligible, :hover, :focus-visible, [aria-pressed='true'], .touched)::before {
+  display: none;
+}
+#panel.zinnia .hand-point[aria-pressed='true']::before {
+  border-style: solid;
+}
+.zinnia .hand-result {
+  display: block;
+}
+.zinnia .hand-result b {
+  font: 700 19px/1.1 var(--pixel);
+}
+.zinnia .hand-result small {
+  margin-top: 3px;
+}
+@media (max-width: 480px) {
+  #panel.zinnia .hand-tools button {
+    padding-inline: 5px;
+    font-size: 15px;
+  }
+  .zinnia .hand-tools {
+    gap: 5px;
+  }
+  #panel.zinnia .hand-tools button .hand-icon {
+    width: 16px;
+  }
+  #panel.zinnia .hand-tools:has(button:nth-child(5)) button {
+    flex-direction: column;
+    gap: 1px;
+    min-width: 40px;
+  }
+}

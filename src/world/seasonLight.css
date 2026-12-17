@@ -1,0 +1,13 @@
+/* The yard background is dynamically chosen by the existing media query.
+ * Only this stationary layer gets the seasonal palette. */
+#scene:is([data-season='Summer'], [data-season='Fall'], [data-season='Winter'])::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: inherit;
+  filter: var(--yard-light);
+}
+#scene canvas {
+  position: relative;
+}

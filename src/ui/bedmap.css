@@ -1,0 +1,717 @@
+.plot-surface {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  margin: 12px auto;
+  background-image:
+    linear-gradient(#ffe3a348 1px, transparent 1px),
+    linear-gradient(90deg, #ffe3a348 1px, transparent 1px);
+  box-shadow:
+    0 0 0 2px #432324,
+    0 0 0 5px #b97544,
+    0 0 0 7px #61361f;
+}
+.plot-surface.raised {
+  box-shadow:
+    0 0 0 2px #442025,
+    0 0 0 6px #f7bf75,
+    0 0 0 8px #723322,
+    0 3px 0 8px #c98648;
+}
+.plot-surface.tall {
+  width: min(100%, 19dvh);
+}
+.plot-surface > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  z-index: -1;
+}
+.plot-surface::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: inherit;
+  box-shadow: inset 2px 3px 5px #37141370;
+}
+.plot-halos {
+  position: absolute;
+  overflow: hidden;
+  inset: 0;
+}
+.plot-halos i {
+  position: absolute;
+  translate: -50% -50%;
+  border-radius: 50%;
+  border: 1px dashed #fef3b8;
+  background: #c1dc4b42;
+}
+.plot-halos i.current {
+  border: 2px solid #ffdf57;
+  background: #ffdc673d;
+}
+#panel .plot-surface .plot-marker {
+  display: block;
+  position: absolute;
+  translate: -50% -50%;
+  min-height: 0;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  border: none;
+  transform: none;
+  border-radius: 50%;
+}
+#panel .plot-surface .plot-marker:is(:hover, :focus-visible, [aria-pressed='true']) {
+  box-shadow:
+    0 0 0 2px #ffdf57,
+    0 0 0 4px #5c2a11;
+  background: #ffda4752;
+}
+.plot-marker canvas {
+  width: 24px;
+  height: 30px;
+  position: absolute;
+  bottom: 65%;
+  left: 0;
+  filter: drop-shadow(0 1px 1px #2c1009);
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+.plot-marker::after {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  background: #ecffc0;
+  box-shadow: 0 0 0 2px #324623;
+}
+.plot-marker b {
+  position: absolute;
+  left: 73%;
+  bottom: 87%;
+  color: #3b281a;
+  white-space: nowrap;
+  font:
+    800 12px/1.1 'Segoe UI',
+    sans-serif;
+  background: #ffdf70;
+  border: 1px solid #653920;
+  border-radius: 4px;
+  padding: 1px 2px;
+  pointer-events: none;
+}
+.plot-marker b.place-left {
+  left: auto;
+  right: 73%;
+}
+.plot-marker[aria-pressed='true'] {
+  z-index: 1;
+}
+.plot-picker {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px;
+  margin: 0 auto 12px;
+}
+.plot-picker .plot-surface {
+  max-width: min(calc(100% - 28px), 348px);
+  margin: 19px auto 9px;
+}
+.plot-picker .plot-surface.tall {
+  max-width: 132px;
+}
+.plot-picker select {
+  width: 100%;
+}
+
+dialog#panel.sowing {
+  width: min(828px, 96vw);
+  max-height: 95dvh;
+  overflow: hidden;
+}
+#panel.sowing[open],
+#panel.sowing section {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+#panel.sowing section {
+  padding: 0;
+}
+#panel.sowing header,
+#panel.sowing footer {
+  flex: none;
+}
+#panel.sowing footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
+  align-items: stretch;
+  margin: 0;
+  padding: 11px 18px 14px;
+  border-top: 2px solid #c28448;
+  background: #ffdfa1;
+}
+.sow-summary {
+  align-self: center;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.sow-summary b {
+  color: #334d2c;
+}
+#sow-limit {
+  flex-basis: 100%;
+}
+#sow-limit.warning {
+  color: #85341d;
+  font-weight: 700;
+}
+#panel.sowing footer:has([data-do='plant-next']) [data-do='confirm-plant']:not(.primary) {
+  --face: #e0ebae;
+  --rim: #678148;
+  --shine: #fdffe1;
+  --shade: #b5c580;
+}
+#panel.sowing footer button {
+  font-size: 18px;
+  padding-inline: 12px;
+}
+#panel.sowing [role='alert']:not(:empty) {
+  padding: 5px 12px;
+  margin: 0;
+}
+.sow-work {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+  scroll-padding: 12px;
+  padding: 16px 20px;
+}
+.sow-layout {
+  display: grid;
+  grid-template-areas: 'map info' 'adjust info';
+  grid-template-columns: minmax(0, 1.28fr) minmax(266px, 1fr);
+  grid-template-rows: max-content 1fr;
+  align-items: start;
+  gap: 12px 20px;
+}
+.sow-plan {
+  grid-area: map;
+}
+.sow-adjust {
+  grid-area: adjust;
+}
+.sow-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.sow-bar small {
+  font-weight: 600;
+}
+.sow-bed {
+  padding: 9px 13px 7px;
+  user-select: none;
+}
+.sow-bed .plot-surface {
+  touch-action: none;
+  cursor: crosshair;
+}
+.sow-bed .plot-surface:focus-visible {
+  outline: 3px solid #186551;
+  outline-offset: 10px;
+}
+.sow-bed .plot-marker {
+  pointer-events: none;
+}
+.sow-pointer {
+  position: absolute;
+  translate: -50% -50%;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #fff1bc;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2px #432420,
+    inset 0 0 0 1px #432420;
+  background: #a7671e66;
+}
+.sow-pointer.blocked {
+  background: #bf352a;
+}
+.sow-pointer::after,
+.sow-pointer::before {
+  position: absolute;
+  content: '';
+  inset: 2px 8px;
+  background: #fff69b;
+}
+.sow-pointer::after {
+  inset: 8px 2px;
+}
+.sow-pointer.blocked {
+  rotate: 45deg;
+}
+#sow-help {
+  text-align: center;
+}
+.sow-layout label {
+  font-size: 14px;
+  margin: 0;
+  gap: 4px;
+  min-width: 0;
+}
+.sow-layout :is(input, select) {
+  width: 100%;
+  font-size: 16px;
+  min-height: 40px;
+  font-weight: 600;
+}
+.sow-layout input:invalid {
+  border-color: #a32f22;
+}
+.sow-xy,
+.sow-gap-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px 0;
+}
+.sow-gap summary {
+  color: #385a27;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 0;
+}
+.sow-gap label {
+  margin-top: 5px;
+}
+.sow-gap-row {
+  grid-template-columns: minmax(0, 1fr) minmax(95px, 1fr) auto;
+  align-items: end;
+}
+.sow-gap small[role='status'] {
+  color: #932f18;
+}
+.sow-info {
+  grid-area: info;
+  background: #f9dfa5;
+  border: 2px solid #cc9358;
+  border-radius: 5px;
+  padding: 12px;
+}
+.sow-space {
+  background: #dcdfaa;
+  color: #354826;
+  border-left: 4px solid #65864b;
+  padding: 7px 11px;
+}
+.sow-space b {
+  font: 700 20px/1.25 var(--pixel);
+}
+.sow-space.warning {
+  color: #792d1b;
+  background: #ffce95;
+  border-color: #b85d31;
+}
+.sow-rule {
+  margin: 6px 0;
+}
+.sow-cutaway {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sow-gauge {
+  position: relative;
+  background: #75432d;
+  border: 2px solid #673521;
+  border-radius: 4px;
+  overflow: hidden;
+  aspect-ratio: 176/108;
+}
+.sow-gauge canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  image-rendering: pixelated;
+}
+.sow-gauge i,
+.sow-depth-value {
+  position: absolute;
+  translate: 0 -50%;
+  line-height: 1;
+  white-space: nowrap;
+}
+.sow-gauge i {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 13px;
+  color: #ffefb9;
+  left: 3%;
+  text-shadow: 1px 1px 1px #371614;
+}
+.sow-gauge i:first-of-type {
+  color: #fff5cf;
+  background: #583622;
+  padding: 2px;
+  left: 2%;
+}
+.sow-depth-value {
+  right: 4%;
+  width: 36%;
+  text-align: center;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-weight: 800;
+  padding: 5px 0;
+  color: #412221;
+  background: #ffdc69;
+  border-radius: 3px;
+  outline: 2px solid #4b291f;
+  box-shadow: 0 3px #48251e99;
+}
+.sow-depth-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: end;
+}
+.sow-depth-controls label,
+.sow-count label {
+  font: 700 20px/1.12 var(--pixel);
+}
+.sow-depth-controls select,
+.sow-count select {
+  font:
+    700 20px/1.15 'Segoe UI',
+    sans-serif;
+  border-color: #46653b;
+  box-shadow: inset 1px 2px #e5eab0;
+  background: #fbffdb;
+  color: #243d22;
+}
+.sow-count {
+  display: grid;
+  grid-template-columns: minmax(144px, 1fr) 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 2px dashed #b57d46;
+}
+#sow-stock {
+  font-weight: 700;
+}
+.sow-temperature {
+  margin-top: 5px;
+}
+.sow-temperature.cold {
+  font-weight: 600;
+  color: #243e63;
+}
+#panel.sowing [data-do='reset-depth'] {
+  min-height: 41px;
+  padding: 6px 8px;
+  border-width: 2px;
+  font:
+    600 14px/1.2 'Segoe UI',
+    sans-serif;
+}
+#panel.sowing [data-do='reset-depth']:disabled {
+  filter: none;
+  opacity: 1;
+  background: #f9eaba;
+  border-color: #c98d58;
+  color: #684322;
+  box-shadow: none;
+  cursor: default;
+}
+#sow-measure {
+  margin-top: 8px;
+}
+.sow-advice {
+  margin-top: 9px;
+  padding: 8px 10px;
+  color: #2c4624;
+  background: #e2e8b5;
+  border-left: 4px solid #65864b;
+}
+.sow-advice.changed {
+  color: #713414;
+  background: #ffe2b3;
+  border-color: #ba6027;
+}
+.sow-advice.blocked {
+  color: #7e261e;
+  background: #ffcfb8;
+  border-color: #ac3927;
+}
+.sow-comparison {
+  font-size: 16px;
+  line-height: 1.15;
+}
+.sow-effect {
+  margin-top: 3px;
+}
+@media (max-width: 740px), (max-height: 570px) {
+  #panel.sowing footer {
+    grid-template-columns: auto minmax(0, 1.15fr) minmax(0, 1fr);
+  }
+  #panel.sowing footer:not(:has([data-do='plant-next'])) {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  #panel.sowing footer .icon {
+    display: none;
+  }
+  .sow-summary {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    font-size: 14px;
+    gap: 1px 4px;
+  }
+  #sow-limit {
+    flex-basis: auto;
+    font-size: 13px;
+  }
+}
+@media (max-width: 675px), (max-height: 570px) {
+  #panel.sowing header {
+    padding: 4px 8px;
+  }
+  #panel.sowing h2 {
+    font-size: 20px;
+    gap: 5px;
+  }
+  #panel.sowing header .icon {
+    width: 26px;
+    height: 26px;
+  }
+  #panel.sowing footer {
+    padding: 8px 10px 11px;
+    gap: 7px;
+    flex-wrap: nowrap;
+  }
+  #panel.sowing footer button {
+    font-size: 17px;
+    padding-inline: 10px;
+    padding-block: 6px 9px;
+    text-wrap: balance;
+  }
+  .sow-work {
+    padding: 10px;
+  }
+  .sow-layout {
+    gap: 10px 14px;
+  }
+  .sow-info {
+    padding: 8px;
+  }
+  .sow-layout small {
+    font-size: 13px;
+    line-height: 1.32;
+  }
+  .sow-cutaway {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(108px, 1fr);
+    gap: 8px;
+    align-items: center;
+  }
+  .sow-gauge {
+    aspect-ratio: 176/108;
+    width: 100%;
+    min-height: 104px;
+  }
+  .sow-depth-value {
+    width: 41%;
+    right: 3%;
+    font-size: 17px;
+    padding: 4px 0;
+  }
+  .sow-gauge i {
+    font-size: 12px;
+  }
+  .sow-depth-controls {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .sow-depth-controls label {
+    font-size: 17px;
+  }
+  .sow-count label {
+    font-size: 16px;
+  }
+  .sow-count {
+    padding-top: 5px;
+    margin-top: 5px;
+    gap: 8px;
+    grid-template-columns: 122px 1fr;
+  }
+  .sow-depth-controls select,
+  .sow-count select {
+    padding: 4px 6px;
+    min-height: 40px;
+  }
+  #panel.sowing [data-do='reset-depth'] {
+    font-size: 13px;
+    min-height: 36px;
+    padding: 4px;
+  }
+  #sow-measure {
+    margin-top: 5px;
+  }
+  .sow-advice {
+    padding: 5px 7px;
+    margin-top: 5px;
+  }
+  .sow-comparison {
+    display: block;
+    font-size: 14px;
+  }
+  .sow-gap-row {
+    gap: 6px;
+  }
+  .sow-gap-row :is(input, select) {
+    padding-inline: 5px;
+  }
+  .sow-xy {
+    margin: 6px 0;
+  }
+}
+@media (max-width: 675px) and (min-height: 500px), (max-width: 449px) {
+  dialog#panel.sowing {
+    width: min(468px, 97vw);
+  }
+  .sow-layout {
+    grid-template-areas: 'map' 'info' 'adjust';
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sow-bed .plot-surface {
+    width: min(100%, 39dvh);
+  }
+  .sow-bed .plot-surface.tall {
+    width: min(100%, 12dvh);
+  }
+  .sow-bed {
+    padding-block: 6px;
+  }
+  .sow-bar h3 {
+    font-size: 19px;
+  }
+  #panel.sowing [data-do='confirm-plant'] {
+    flex: 1;
+  }
+  #panel.sowing [data-do='confirm-plant'] .icon {
+    display: none;
+  }
+}
+@media (max-height: 499px) and (min-width: 450px) and (max-width: 555px) {
+  .sow-comparison {
+    font-size: 13px;
+    letter-spacing: -0.25px;
+  }
+  .sow-layout {
+    grid-template-columns: minmax(0, 1fr) 242px;
+    gap: 10px;
+  }
+  .sow-gap-row {
+    grid-template-columns: minmax(0, 1fr) 92px;
+  }
+  .sow-gap-row button {
+    grid-column: 1/-1;
+  }
+}
+@media (max-height: 499px) and (min-width: 450px) {
+  .sow-bed .plot-surface {
+    width: min(100%, 58dvh);
+  }
+  .sow-bed .plot-surface.tall {
+    width: min(100%, 14.5dvh);
+  }
+}
+@media (max-height: 620px) and (max-width: 449px) {
+  .sow-bed .plot-surface {
+    width: min(100%, 28dvh);
+  }
+  .sow-bed .plot-surface.tall {
+    width: min(100%, 10dvh);
+  }
+  .sow-bed {
+    padding-block: 3px;
+  }
+}
+@media (max-height: 380px), (max-height: 620px) and (max-width: 449px) {
+  .sow-work {
+    padding-block: 6px;
+  }
+  .sow-info {
+    padding: 6px;
+  }
+  #sow-help,
+  #sow-measure {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+}
+@media (max-height: 380px), (max-height: 540px) and (max-width: 449px) {
+  dialog#panel.sowing {
+    max-height: 98dvh;
+  }
+  #panel.sowing footer {
+    padding-block: 5px 8px;
+  }
+  .sow-bar h3 {
+    font-size: 17px;
+  }
+  .sow-bed {
+    padding-block: 2px;
+  }
+  .sow-gauge {
+    min-height: 92px;
+    max-height: 94px;
+  }
+  .sow-depth-controls {
+    gap: 3px;
+  }
+  .sow-depth-controls select,
+  .sow-count select {
+    min-height: 36px;
+    padding-block: 2px;
+  }
+  #panel.sowing [data-do='reset-depth'] {
+    min-height: 32px;
+  }
+  .sow-advice {
+    margin-top: 3px;
+    padding-block: 3px;
+  }
+}
+@media (max-width: 355px) {
+  #panel.sowing h2 .icon {
+    display: none;
+  }
+  #panel.sowing footer button {
+    font-size: 16px;
+    padding-inline: 6px;
+  }
+  .sow-summary {
+    font-size: 13px;
+  }
+}

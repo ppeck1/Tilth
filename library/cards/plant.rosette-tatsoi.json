@@ -1,0 +1,222 @@
+{
+  "version": 2,
+  "id": "plant.rosette-tatsoi",
+  "kind": "plant",
+  "revision": 1,
+  "status": "reference",
+  "name": "Rosette tatsoi",
+  "scientificName": "Brassica rapa subsp. narinosa",
+  "context": {
+    "regions": [],
+    "climate": "timing",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "asian",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": null,
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": null,
+    "light": "sun",
+    "water": null,
+    "propagation": "sow",
+    "pruning": null,
+    "residue": null,
+    "spacingCm": { "min": 15.24, "max": 15.24, "claim": "gap" },
+    "rowSpacingCm": null,
+    "seedSpacingCm": { "min": 15.24, "max": 15.24, "claim": "gap" },
+    "seedsPerSpot": { "min": 3, "max": 3, "claim": "gap" },
+    "seedDepthCm": { "min": 0.635, "max": 0.635, "claim": "sow" },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": { "min": 5.08, "max": 5.08, "claim": "thin" },
+      "keepPerSpot": { "min": 1, "max": 1, "claim": "thin" },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emerge" },
+    "maturity": null,
+    "responses": [
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "pollination"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "pick"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Tatsoi",
+      "source": "packet",
+      "locator": "Product name and variety description",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Open-pollinated",
+      "source": "glossary",
+      "locator": "Open Pollinated and Heirloom",
+      "scope": "Rosette tatsoi · This supplier specifies open pollination unless its packet says hybrid. See the variety listing in the same card."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "packet",
+      "locator": "Product badges above About this variety",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Bok choy, tatsoi and other Brassica rapa forms can cross. Grow several compatible plants together for seed and separate varieties that flower together.",
+      "source": "asian",
+      "locator": "Variety isolation and seed set",
+      "scope": "Brassica rapa. Crossing and seed set vary with the parents and timing."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Check the lowest pods first. Harvest stalks as those pods turn brown and crisp, before they split and scatter seed.",
+      "source": "asian",
+      "locator": "Seed maturity and harvest",
+      "scope": "Brassica rapa. Crossing and seed set vary with the parents and timing."
+    },
+    {
+      "id": "chart",
+      "topic": "pollination",
+      "text": "Insects carry pollen between flowering plants. Turnips of the same species can also cross with Asian greens.",
+      "source": "seed-chart",
+      "locator": "Turnip row · Brassica rapa and Asian greens",
+      "scope": "Brassica rapa. Crossing and seed set vary with the parents and timing."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "The leaves spread out in a rosette. Each dark green blade looks like the bowl of a spoon.",
+      "source": "packet",
+      "locator": "About this variety and Harvesting",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Cover the seeds with ¼ inch of soil.",
+      "source": "packet",
+      "locator": "Plant specs · Seed depth and Growing guide",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "timing",
+      "topic": "climate",
+      "text": "For spring sowing, wait until after the average last frost and look for soil at or above 60°F.",
+      "source": "packet",
+      "locator": "Sow outdoors",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Sow 3 seeds together every 6 inches. Keep that distance between the plants you leave.",
+      "source": "packet",
+      "locator": "Plant specs · Plant spacing and Thinning",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At 2 inches tall, thin the group to one plant.",
+      "source": "packet",
+      "locator": "Growing guide · Thinning",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a site in full sun.",
+      "source": "packet",
+      "locator": "Plant specs · Sun exposure",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "emerge",
+      "topic": "growth",
+      "text": "The packet estimates 5–10 days until seedlings emerge.",
+      "source": "packet",
+      "locator": "Plant specs · Days to emerge",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "Take outside leaves individually or cut the whole rosette at the base when full size.",
+      "source": "packet",
+      "locator": "Growing guide · Harvesting and Plant specs",
+      "scope": "Rosette tatsoi · Supplier’s description of this variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing, soil suitability and seed viability. The packet gives no separate timing for root emergence."
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "Rosette Tatsoi Bok Choy Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/rosette-tatsoi-bok-choy-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "glossary",
+      "kind": "packet",
+      "title": "Common Gardening Terms",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/blogs/learn/garden-glossary",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "asian",
+      "kind": "seed-library",
+      "title": "Asian Greens and Turnip",
+      "publisher": "Seed Savers Connect",
+      "url": "https://www.seedsavers.org.au/2025/07/31/brassica-rapa/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "seed-chart",
+      "kind": "seed-library",
+      "title": "Crop-Specific Seed Saving Guide",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://www.wetcc.edu/wp-content/uploads/2026/06/Crop-specific-seed-saving-guide.pdf",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

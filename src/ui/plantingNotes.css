@@ -1,0 +1,29 @@
+.depth-caption {
+  display: block;
+  text-transform: none;
+  letter-spacing: normal;
+  color: #5e3826;
+  line-height: 1.5;
+}
+.depth-caption b {
+  font:
+    700 17px 'Segoe UI',
+    sans-serif;
+  color: #2f542f;
+}
+.planting-context {
+  border-top: 2px dashed #b57d46;
+  padding-top: 8px;
+  margin-top: 10px;
+}
+.planting-context a {
+  float: right;
+  color: #325736;
+  font-weight: 600;
+}
+.planting-context small + small {
+  margin-top: 4px;
+}
+.planting-frost {
+  color: #7d2e22;
+}

@@ -1,0 +1,287 @@
+dialog#panel.hands {
+  width: min(570px, 95vw);
+}
+#panel.hands section {
+  padding: 14px 21px 17px;
+}
+.hand-frame {
+  position: relative;
+  width: calc(100% - 10px);
+  margin: 13px auto 14px;
+  touch-action: none;
+  cursor: crosshair;
+  isolation: isolate;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  box-shadow:
+    0 0 0 3px #fff4cf,
+    0 0 0 5px #b57d38,
+    0 0 0 8px #4f3226;
+  border-radius: 3px;
+  background: #6e9468;
+}
+.hand-frame.working {
+  cursor: none;
+}
+.hand-art,
+.hand-trail,
+.hand-art > svg,
+.hand-art > .whole-plant {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+.hand-trail,
+.hand-tip {
+  z-index: 2;
+}
+.hand-trail polyline {
+  fill: none;
+  stroke: #fff7b9;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  filter: drop-shadow(0 1px #643720);
+}
+.hand-direction {
+  fill: none;
+  stroke: #432718;
+  stroke-width: 3px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hand-direction path + path {
+  stroke: #fffbaf;
+  stroke-width: 1.4px;
+}
+.hand-frame.caught .hand-direction path + path {
+  stroke: #8bffb7;
+}
+.hand-frame.working[data-motion='till'] .hand-direction {
+  opacity: 0.2;
+}
+.hand-keys:not(:empty) {
+  position: absolute;
+  z-index: 3;
+  bottom: 5px;
+  left: 50%;
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100% - 10px);
+  background: #fff5c7;
+  border: 2px solid #543229;
+  padding: 3px 8px;
+  border-radius: 5px;
+  text-align: center;
+  line-height: 1.15;
+  font-size: 15px;
+  pointer-events: none;
+}
+.hand-icon {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  pointer-events: none;
+}
+.hand-tip {
+  position: absolute;
+  pointer-events: none;
+  display: none;
+  transform: translate(-25%, -50%);
+  filter: drop-shadow(1px 2px #482a2460);
+}
+.hand-tip .hand-icon {
+  width: 36px;
+  height: 36px;
+}
+.hand-frame.working .hand-tip {
+  display: block;
+}
+.hand-frame.working.caught .hand-tip {
+  filter: drop-shadow(0 0 4px white) drop-shadow(0 1px 2px #05543f);
+}
+.hand-frame[data-motion='cut'] .hand-icon {
+  rotate: 90deg;
+  transform-origin: 25% 50%;
+}
+.hand-frame:not([data-tool='snips']) .hand-tip {
+  transform: translate(-50%, -35%);
+}
+#panel .hand-point {
+  display: block;
+  position: absolute;
+  min-height: 0;
+  aspect-ratio: 1;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  border-radius: 50%;
+  cursor: inherit;
+  color: #442716;
+}
+#panel .hand-point::before {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  border-radius: 50%;
+  border: 2px dashed #fff6bc;
+  box-shadow:
+    0 0 0 1.5px #62391dce,
+    inset 0 0 0 1px #402e2088;
+}
+#panel
+  .hand-frame:is([data-motion='till'], [data-motion='cut'], [data-motion='pull'])
+  .hand-point:not(:focus-visible, .armed)::before {
+  display: none;
+}
+#panel .hand-point:is(:hover, :focus-visible, .armed)::before {
+  border: 2px solid white;
+  box-shadow: 0 0 0 3px #215559;
+  outline: 2px solid #fece57;
+  outline-offset: 3px;
+}
+#panel .hand-point.touched::before {
+  background: #fff3a08c;
+  border: 2px solid #fff4bd;
+  box-shadow: 0 0 0 2px #9d491f;
+}
+#panel .hand-point:focus-visible {
+  outline: none;
+}
+#panel .bugs .hand-point:not(:hover, :focus-visible, :first-of-type, .touched)::before {
+  display: none;
+}
+#panel .hand-point span {
+  position: absolute;
+  bottom: calc(100% - 4px);
+  left: 50%;
+  translate: -50% 0;
+  white-space: nowrap;
+  padding: 1px 5px;
+  background: #fff4ca;
+  color: #452a23;
+  font: 700 16px var(--pixel);
+  border-radius: 4px;
+  border: 2px solid #543229;
+  pointer-events: none;
+}
+#panel .hand-point.touched span {
+  background: #f8b865;
+}
+.hand-caption,
+.hand-hint,
+.hand-tools,
+.hand-result {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.hand-caption {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 15px;
+}
+.hand-caption small {
+  color: #745139;
+}
+.hand-hint {
+  line-height: 1.25;
+  font-size: 16px;
+  margin-block: 12px;
+}
+.hand-hint .hand-icon {
+  width: 30px;
+  height: 30px;
+}
+.hand-tools {
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 10px auto;
+}
+#panel .hand-tools button {
+  flex: auto;
+  font-size: 17px;
+  gap: 4px;
+  padding: 5px 9px;
+}
+#panel .hand-tools button[aria-pressed='true'] {
+  background: #265c4a;
+  color: #fffcd7;
+  box-shadow: inset 0 0 0 2px #508368;
+  border-color: #173c30;
+  text-shadow: none;
+}
+.hand-result {
+  min-height: 48px;
+  background: #eeedc3;
+  border: 1px solid #a9b16a;
+  line-height: 1.25;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.hand-result[data-warning] {
+  background: #ffe2b0;
+  border-color: #b87540;
+}
+.hands footer {
+  margin-top: 12px;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+.hands footer small {
+  max-width: 72%;
+  color: #6b482c;
+}
+#panel.hands footer button {
+  flex: none;
+  white-space: nowrap;
+}
+#panel.hands footer small {
+  min-width: 0;
+}
+@media (max-width: 490px) {
+  #panel.hands section {
+    padding: 12px 13px;
+  }
+  #panel .hand-tools button {
+    font-size: 16px;
+    padding-inline: 7px;
+  }
+  .hand-caption {
+    gap: 3px;
+  }
+  .hand-frame {
+    margin: 15px auto;
+  }
+  .hand-hint,
+  .hand-result {
+    font-size: 15px;
+  }
+  .hands footer small {
+    font-size: 13px;
+  }
+  .hand-tools .hand-icon {
+    width: 19px;
+    height: 19px;
+  }
+  #panel .hand-point span {
+    font-size: 14px;
+  }
+}
+@media (max-height: 610px) and (min-width: 580px) {
+  .hand-frame {
+    max-width: 53dvh;
+  }
+  .hands footer {
+    margin-top: 7px;
+  }
+}

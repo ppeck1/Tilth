@@ -1,0 +1,100 @@
+{
+  "format": "tilth.garden",
+  "schema": 1,
+  "kind": "personal",
+  "simulation": "1.0.0",
+  "catalog": "1.0.0",
+  "catalogHash": "757e6120d7c6eaed6d04b09d5a4c42c833d9a686e8de51d82ab4a6a6eb598384",
+  "exportedAt": "2026-12-16T15:21:43.737Z",
+  "eventCursor": 3,
+  "garden": {
+    "worldId": "test-world-01",
+    "name": "First Morning",
+    "region": "columbus",
+    "revision": 3,
+    "day": 1,
+    "phase": "morning",
+    "coins": 98,
+    "beds": [
+      {
+        "id": "action-0",
+        "kind": "raised",
+        "x": 1,
+        "y": 1,
+        "rotated": true,
+        "width": 2,
+        "height": 4,
+        "watered": false,
+        "plant": null
+      }
+    ],
+    "orders": [
+      {
+        "id": "action-1",
+        "productId": "cherry-belle-seed",
+        "quantity": 1,
+        "cost": 4,
+        "orderedDay": 1,
+        "dueDay": 2,
+        "status": "pending"
+      },
+      {
+        "id": "action-2",
+        "productId": "italian-roma-bush-start",
+        "quantity": 2,
+        "cost": 28,
+        "orderedDay": 1,
+        "dueDay": 3,
+        "status": "pending"
+      }
+    ],
+    "lots": [],
+    "journal": [
+      {
+        "day": 1,
+        "commandId": "action-0",
+        "type": "build",
+        "text": "Built a raised bed for 120 coins in plot 1.",
+        "bedId": "action-0"
+      },
+      {
+        "day": 1,
+        "commandId": "action-1",
+        "type": "order",
+        "text": "Ordered 1 × Cherry Belle seed for 4 coins. Due March 21.",
+        "productId": "cherry-belle-seed"
+      },
+      {
+        "day": 1,
+        "commandId": "action-2",
+        "type": "order",
+        "text": "Ordered 2 × Italian Roma Bush start for 28 coins. Due March 22.",
+        "productId": "italian-roma-bush-start"
+      }
+    ],
+    "commands": [
+      {
+        "type": "build",
+        "x": 1,
+        "y": 1,
+        "kind": "raised",
+        "rotated": true,
+        "id": "action-0"
+      },
+      {
+        "type": "order",
+        "productId": "cherry-belle-seed",
+        "quantity": 1,
+        "id": "action-1"
+      },
+      {
+        "type": "order",
+        "productId": "italian-roma-bush-start",
+        "quantity": 2,
+        "dueDay": 3,
+        "id": "action-2"
+      }
+    ]
+  },
+  "checksum": "d36687348d4ab94db619418cce243981c08389b97b4b87a808016a09d5017ee7"
+}

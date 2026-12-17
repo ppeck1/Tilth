@@ -1,0 +1,102 @@
+#panel.phone .year-heading {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+#panel.phone .year-heading h3 {
+  margin: 0;
+}
+#panel.phone .year-heading select {
+  width: auto;
+  margin: 0;
+  padding: 7px 11px;
+  font-size: 14px;
+}
+#panel.phone .year-review table {
+  margin: 13px 0 5px;
+  font-size: 14px;
+}
+#panel.phone .year-review :is(th, td) {
+  padding: 6px 4px;
+}
+#panel.phone .year-review tbody th {
+  border-left: 4px solid var(--season);
+  padding-left: 8px;
+}
+.year-Spring {
+  --season: #8faa44;
+}
+.year-Summer {
+  --season: #eeb63e;
+}
+.year-Fall {
+  --season: #c65b2b;
+}
+.year-Winter {
+  --season: #6e98aa;
+}
+#panel.phone .year-review tbody tr {
+  background: none;
+}
+.year-review tfoot {
+  background: #e9eecc;
+  font-weight: 700;
+  border-top: 2px solid #90a573;
+}
+.year-review small {
+  display: block;
+  line-height: 1.35;
+}
+.year-review .year-previous {
+  margin-block: 12px;
+}
+.year-seed {
+  background: #f9eaba;
+  border-left: 4px solid #cd9040;
+  padding: 10px 12px;
+  margin: 14px 0;
+}
+#panel.phone .year-review ul {
+  padding: 0;
+  margin: 4px 0 8px;
+  list-style: none;
+  font-size: 14px;
+}
+.year-seed li {
+  padding-block: 3px;
+}
+#panel.phone .year-seed summary {
+  padding: 0 0 8px;
+  font-size: 14px;
+}
+#panel.phone .year-plot {
+  border-top: 1px dashed #b9bc97;
+  padding-bottom: 10px;
+  margin-top: 10px;
+}
+#panel.phone .year-plot[open] summary {
+  padding-bottom: 8px;
+}
+.year-soil {
+  font-size: 14px;
+  padding: 8px 11px;
+  background: #e2efdc;
+}
+.year-soil small {
+  margin-top: 3px;
+}
+.year-review {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 385px) {
+  #panel.phone .year-review :is(th, td) {
+    padding: 6px 2px;
+    font-size: 12px;
+  }
+  #panel.phone .year-review tbody th {
+    padding-left: 4px;
+  }
+}

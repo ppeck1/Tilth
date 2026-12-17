@@ -1,0 +1,482 @@
+{
+  "version": 2,
+  "id": "plant.cherry-belle",
+  "kind": "plant",
+  "revision": 3,
+  "status": "reference",
+  "name": "Cherry Belle radish",
+  "scientificName": "Raphanus sativus",
+  "context": {
+    "regions": [
+      {
+        "id": "columbus",
+        "claim": "ohio"
+      },
+      {
+        "id": "orlando",
+        "claim": "florida"
+      }
+    ],
+    "climate": "season",
+    "soil": {
+      "textures": [
+        {
+          "id": "sand",
+          "claim": "sand"
+        },
+        {
+          "id": "clay",
+          "claim": "clay"
+        }
+      ],
+      "ph": { "min": 6, "max": 7, "claim": "soil" },
+      "drainage": "soil",
+      "fertility": "nitrogen",
+      "organicMatter": "compost"
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "roots",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": "heritage",
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": "annual",
+    "light": "light",
+    "water": "moisture",
+    "propagation": "seed",
+    "pruning": null,
+    "residue": "residue",
+    "spacingCm": { "min": 5.08, "max": 5.08, "claim": "spacing" },
+    "rowSpacingCm": { "min": 30.48, "max": 30.48, "claim": "spacing" },
+    "seedSpacingCm": { "min": 2.54, "max": 2.54, "claim": "spacing" },
+    "seedsPerSpot": null,
+    "seedDepthCm": { "min": 1.27, "max": 1.27, "claim": "seed" },
+    "seedbed": {
+      "seedQuality": "quality",
+      "moisture": "air",
+      "directSowSoilF": {
+        "value": 40,
+        "comparison": "above",
+        "claim": "seed"
+      },
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": { "min": 2.54, "max": 2.54, "claim": "thin" },
+      "keepPerSpot": null,
+      "method": "snip"
+    },
+    "successionDays": { "min": 7, "max": 14, "claim": "succession" },
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emergence" },
+    "maturity": {
+      "min": 24,
+      "max": 24,
+      "claim": "harvest",
+      "from": "sowing"
+    },
+    "responses": [
+      { "stage": "germination", "factor": "water", "claim": "air" },
+      { "stage": "sowing", "factor": "roots", "claim": "roots" },
+      { "stage": "emergence", "factor": "water", "claim": "crust" },
+      { "stage": "vegetative", "factor": "crowding", "claim": "crowding" },
+      { "stage": "vegetative", "factor": "nutrition", "claim": "nitrogen" },
+      { "stage": "vegetative", "factor": "mulch", "claim": "mulch" },
+      { "stage": "vegetative", "factor": "water", "claim": "moisture" },
+      { "stage": "vegetative", "factor": "heat", "claim": "heat" },
+      { "stage": "harvest", "factor": "quality", "claim": "overdue" },
+      { "stage": "postharvest", "factor": "residue", "claim": "residue" }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Round radish",
+      "source": "radish",
+      "locator": "Product name and variety description",
+      "scope": "Cherry Belle radish · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Open-pollinated",
+      "source": "glossary",
+      "locator": "Open Pollinated and Heirloom",
+      "scope": "Cherry Belle radish · This supplier specifies open pollination unless its packet says hybrid. See the variety listing in the same card."
+    },
+    {
+      "id": "heritage",
+      "topic": "identification",
+      "text": "Heirloom",
+      "source": "radish",
+      "locator": "About this variety",
+      "scope": "Cherry Belle radish · Supplier’s description of this variety."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "radish",
+      "locator": "Product badges above About this variety",
+      "scope": "Cherry Belle radish · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Radishes rely on insects moving pollen between plants. Leave several radishes of the same variety to flower together for seed.",
+      "source": "seed-chart",
+      "locator": "Radish row and key",
+      "scope": "Garden radish. Seed quality and crossing vary by planting."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Wait for the pods to become brown and brittle. That happens well after the usual root harvest.",
+      "source": "radish-seed",
+      "locator": "Assessing seed maturity",
+      "scope": "Garden radish. Seed quality and crossing vary by planting."
+    },
+    {
+      "id": "root",
+      "topic": "identification",
+      "text": "A small, round radish with red skin and crisp white flesh.",
+      "source": "radish",
+      "locator": "About Cherry Belle Radish Seeds and Plant specs",
+      "scope": "Cherry Belle seed packet"
+    },
+    {
+      "id": "leaves",
+      "topic": "observation",
+      "text": "Look for two fleshy, B-shaped seed leaves. The next leaves can be toothed and a little hairy.",
+      "source": "umrad",
+      "locator": "Planting, seedling description",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "annual",
+      "topic": "growth",
+      "text": "This radish grows as an annual.",
+      "source": "radish",
+      "locator": "Plant specs, life cycle",
+      "scope": "Cherry Belle seed packet"
+    },
+    {
+      "id": "light",
+      "topic": "light",
+      "text": "Choose full sun or partial shade.",
+      "source": "radish",
+      "locator": "Plant specs, sun exposure",
+      "scope": "Cherry Belle seed packet"
+    },
+    {
+      "id": "season",
+      "topic": "climate",
+      "text": "Radishes do best in cool weather and can tolerate cold.",
+      "source": "umrad",
+      "locator": "Quick facts",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "ohio",
+      "topic": "region",
+      "text": "In central Ohio, the spring planting table starts radishes around April 1. Aim to harvest before summer heat.",
+      "source": "ohio",
+      "locator": "Table 1, Radish and succession planting examples",
+      "scope": "Central Ohio, typical season for radishes"
+    },
+    {
+      "id": "florida",
+      "topic": "region",
+      "text": "In central Florida the suggested planting window runs from September through March.",
+      "source": "fl",
+      "locator": "Page 8, Radish row, Central column",
+      "scope": "Central Florida, radishes"
+    },
+    {
+      "id": "soil",
+      "topic": "soil",
+      "text": "Choose loose soil that drains well. A pH of 6 to 7 suits garden radishes.",
+      "source": "umrad",
+      "locator": "Soil testing and fertilizer",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "nitrogen",
+      "topic": "soil",
+      "text": "A flush of available nitrogen from fresh manure can cause branching roots.",
+      "source": "umrad",
+      "locator": "Soil testing and fertilizer",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "compost",
+      "topic": "soil",
+      "text": "Compost can improve the planting bed.",
+      "source": "umrad",
+      "locator": "Soil testing and fertilizer",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "sand",
+      "topic": "water",
+      "text": "Sandy beds may need water more than once a week. Check beneath the surface first.",
+      "source": "umrad",
+      "locator": "Watering",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "clay",
+      "topic": "water",
+      "text": "The same amount of water may wet a shallower layer in heavy clay than in sand. Check how deep the moisture reaches.",
+      "source": "umrad",
+      "locator": "Watering",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "moisture",
+      "topic": "water",
+      "text": "Dry conditions can leave tough roots. Swings in moisture can split them.",
+      "source": "umrad",
+      "locator": "Watering and Disorders",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "seed",
+      "topic": "propagation",
+      "text": "Sow directly in soil warmer than 40°F, half an inch deep. Moving seedlings can disturb their roots.",
+      "source": "radish",
+      "locator": "Planting details, Seed Depth, Direct Sow and Start Indoors",
+      "scope": "Cherry Belle seed packet"
+    },
+    {
+      "id": "spacing",
+      "topic": "spacing",
+      "text": "Sow an inch apart in rows 12 inches apart. Leave 2 inches between plants after thinning.",
+      "source": "radish",
+      "locator": "Planting details, Seed Spacing, Row Spacing and Thinning",
+      "scope": "Cherry Belle seed packet"
+    },
+    {
+      "id": "crowding",
+      "topic": "impact",
+      "text": "When plants stand too close together, roots may fail to swell enough to harvest.",
+      "source": "umrad",
+      "locator": "Disorders",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "emergence",
+      "topic": "growth",
+      "text": "Watch for seedlings about 5 to 10 days after sowing.",
+      "source": "radish",
+      "locator": "Plant specs, Days to emerge",
+      "scope": "Cherry Belle seed packet"
+    },
+    {
+      "id": "harvest",
+      "topic": "harvest",
+      "text": "The packet estimates about 24 days from sowing. Check roots before they grow wider than 1½ inches.",
+      "source": "radish",
+      "locator": "Plant specs, Days to maturity and Growing & Harvesting",
+      "scope": "Cherry Belle seed packet"
+    },
+    {
+      "id": "timing",
+      "topic": "interaction",
+      "text": "Early radishes can occupy the space between tomato rows while the tomatoes are small. Timing the radish harvest makes room for the later crop.",
+      "source": "ohio",
+      "locator": "Companion cropping examples",
+      "scope": "Intercropping example for early radishes and tomato rows"
+    },
+    {
+      "id": "residue",
+      "topic": "residue",
+      "text": "As plant remains decay, soil organisms can release nitrogen or tie it up for a while. The balance depends in part on the carbon and nitrogen in the material.",
+      "source": "residues",
+      "locator": "Discussion of carbon-to-nitrogen ratios and decomposition",
+      "scope": "General decomposition process, no crop-specific nutrient credit"
+    },
+    {
+      "id": "quality",
+      "topic": "germination",
+      "text": "Older seed may lose vigor or fail to germinate. A seed lot’s age alone cannot predict how many seedlings will come up.",
+      "source": "osuseed",
+      "locator": "Germination, factors affecting germination, seed age",
+      "scope": "General seed physiology. Viability of this packet is unknown."
+    },
+    {
+      "id": "air",
+      "topic": "water",
+      "text": "Seeds need moisture, oxygen and a suitable temperature. The first tiny root can grow underground before you see a shoot.",
+      "source": "osuseed",
+      "locator": "Germination, first two paragraphs",
+      "scope": "General seed physiology. The moisture needed at this depth has not been measured."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At 1 inch tall, thin to 2 inches apart.",
+      "source": "radish",
+      "locator": "Planting details, Thinning",
+      "scope": "Cherry Belle Radish Seeds packet"
+    },
+    {
+      "id": "snip",
+      "topic": "thinning",
+      "text": "Cut surplus seedlings at soil level with small scissors. This leaves the roots of nearby keepers undisturbed.",
+      "source": "snipping",
+      "locator": "Thinning tips, step 3 and photo caption",
+      "scope": "Vegetable seedlings in general, Florida guidance"
+    },
+    {
+      "id": "succession",
+      "topic": "propagation",
+      "text": "For successive harvests, sow another short row every 1 to 2 weeks through late spring while conditions are cool. Check your local window first.",
+      "source": "radish",
+      "locator": "Direct Sow, Successive Sowings",
+      "scope": "Cherry Belle packet. Local summer heat can end the spring window sooner."
+    },
+    {
+      "id": "crust",
+      "topic": "water",
+      "text": "After heavy rain or too much watering, look for a hard surface crust. It can make it difficult for shoots to break through.",
+      "source": "umrad",
+      "locator": "Planting, step 5",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "roots",
+      "topic": "soil",
+      "text": "Loosen the upper 6 inches of soil before sowing small garden radishes so roots have room to develop.",
+      "source": "umrad",
+      "locator": "Planting, step 1",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "heat",
+      "topic": "climate",
+      "text": "Summer heat can trigger flowering and leave woody or sharply flavored roots.",
+      "source": "umrad",
+      "locator": "Introduction, growing in cooler conditions",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "overdue",
+      "topic": "harvest",
+      "text": "Pull a root when it is large enough to use. Waiting too long can leave fibrous, strong-tasting radishes.",
+      "source": "umrad",
+      "locator": "Harvesting, garden radishes",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    },
+    {
+      "id": "mulch",
+      "topic": "water",
+      "text": "Organic mulch around plants can hold moisture and suppress weeds, reducing the need to disturb nearby soil.",
+      "source": "umrad",
+      "locator": "Controlling weeds",
+      "scope": "Garden radishes, Minnesota extension guidance"
+    }
+  ],
+  "links": [
+    {
+      "relation": "intercrop",
+      "target": "plant.italian-roma-bush",
+      "claim": "timing"
+    }
+  ],
+  "trials": [],
+  "unknowns": [
+    "Seed viability and field emergence rate for this lot.",
+    "Nutrients left after harvest and the effect of exact spacing on yield.",
+    "The packet uses 5 to 10 days for both emergence and germination. It gives no separate timing for the first root underground.",
+    "The packet specifies distance between seeds and final plants. It gives no group count for a multi-seed hole."
+  ],
+  "sources": [
+    {
+      "id": "glossary",
+      "kind": "packet",
+      "title": "Common Gardening Terms",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/blogs/learn/garden-glossary",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "seed-chart",
+      "kind": "seed-library",
+      "title": "Crop-Specific Seed Saving Guide",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://www.wetcc.edu/wp-content/uploads/2026/06/Crop-specific-seed-saving-guide.pdf",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "radish-seed",
+      "kind": "seed-library",
+      "title": "Growing Guide · Radish",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://seedsavers.org/grow-radish/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "radish",
+      "kind": "packet",
+      "title": "Cherry Belle Radish Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/cherry-belle-radish-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "umrad",
+      "kind": "extension",
+      "title": "Growing radishes in home gardens",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "ohio",
+      "kind": "extension",
+      "title": "Planning for the Garden",
+      "publisher": "Ohio State University Extension",
+      "url": "https://wayne.osu.edu/sites/wayne/files/imce/Program_Pages/ANR/Garden/Planning%20and%20Planting%20%20the%20Garden.pdf",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "fl",
+      "kind": "extension",
+      "title": "Florida Vegetable Gardening Guide",
+      "publisher": "University of Florida IFAS Extension",
+      "url": "https://ask.ifas.ufl.edu/publication/VH021/pdf#page=8",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "residues",
+      "kind": "extension",
+      "title": "Soil organic matter in cropping systems",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-organic-matter-in-cropping-systems",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "osuseed",
+      "kind": "extension",
+      "title": "Reproductive plant parts",
+      "publisher": "Oregon State University Extension Service",
+      "url": "https://extension.oregonstate.edu/catalog/em-9900-reproductive-plant-parts",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "snipping",
+      "kind": "extension",
+      "title": "Thinning Vegetable Seedlings",
+      "publisher": "UF/IFAS Extension Escambia County",
+      "url": "https://blogs.ifas.ufl.edu/escambiaco/2014/09/30/thinning-vegetable-seedlings-2/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "id": "pest.replace-me",
+  "kind": "pest",
+  "revision": 1,
+  "status": "draft",
+  "name": "TODO Common name",
+  "scientificName": null,
+  "context": {
+    "regions": [
+      {
+        "id": "replace-me",
+        "claim": "local"
+      }
+    ],
+    "climate": "season",
+    "soil": {
+      "textures": [
+        {
+          "id": "replace-me",
+          "claim": "texture"
+        }
+      ],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "pest": {
+    "feeding": "effect",
+    "naturalEnemies": null,
+    "recheck": null,
+    "prevention": null
+  },
+  "claims": [
+    {
+      "id": "features",
+      "topic": "identification",
+      "text": "TODO Describe observable body features, including life stage.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "position",
+      "topic": "observation",
+      "text": "TODO Where should the player look on an affected plant?",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "alternative",
+      "topic": "lookalike",
+      "text": "TODO Compare a plausible alternative using an observable difference.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "effect",
+      "topic": "impact",
+      "text": "TODO Explain feeding and likely injury under the studied conditions.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "local",
+      "topic": "region",
+      "text": "TODO Give guidance for one supported area. Remove this claim and its context entry if unavailable.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "season",
+      "topic": "climate",
+      "text": "TODO Explain a supported seasonal pattern. Remove this claim and set climate to null if unavailable.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "texture",
+      "topic": "soil",
+      "text": "TODO Explain implications for one supported soil texture. Remove this claim and its context entry if unavailable.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "TODO List a specific gap or use an empty array."
+  ],
+  "sources": [
+    {
+      "id": "guide",
+      "kind": "extension",
+      "title": "TODO Full source title",
+      "publisher": "TODO Publishing institution",
+      "url": "https://replace-me.invalid/page",
+      "accessed": "YYYY-MM-DD"
+    }
+  ]
+}

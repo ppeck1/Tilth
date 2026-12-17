@@ -1,0 +1,226 @@
+{
+  "version": 2,
+  "id": "plant.great-lakes-118",
+  "kind": "plant",
+  "revision": 1,
+  "status": "reference",
+  "name": "Great Lakes 118 lettuce",
+  "scientificName": "Lactuca sativa",
+  "context": {
+    "regions": [],
+    "climate": "bolt",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "lettuce",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": null,
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": null,
+    "light": "sun",
+    "water": null,
+    "propagation": "sow",
+    "pruning": null,
+    "residue": null,
+    "spacingCm": { "min": 20.32, "max": 20.32, "claim": "gap" },
+    "rowSpacingCm": null,
+    "seedSpacingCm": { "min": 20.32, "max": 20.32, "claim": "gap" },
+    "seedsPerSpot": { "min": 3, "max": 3, "claim": "gap" },
+    "seedDepthCm": { "min": 0, "max": 0.3175, "claim": "sow" },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": {
+        "value": 40,
+        "comparison": "at-least",
+        "claim": "timing"
+      },
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": { "min": 1.27, "max": 1.27, "claim": "thin" },
+      "keepPerSpot": { "min": 1, "max": 1, "claim": "thin" },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emerge" },
+    "maturity": null,
+    "responses": [
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "pollination"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "pick"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Crisphead · Iceberg",
+      "source": "packet",
+      "locator": "Product name and variety description",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Open-pollinated",
+      "source": "glossary",
+      "locator": "Open Pollinated and Heirloom",
+      "scope": "Great Lakes 118 lettuce · This supplier specifies open pollination unless its packet says hybrid. See the variety listing in the same card."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "packet",
+      "locator": "Product badges above About this variety",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Lettuce mostly self-pollinates. Crosses are uncommon but possible, so separate flowering varieties if saving seed.",
+      "source": "seed-chart",
+      "locator": "Lettuce row and key",
+      "scope": "Garden lettuce, general seed-saving guidance."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Leave a plant to bolt and flower. Watch for gray tufts on the spent flowers. Different branches ripen in turn, so check again before wind carries the seed away.",
+      "source": "lettuce",
+      "locator": "Assessing seed maturity",
+      "scope": "Garden lettuce, general seed-saving guidance."
+    },
+    {
+      "id": "bolt",
+      "topic": "climate",
+      "text": "Lettuce grows best in cool weather. Warm conditions can bring on a flowering stalk, a change called bolting.",
+      "source": "lettuce",
+      "locator": "Time of planting",
+      "scope": "Garden lettuce, general seed-saving guidance."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "A firm round head forms as layers of green leaves close around a much paler center.",
+      "source": "packet",
+      "locator": "About this variety and Harvesting",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Sow at the surface or cover with up to ⅛ inch of soil.",
+      "source": "packet",
+      "locator": "Plant specs · Seed depth and Growing guide",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "timing",
+      "topic": "propagation",
+      "text": "Sow in cool weather once soil reaches 40°F. The packet suggests a soil temperature of 60–70°F for best results.",
+      "source": "packet",
+      "locator": "Sow outdoors",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Sow 3 seeds together every 8 inches. Keep that distance between the plants you leave.",
+      "source": "packet",
+      "locator": "Plant specs · Plant spacing and Thinning",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At ½ inch tall, thin the group to one plant.",
+      "source": "packet",
+      "locator": "Growing guide · Thinning",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Full sun or part shade.",
+      "source": "packet",
+      "locator": "Plant specs · Sun exposure",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "emerge",
+      "topic": "growth",
+      "text": "The packet estimates 5–10 days until seedlings emerge.",
+      "source": "packet",
+      "locator": "Plant specs · Days to emerge",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "For repeated picking take outer leaves, leaving at least half the plant. To harvest the whole head, cut at soil level.",
+      "source": "packet",
+      "locator": "Growing guide · Harvesting and Plant specs",
+      "scope": "Great Lakes 118 lettuce · Supplier’s description of this variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing, soil suitability and seed viability. The packet gives no separate timing for root emergence."
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "Great Lakes 118 Crisphead Lettuce Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/great-lakes-118-crisphead-lettuce-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "glossary",
+      "kind": "packet",
+      "title": "Common Gardening Terms",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/blogs/learn/garden-glossary",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "seed-chart",
+      "kind": "seed-library",
+      "title": "Crop-Specific Seed Saving Guide",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://www.wetcc.edu/wp-content/uploads/2026/06/Crop-specific-seed-saving-guide.pdf",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "lettuce",
+      "kind": "seed-library",
+      "title": "Growing Guide · Lettuce",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://seedsavers.org/grow-lettuce/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

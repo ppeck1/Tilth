@@ -1,0 +1,198 @@
+// Keep all writes inside disposable Chrome contexts. Compare the downloaded
+// receipts before and after reading the saved garden in the phone.
+import assert from 'node:assert/strict'
+import { waterByCan } from './watering.mjs'
+import { buffer } from 'node:stream/consumers'
+import { chromium } from 'playwright-core'
+
+const browser = await chromium.launch({ channel: 'chrome', headless: true })
+const failure = Promise.withResolvers()
+async function walk(viewport, touch) {
+  const context = await browser.newContext({ viewport, hasTouch: touch, reducedMotion: 'reduce' })
+  const page = await context.newPage()
+  await page.context().addInitScript(() => localStorage.setItem('tilth:skipNotice', '1'))
+  page.setDefaultTimeout(8000)
+  page.on('pageerror', failure.reject)
+  page.on('response', (r) => {
+    if (r.status() >= 400) failure.reject(new Error(r.status() + ' loading ' + r.url()))
+  })
+  const hud = page.locator('#interface')
+  const panel = page.locator('#panel[open]')
+  const press = (target) => (touch ? target.tap() : target.click())
+  const act = (key) => press(hud.locator('[data-do="' + key + '"]'))
+  const button = (key) => panel.locator('section [data-do="' + key + '"]')
+  const choose = (key) => press(button(key))
+  const field = (name) => panel.locator('[name="' + name + '"]')
+  const see = (text) => panel.getByText(text).first().waitFor()
+  const closed = () => panel.waitFor({ state: 'hidden' })
+  async function exit() {
+    await press(panel.locator('header [data-do=close]'))
+    await closed()
+  }
+  async function refresh(key) {
+    const before = await button(key).elementHandle()
+    await choose(key)
+    await before.waitForElementState('hidden')
+  }
+  async function backup() {
+    await act('menu')
+    const [download] = await Promise.all([page.waitForEvent('download'), choose('download')])
+    const data = await buffer(await download.createReadStream())
+    await exit()
+    return JSON.parse(data).garden
+  }
+  async function shot(name) {
+    if (process.env.TILTH_SCREENSHOTS)
+      await page.screenshot({ path: '.local/v7-' + name + '-' + viewport.width + '.png' })
+  }
+  async function sow(x, count, depth, part) {
+    const summary = panel.locator('.tend-stock:not([open]) summary')
+    if (await summary.isVisible()) await press(summary)
+    await choose('plant0')
+    await field('xIn').fill(String(x))
+    await field('yIn').fill('12')
+    await field('depthIn').selectOption(String(depth))
+    await field('count').selectOption(String(count))
+    await field('plantWhen').selectOption(part)
+    await choose('confirm-plant')
+    await button('log-plot').waitFor()
+  }
+  async function note(text) {
+    await choose('plot-note')
+    assert.equal(await field('plotNote').getAttribute('maxlength'), '240')
+    assert.ok(await button('save-note').isDisabled())
+    await field('plotNote').fill(text)
+    await refresh('save-note')
+    await panel.locator('.plot-log > summary').waitFor()
+  }
+  async function readNote(text) {
+    await press(panel.locator('.plot-log > summary'))
+    assert.ok((await panel.locator('.plot-log').innerText()).includes(text))
+    assert.equal(await panel.locator('em[data-garden-note]').count(), 0)
+  }
+  const observation = 'West row <em data-garden-note>looks pale</em> & shaded.'
+  await page.goto('http://127.0.0.1:5176/')
+  await act('new')
+  await page.getByLabel('Garden name').fill('Garden Memory')
+  await page.getByLabel('Home region').selectOption('orlando')
+  await page.locator('.season-settings summary').click()
+  await page.locator('[name=seasonRules]').selectOption('classic')
+  await choose('begin')
+  await closed()
+  await act('yard-plan')
+  await press(panel.getByRole('button', { name: 'Place bed' }))
+  await choose('free')
+  await sow(12, 2, 0.5, 'morning')
+  await sow(18, 1, 1, 'evening')
+  await see('Log plot · 3')
+  await refresh('log-plot')
+  assert.ok(await button('log-plot').isDisabled())
+  await press(panel.locator('.plot-log > summary'))
+  await see('Logged 3 plants.')
+  await shot('whole-plot')
+  await note(observation)
+  await readNote(observation)
+  await sow(32, 1, 0.5, 'midday')
+  await see('Log plot · 1')
+  await field('waterWhen').selectOption('evening')
+  await waterByCan(page)
+  await refresh('log-plot')
+  assert.ok(await button('log-plot').isDisabled())
+  await press(panel.locator('.plant-extra summary'))
+  await choose('history')
+  assert.equal(await button('log-plot').count(), 0)
+  await readNote(observation)
+  await choose('phone-calendar')
+  assert.equal(await panel.locator('.phone-notes li.inspect').count(), 0)
+  assert.equal(await panel.locator('.phone-notes li.logPlot').count(), 3)
+  assert.ok((await panel.innerText()).includes(observation))
+  assert.equal(await panel.locator('em[data-garden-note]').count(), 0)
+  await exit()
+
+  await act('beds')
+  await press(panel.getByRole('button', { name: 'Place bed' }))
+  await see('Plot 2 ·')
+  await sow(36, 1, 0.5, 'morning')
+  await exit()
+  const saved = await backup()
+  const inspections = saved.journal.filter((e) => e.type === 'inspect')
+  assert.equal(inspections.length, 4)
+  assert.equal(new Set(inspections.map((e) => e.plantingId)).size, 4)
+  assert.equal(new Set(inspections.map((e) => e.commandId)).size, 2)
+  assert.ok(inspections.every((e) => e.bedId === saved.beds[0].id))
+  assert.equal(saved.commands.filter((c) => c.type === 'logPlot').length, 3)
+  assert.equal(saved.day, 1)
+
+  await page.reload()
+  await act('resume')
+  await closed()
+  await act('phone')
+  await choose('phone-plots')
+  assert.equal(await button('log-plot').count(), 0)
+  await readNote(observation)
+  await choose('compare-sowings')
+  const compare = panel.locator('.memory-page')
+  await compare.waitFor()
+  const rows = panel.locator('.memory-filters [role=status]')
+  assert.equal(await field('memoryA').locator('option').count(), 4)
+  await field('memoryA').selectOption('3')
+  await field('memoryB').selectOption('2')
+  await see('2 seeds')
+  await see('6 in')
+  assert.match(await compare.innerText(), /morning/i)
+  assert.match(await compare.innerText(), /evening/i)
+  assert.match(await compare.innerText(), /½ in/)
+  assert.match(await compare.innerText(), /1 in/)
+  assert.ok(await panel.locator('.phone-content').evaluate((el) => el.scrollWidth <= el.clientWidth + 1))
+  await shot('compare')
+  await press(panel.locator('.memory-filters > summary'))
+  await field('memoryPlot').selectOption('1')
+  assert.equal(await rows.innerText(), '3 of 4 match')
+  await field('memorySeason').selectOption('Spring · Y1')
+  await field('memoryCrop').selectOption('Cherry Belle')
+  await field('memoryOutcome').selectOption('Growing')
+  await field('memorySearch').fill('West shaded')
+  assert.equal(await rows.innerText(), '2 of 4 match')
+  await shot('search')
+  await field('memorySearch').fill('pineapple')
+  assert.equal(await rows.innerText(), '0 of 4 match')
+  assert.equal(await field('memoryA').inputValue(), '3')
+  assert.equal(await field('memoryB').inputValue(), '2')
+  await choose('memory-reset')
+  assert.equal(await rows.innerText(), '4 of 4 match')
+  await press(panel.locator('.memory-filters > summary'))
+  await press(compare.locator('summary').filter({ hasText: 'Care' }))
+  await see(/By hand · evening/)
+  assert.doesNotMatch(await compare.innerText(), /\d+(?:\.\d+)? mm\b|N points|growth days/)
+  await press(compare.locator('summary').filter({ hasText: 'Notes' }))
+  assert.ok((await compare.innerText()).includes(observation))
+  assert.equal(await panel.locator('em[data-garden-note]').count(), 0)
+  await field('memoryA').selectOption('0')
+  await choose('memory-view-A')
+  assert.equal(await panel.locator('[data-bed]').inputValue(), '1')
+  assert.equal(await button('log-plot').count(), 0)
+  await choose('compare-sowings')
+  await choose('memory-back')
+  assert.equal(await panel.locator('[data-bed]').inputValue(), '1')
+  await exit()
+  assert.deepEqual(await backup(), saved)
+  await context.close()
+  console.log('Garden Memory walkthrough passed at ' + viewport.width + ' px')
+}
+
+try {
+  await Promise.race([
+    (async () => {
+      await walk({ width: 1280, height: 800 }, false)
+      await walk({ width: 390, height: 844 }, true)
+    })(),
+    failure.promise,
+  ])
+} catch (error) {
+  for (const context of browser.contexts())
+    for (const page of context.pages())
+      console.error((await page.locator('body').innerText()).slice(-1200))
+  throw error
+} finally {
+  await browser.close()
+}

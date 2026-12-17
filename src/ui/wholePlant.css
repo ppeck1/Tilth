@@ -1,0 +1,91 @@
+.whole-plant {
+  display: block;
+  width: min(calc(100% - 12px), 396px);
+  height: auto;
+  flex: none;
+  align-self: center;
+  margin: 6px auto 12px;
+  border: 3px solid #fff4cf;
+  border-radius: 4px;
+  box-shadow:
+    0 0 0 2px #b57d38,
+    0 0 0 5px #4f3226;
+  image-rendering: pixelated;
+}
+.lens-view > .whole-plant {
+  width: min(47%, 300px);
+}
+.z-key {
+  width: min(100%, 396px);
+  margin: 18px auto;
+}
+.z-key figcaption {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-transform: capitalize;
+  text-align: center;
+  font-size: 14px;
+}
+.field-head.leaf-detail[data-scout] {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #cfa36a;
+}
+.field .leaf-detail[data-scout] canvas {
+  grid-row: span 2;
+  width: 164px;
+  margin: 0 3px;
+  border-color: #fff7dc;
+  box-shadow:
+    0 0 0 2px #ac7539,
+    0 0 0 4px #513329;
+}
+.leaf-detail[data-scout] .sighting {
+  font-weight: 650;
+  color: #394821;
+}
+.leaf-detail[data-scout] .inline {
+  align-self: start;
+  gap: 6px;
+  flex-wrap: nowrap;
+  container-type: inline-size;
+}
+#panel .leaf-detail[data-scout] button {
+  padding-inline: 8px;
+  font-size: 15px;
+  gap: 4px;
+}
+@media (max-width: 570px) {
+  .field-head.leaf-detail[data-scout] {
+    gap: 12px;
+  }
+  .field .leaf-detail[data-scout] canvas {
+    width: clamp(92px, 28vw, 132px);
+    grid-row: auto;
+  }
+  .leaf-detail[data-scout] .inline {
+    grid-column: 1 / -1;
+  }
+}
+@container (width < 326px) {
+  .leaf-detail[data-scout] .icon {
+    display: none;
+  }
+}
+@media (max-width: 500px) {
+  .field .lens-view:has(+ [data-scout]) {
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+  .lens-view:has(+ [data-scout]) .harvest-cue {
+    margin: 6px 0;
+  }
+  .field-head.leaf-detail[data-scout] {
+    padding-block: 10px 14px;
+  }
+  .lens-view > .whole-plant {
+    width: min(95%, 264px);
+  }
+}

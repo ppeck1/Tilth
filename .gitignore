@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.garden
+.local/
+.env*
+*.log
+.project/
+.claude/
+.codex/
+References/
+.DS_Store
+Thumbs.db

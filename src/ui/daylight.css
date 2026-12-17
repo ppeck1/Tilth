@@ -1,0 +1,26 @@
+#panel .garden-hour {
+  margin-top: 9px;
+}
+#panel .garden-hour label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(114px, 46%);
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  font: 700 18px/1.1 var(--pixel);
+}
+#panel .garden-hour select {
+  width: 100%;
+  min-height: 38px;
+  padding: 5px 6px;
+  font:
+    600 16px/1.2 'Segoe UI',
+    sans-serif;
+}
+.garden-hour small:not(:empty) {
+  margin-top: 5px;
+  padding: 5px 8px;
+  color: #6f361e;
+  background: #ffdda0;
+  border-left: 3px solid #a65a28;
+}

@@ -1,0 +1,38 @@
+{
+  "name": "tilth",
+  "version": "0.19.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5176 --strictPort",
+    "start": "vite preview --host 127.0.0.1 --port 5176 --strictPort",
+    "test": "node --test tests/*.test.ts",
+    "cards:check": "node tools/check-cards.mjs",
+    "cards:kit": "powershell.exe -NoProfile -File tools/pack-cards.ps1",
+    "build": "npm run cards:check && tsc --noEmit && vite build",
+    "smoke:offline": "node tests/offline.mjs",
+    "smoke": "node tests/browser.mjs && node tests/season.mjs && node tests/equipment.mjs && node tests/timing.mjs && node tests/memory.mjs && node tests/seed-harvest.mjs && node tests/scouting.mjs && node tests/zinnia.mjs && node tests/hands.mjs && node tests/return.mjs && node tests/can.mjs && node tests/guide.mjs && node tests/practice.mjs && node tests/house.mjs && node tests/tray.mjs && node tests/phone.mjs && node tests/computer.mjs && node tests/seasons.mjs && node tests/squash.mjs && node tests/hardening.mjs && node tests/stewardship.mjs && node tests/shortages.mjs && node tests/resilience.mjs",
+    "examples": "node tools/visit-examples.mjs",
+    "trials:flowers": "node tools/flower-trials.mjs",
+    "trials:insects": "node tools/insect-trials.mjs",
+    "format": "prettier --write src tests vite.config.ts index.html",
+    "format:check": "prettier --check src tests vite.config.ts index.html"
+  },
+  "dependencies": {
+    "@fontsource/pixelify-sans": "5.2.5",
+    "@fontsource/vt323": "5.2.5",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ajv": "^8.17.1",
+    "fake-indexeddb": "^6.2.4",
+    "playwright-core": "^1.56.1",
+    "prettier": "3.6.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}

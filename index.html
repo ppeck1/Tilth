@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#294532" />
+    <meta
+      name="description"
+      content="A living garden simulator. Grow a garden at your own pace, saved in this browser."
+    />
+    <title>Tilth: The Garden We Keep</title>
+    <link rel="icon" href="/sprout.svg" />
+    <link rel="preload" href="/yard.png" as="image" media="(min-aspect-ratio: 1/1)" />
+    <link rel="preload" href="/yard-portrait.png" as="image" media="(max-aspect-ratio: 1/1)" />
+  </head>
+  <body>
+    <main id="game" aria-label="Tilth: The Garden We Keep">
+      <div id="scene" aria-hidden="true"></div>
+      <div id="interface"></div>
+      <div id="toast" role="status"></div>
+      <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

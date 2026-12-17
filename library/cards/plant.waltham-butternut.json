@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "id": "plant.waltham-butternut",
+  "kind": "plant",
+  "revision": 1,
+  "status": "reference",
+  "name": "Waltham butternut",
+  "scientificName": "Cucurbita moschata",
+  "context": {
+    "regions": [],
+    "climate": "timing",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "squash",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": null,
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": null,
+    "light": "sun",
+    "water": null,
+    "propagation": "sow",
+    "pruning": null,
+    "residue": null,
+    "spacingCm": null,
+    "rowSpacingCm": null,
+    "seedSpacingCm": null,
+    "seedsPerSpot": { "min": 2, "max": 3, "claim": "gap" },
+    "seedDepthCm": { "min": 1.27, "max": 2.54, "claim": "sow" },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": null,
+      "heightCm": null,
+      "keepPerSpot": { "min": 1, "max": 2, "claim": "thin" },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emerge" },
+    "maturity": null,
+    "responses": [
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "pollination"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "pick"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Winter squash",
+      "source": "packet",
+      "locator": "Product name and variety description",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Open-pollinated",
+      "source": "glossary",
+      "locator": "Open Pollinated and Heirloom",
+      "scope": "Waltham butternut · This supplier specifies open pollination unless its packet says hybrid. See the variety listing in the same card."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "packet",
+      "locator": "Product badges above About this variety",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Bees move pollen from male flowers to separate female flowers. Watch for visits to both kinds of bloom.",
+      "source": "bees",
+      "locator": "Squash flowers and vining crops",
+      "scope": "Typical seed-grown garden squash."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Let summer squash grow far beyond eating size for seed. Look for a hard rind and dry stem. Winter squash usually reaches seed maturity near eating maturity. Seeds can keep maturing after harvest.",
+      "source": "squash",
+      "locator": "Assessing seed maturity and harvesting",
+      "scope": "Typical seed-grown garden squash."
+    },
+    {
+      "id": "cross",
+      "topic": "pollination",
+      "text": "Different varieties of the same squash species can cross. Check the botanical name when keeping a variety separate for seed.",
+      "source": "squash",
+      "locator": "Saving seed and isolation",
+      "scope": "Typical seed-grown garden squash."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "Look for a spreading vine and fruit with a pale tan rind and yellow-orange flesh.",
+      "source": "packet",
+      "locator": "About this variety and Harvesting",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Sow ½–1 inch deep.",
+      "source": "packet",
+      "locator": "Plant specs · Seed depth and Growing guide",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "timing",
+      "topic": "climate",
+      "text": "Direct sow after the last expected frost when soil is 70–85°F.",
+      "source": "packet",
+      "locator": "Sow outdoors",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Sow 2–3 seeds per mound.",
+      "source": "packet",
+      "locator": "Plant specs · Plant spacing and Thinning",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "Keep one or two plants per mound.",
+      "source": "packet",
+      "locator": "Growing guide · Thinning",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a site in full sun.",
+      "source": "packet",
+      "locator": "Plant specs · Sun exposure",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "emerge",
+      "topic": "growth",
+      "text": "The packet estimates 5–10 days until seedlings emerge.",
+      "source": "packet",
+      "locator": "Plant specs · Days to emerge",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "Pick mature squash before frost. Wait until the rind resists a fingernail and leave a short stem attached when cutting.",
+      "source": "packet",
+      "locator": "Growing guide · Harvesting and Plant specs",
+      "scope": "Waltham butternut · Supplier’s description of this variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing, soil suitability and seed viability. The packet gives no separate timing for root emergence.",
+    "The packet’s leaf-size cue for thinning is ambiguous."
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "Waltham Butternut Winter Squash Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/winter-waltham-butternut-winter-squash-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "glossary",
+      "kind": "packet",
+      "title": "Common Gardening Terms",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/blogs/learn/garden-glossary",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "bees",
+      "kind": "extension",
+      "title": "Fruits and vegetables that require pollination",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/pollination/requirements",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "squash",
+      "kind": "seed-library",
+      "title": "Growing Guide · Squash",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://seedsavers.org/grow-squash/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

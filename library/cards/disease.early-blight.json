@@ -1,0 +1,138 @@
+{
+  "version": 2,
+  "id": "disease.early-blight",
+  "kind": "disease",
+  "revision": 2,
+  "status": "reference",
+  "name": "Early blight of tomato",
+  "scientificName": null,
+  "context": {
+    "regions": [],
+    "climate": "wet-leaves",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "disease": {
+    "affectedPart": "position",
+    "consequence": "loss",
+    "recheck": "follow",
+    "prevention": "protect"
+  },
+  "claims": [
+    {
+      "id": "rings",
+      "topic": "identification",
+      "text": "Larger brown spots can show rings like a target, sometimes with yellow tissue around them.",
+      "source": "symptoms",
+      "locator": "Identification, leaves",
+      "scope": "Tomatoes, Minnesota field guide"
+    },
+    {
+      "id": "position",
+      "topic": "observation",
+      "text": "Check older tomato leaves close to the ground for small dark spots. Compare them with any larger, ringed spots nearby.",
+      "source": "symptoms",
+      "locator": "Identification, leaves",
+      "scope": "Tomatoes, Minnesota field guide"
+    },
+    {
+      "id": "septoria",
+      "topic": "lookalike",
+      "text": "Septoria leaf spot is another possibility. Look for small spots with dark edges, pale centers and tiny black dots.",
+      "source": "comparison",
+      "locator": "Septoria leaf spot",
+      "scope": "Tomato leaf comparison"
+    },
+    {
+      "id": "loss",
+      "topic": "impact",
+      "text": "Severely affected leaves can brown and fall away. Exposed tomatoes may suffer sun damage.",
+      "source": "symptoms",
+      "locator": "Quick facts and Identification",
+      "scope": "Tomatoes, Minnesota field guide"
+    },
+    {
+      "id": "wet-leaves",
+      "topic": "climate",
+      "text": "After rain, notice how long lower leaves stay wet. Several tomato leaf problems share this weather context.",
+      "source": "spots",
+      "locator": "What else can you do?",
+      "scope": "General tomato leaf spots, Minnesota gardens"
+    },
+    {
+      "id": "tomato",
+      "topic": "interaction",
+      "text": "Early blight can affect tomatoes, including their leaves, stems and fruit.",
+      "source": "symptoms",
+      "locator": "Identification",
+      "scope": "Tomatoes, Minnesota field guide"
+    },
+    {
+      "id": "follow",
+      "topic": "scouting",
+      "text": "Revisit the same lower leaves. Record whether the spots enlarge, yellowing develops or leaves fall. Keep other causes in mind.",
+      "source": "symptoms",
+      "locator": "Identification, older foliage and leaf changes",
+      "scope": "Tomatoes, Minnesota guidance. Visible change alone cannot confirm a cause."
+    },
+    {
+      "id": "protect",
+      "topic": "prevention",
+      "text": "Keep space between plants for air movement, cover exposed soil with mulch and water the soil at the base of each plant.",
+      "source": "symptoms",
+      "locator": "Cultural controls",
+      "scope": "Tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "residue",
+      "topic": "residue",
+      "text": "In Minnesota the cause of early blight can persist in infected plant debris over winter. A suspected leaf spot leaves the condition of the residue uncertain.",
+      "source": "symptoms",
+      "locator": "Biology, infected plant debris",
+      "scope": "Tomatoes, Minnesota. A practice image gives no evidence of infection."
+    }
+  ],
+  "links": [
+    {
+      "relation": "affects",
+      "target": "plant.italian-roma-bush",
+      "claim": "tomato"
+    }
+  ],
+  "trials": [],
+  "unknowns": [
+    "A visual match alone cannot confirm the cause of a spot.",
+    "Local occurrence, cultivar resistance and any soil texture effect here."
+  ],
+  "sources": [
+    {
+      "id": "symptoms",
+      "kind": "extension",
+      "title": "Early blight in tomato and potato",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "comparison",
+      "kind": "extension",
+      "title": "Tomato leaves with spots",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/tomato/leavesspots.html",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "spots",
+      "kind": "extension",
+      "title": "Tomato leaf spot diseases",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

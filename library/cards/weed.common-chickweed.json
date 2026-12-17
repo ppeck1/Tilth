@@ -1,0 +1,158 @@
+{
+  "version": 2,
+  "id": "weed.common-chickweed",
+  "kind": "weed",
+  "revision": 2,
+  "status": "reference",
+  "name": "Common chickweed",
+  "scientificName": "Stellaria media",
+  "context": {
+    "regions": [],
+    "climate": "conditions",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": "soil",
+      "organicMatter": null
+    }
+  },
+  "weed": {
+    "lifeCycle": "annual",
+    "competition": "competition",
+    "wildlife": "birds",
+    "seedBank": "bank",
+    "recheck": "follow",
+    "prevention": "remove"
+  },
+  "claims": [
+    {
+      "id": "leaves",
+      "topic": "identification",
+      "text": "Look for paired, opposite leaves with smooth surfaces and pointed tips. A single line of hairs runs along one side of the stem.",
+      "source": "chickweed",
+      "locator": "Identification and Life Cycle",
+      "scope": "Common chickweed, California garden guide"
+    },
+    {
+      "id": "flowers",
+      "topic": "observation",
+      "text": "Check for a low mat with little white flowers. Each of the five petals has a deep split that can make it look like two.",
+      "source": "chickweed",
+      "locator": "Identification and Life Cycle",
+      "scope": "Common chickweed, California garden guide"
+    },
+    {
+      "id": "sticky",
+      "topic": "lookalike",
+      "text": "Sticky chickweed often stands taller. Hairs on both leaves and stems give it a grayer appearance.",
+      "source": "chickweed",
+      "locator": "Identification and Life Cycle",
+      "scope": "Common chickweed, California garden guide"
+    },
+    {
+      "id": "annual",
+      "topic": "growth",
+      "text": "This annual often grows during winter in California gardens.",
+      "source": "chickweed",
+      "locator": "Introduction",
+      "scope": "Common chickweed, California garden guide"
+    },
+    {
+      "id": "conditions",
+      "topic": "climate",
+      "text": "Cool, damp periods can favor thick mats. Look again after rain.",
+      "source": "chickweed",
+      "locator": "Impact and Identification and Life Cycle",
+      "scope": "Common chickweed, California garden guide"
+    },
+    {
+      "id": "soil",
+      "topic": "soil",
+      "text": "It grows in many soils, especially those near neutral pH with plenty of nitrogen. A patch cannot replace a soil test.",
+      "source": "chickweed",
+      "locator": "Identification and Life Cycle",
+      "scope": "Common chickweed, California garden guide"
+    },
+    {
+      "id": "competition",
+      "topic": "impact",
+      "text": "Dense chickweed can compete with winter vegetables for room, light and nitrogen.",
+      "source": "chickweed",
+      "locator": "Impact",
+      "scope": "Commercial winter vegetables, California"
+    },
+    {
+      "id": "water-sharing",
+      "topic": "water",
+      "text": "Weeds can compete with vegetables for water. How much they draw depends on the plants and the site.",
+      "source": "vegetables",
+      "locator": "Opening discussion on competition for sunlight, water and nutrients",
+      "scope": "Vegetable gardens in general. No numeric chickweed water use is implied."
+    },
+    {
+      "id": "birds",
+      "topic": "interaction",
+      "text": "Birds feed on the seeds, so the same plant can provide food outside a vegetable row.",
+      "source": "chickweed",
+      "locator": "Introduction",
+      "scope": "Common chickweed, California garden guide"
+    },
+    {
+      "id": "follow",
+      "topic": "scouting",
+      "text": "Look near the soil surface after rain or watering. Check cleared ground again for small chickweed seedlings.",
+      "source": "chickweed",
+      "locator": "Identification and Life Cycle, rain and emergence. Cultural Control, monitoring",
+      "scope": "Common chickweed, California guidance"
+    },
+    {
+      "id": "remove",
+      "topic": "prevention",
+      "text": "Remove small plants before flowering. Pick up the cut or pulled stems too, since they can root again on damp soil.",
+      "source": "chickweed",
+      "locator": "Management and Cultural Control, hand weeding",
+      "scope": "Common chickweed, California guidance"
+    },
+    {
+      "id": "bank",
+      "topic": "growth",
+      "text": "Seeds can remain viable in soil for years. Turning soil may bury some seeds while bringing others close enough to the surface to sprout.",
+      "source": "chickweed",
+      "locator": "Impact, seed bank. Cultural Control, cultivation",
+      "scope": "Common chickweed, California. Persistence in this bed is unknown."
+    },
+    {
+      "id": "mulch",
+      "topic": "prevention",
+      "text": "Mulch can block light and make emergence harder. Check exposed gaps around your crops.",
+      "source": "chickweed",
+      "locator": "Cultural Control, organic mulch",
+      "scope": "California guidance. Suppression varies with cover."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing and abundance in Ohio and Florida.",
+    "How much competition a particular crop experiences at a given distance."
+  ],
+  "sources": [
+    {
+      "id": "vegetables",
+      "kind": "extension",
+      "title": "Weed Management in Vegetable Crops",
+      "publisher": "University of California Statewide IPM Program",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/weed-management-in-vegetable-crops/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "chickweed",
+      "kind": "extension",
+      "title": "Chickweeds",
+      "publisher": "University of California Statewide IPM Program",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/chickweeds/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

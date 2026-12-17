@@ -1,0 +1,758 @@
+{
+  "format": "tilth.garden",
+  "schema": 8,
+  "kind": "personal",
+  "simulation": "8.0.0",
+  "catalog": "1.0.0",
+  "catalogHash": "757e6120d7c6eaed6d04b09d5a4c42c833d9a686e8de51d82ab4a6a6eb598384",
+  "exportedAt": "2026-12-16T19:41:07.432Z",
+  "eventCursor": 39,
+  "garden": {
+    "worldId": "scout",
+    "ecology": true,
+    "memory": true,
+    "living": true,
+    "stock": {
+      "mesh": 1,
+      "soap": 1,
+      "pyrethroid": 1
+    },
+    "samples": [],
+    "purchases": [
+      {
+        "id": "visit.3",
+        "item": "mesh",
+        "cost": 14,
+        "day": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      },
+      {
+        "id": "visit.4",
+        "item": "soap",
+        "cost": 8,
+        "day": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      },
+      {
+        "id": "visit.5",
+        "item": "pyrethroid",
+        "cost": 16,
+        "day": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      }
+    ],
+    "seasonal": true,
+    "seedbeds": true,
+    "trays": [],
+    "layout": "plots",
+    "cuttings": [],
+    "soil": "loam",
+    "name": "Under the leaves",
+    "region": "orlando",
+    "revision": 26,
+    "day": 13,
+    "phase": "morning",
+    "coins": 212,
+    "beds": [
+      {
+        "id": "patch",
+        "kind": "native",
+        "x": 0,
+        "y": 0,
+        "rotated": false,
+        "width": 4,
+        "height": 2,
+        "watered": false,
+        "plant": null,
+        "living": true,
+        "surface": 2.5,
+        "seasonal": true,
+        "seedbed": true,
+        "moisture": 4,
+        "plants": [
+          {
+            "xIn": 12,
+            "yIn": 12,
+            "depthIn": 0.5,
+            "seasonal": true,
+            "id": "crop12",
+            "lotId": "source",
+            "productId": "cherry-belle-seed",
+            "stage": "growing",
+            "plantedDay": 2,
+            "progress": 11,
+            "establishment": "established",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 1,
+            "pauses": 0,
+            "when": "morning",
+            "holeId": "crop12",
+            "seedIndex": 1,
+            "seedCount": 1,
+            "lightDebt": 0,
+            "heldP": 1,
+            "heldK": 0,
+            "creditN": 0,
+            "lastReason": "Growth continued.",
+            "colony": {
+              "aphids": 12,
+              "beetles": 1,
+              "pressure": 0
+            }
+          }
+        ],
+        "fieldDay": 1,
+        "nutrition": {
+          "available": 119,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "phosphorus": {
+          "available": 31,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "potassium": {
+          "available": 56,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "routine": {
+          "mode": "assisted",
+          "when": "morning"
+        }
+      },
+      {
+        "id": "other",
+        "kind": "native",
+        "x": 6,
+        "y": 0,
+        "rotated": false,
+        "width": 4,
+        "height": 2,
+        "watered": false,
+        "plant": null,
+        "living": true,
+        "surface": 2.5,
+        "seasonal": true,
+        "seedbed": true,
+        "moisture": 4,
+        "plants": [
+          {
+            "xIn": 12,
+            "yIn": 12,
+            "depthIn": 0.5,
+            "seasonal": true,
+            "id": "second",
+            "lotId": "source",
+            "productId": "cherry-belle-seed",
+            "stage": "growing",
+            "plantedDay": 2,
+            "progress": 11,
+            "establishment": "established",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 1,
+            "pauses": 0,
+            "when": "morning",
+            "holeId": "second",
+            "seedIndex": 1,
+            "seedCount": 1,
+            "lightDebt": 0,
+            "heldP": 1,
+            "heldK": 0,
+            "creditN": 0,
+            "lastReason": "Growth continued.",
+            "colony": {
+              "aphids": 12,
+              "beetles": 1,
+              "pressure": 0
+            }
+          }
+        ],
+        "fieldDay": 1,
+        "nutrition": {
+          "available": 119,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "phosphorus": {
+          "available": 31,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "potassium": {
+          "available": 56,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "routine": {
+          "mode": "assisted",
+          "when": "morning"
+        }
+      }
+    ],
+    "orders": [],
+    "lots": [
+      {
+        "id": "source",
+        "productId": "cherry-belle-seed",
+        "source": "community",
+        "receivedDay": 1,
+        "remaining": 10
+      }
+    ],
+    "journal": [
+      {
+        "day": 1,
+        "commandId": "patch",
+        "type": "build",
+        "text": "Dug a free in-ground patch in plot 1.",
+        "bedId": "patch"
+      },
+      {
+        "day": 1,
+        "commandId": "other",
+        "type": "build",
+        "text": "Dug a free in-ground patch in plot 2.",
+        "bedId": "other"
+      },
+      {
+        "day": 1,
+        "commandId": "source",
+        "type": "claimSeeds",
+        "text": "Picked up a free Cherry Belle packet at the swap box.",
+        "lotId": "source",
+        "productId": "cherry-belle-seed"
+      },
+      {
+        "day": 1,
+        "commandId": "visit.3",
+        "type": "purchase",
+        "text": "Ordered Insect mesh for 14 coins. Due March 21."
+      },
+      {
+        "day": 1,
+        "commandId": "visit.4",
+        "type": "purchase",
+        "text": "Ordered Insecticidal soap for 8 coins. Due March 21."
+      },
+      {
+        "day": 1,
+        "commandId": "visit.5",
+        "type": "purchase",
+        "text": "Ordered Broad-spectrum spray for 16 coins. Due March 21."
+      },
+      {
+        "day": 2,
+        "commandId": "visit.6",
+        "type": "delivery",
+        "text": "Insect mesh arrived in the shed."
+      },
+      {
+        "day": 2,
+        "commandId": "visit.6",
+        "type": "delivery",
+        "text": "Insecticidal soap arrived in the shed."
+      },
+      {
+        "day": 2,
+        "commandId": "visit.6",
+        "type": "delivery",
+        "text": "Broad-spectrum spray arrived in the shed."
+      },
+      {
+        "day": 2,
+        "commandId": "second",
+        "type": "plant",
+        "text": "Sowed Cherry Belle in plot 2 at 12″ × 12″ · 0.5″ seed depth. · Morning",
+        "bedId": "other",
+        "plantingId": "second",
+        "lotId": "source",
+        "productId": "cherry-belle-seed",
+        "seedIndex": 1,
+        "seedCount": 1,
+        "when": "morning"
+      },
+      {
+        "day": 2,
+        "commandId": "visit.8",
+        "type": "routine",
+        "text": "Plot 2 · Watering · Assisted · Morning.",
+        "bedId": "other"
+      },
+      {
+        "day": 2,
+        "commandId": "crop12",
+        "type": "plant",
+        "text": "Sowed Cherry Belle in plot 1 at 12″ × 12″ · 0.5″ seed depth. · Morning",
+        "bedId": "patch",
+        "plantingId": "crop12",
+        "lotId": "source",
+        "productId": "cherry-belle-seed",
+        "seedIndex": 1,
+        "seedCount": 1,
+        "when": "morning"
+      },
+      {
+        "day": 2,
+        "commandId": "visit.10",
+        "type": "routine",
+        "text": "Plot 1 · Watering · Assisted · Morning.",
+        "bedId": "patch"
+      },
+      {
+        "day": 2,
+        "commandId": "visit.11",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "patch",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 2,
+        "commandId": "visit.11",
+        "type": "water",
+        "text": "Plot 2 · Watered by routine. · Morning",
+        "bedId": "other",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 5,
+        "commandId": "visit.13",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 12″ × 12″ · Germinated below the surface.",
+        "bedId": "patch",
+        "plantingId": "crop12",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "milestone": "germination"
+      },
+      {
+        "day": 5,
+        "commandId": "visit.13",
+        "type": "establish",
+        "text": "Plot 2 · Cherry Belle at 12″ × 12″ · Germinated below the surface.",
+        "bedId": "other",
+        "plantingId": "second",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "milestone": "germination"
+      },
+      {
+        "day": 6,
+        "commandId": "visit.15",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "patch",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 6,
+        "commandId": "visit.15",
+        "type": "water",
+        "text": "Plot 2 · Watered by routine. · Morning",
+        "bedId": "other",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 7,
+        "commandId": "visit.16",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "patch",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 7,
+        "commandId": "visit.16",
+        "type": "water",
+        "text": "Plot 2 · Watered by routine. · Morning",
+        "bedId": "other",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 8,
+        "commandId": "visit.16",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 12″ × 12″ · Emerged above the soil.",
+        "bedId": "patch",
+        "plantingId": "crop12",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "milestone": "emergence"
+      },
+      {
+        "day": 8,
+        "commandId": "visit.16",
+        "type": "growth",
+        "text": "Plot 2 · Cherry Belle at 12″ × 12″ · Emerged above the soil.",
+        "bedId": "other",
+        "plantingId": "second",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "milestone": "emergence"
+      },
+      {
+        "day": 9,
+        "commandId": "visit.18",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "patch",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 9,
+        "commandId": "visit.18",
+        "type": "water",
+        "text": "Plot 2 · Watered by routine. · Morning",
+        "bedId": "other",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 11,
+        "commandId": "visit.20",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "patch",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 11,
+        "commandId": "visit.20",
+        "type": "water",
+        "text": "Plot 2 · Watered by routine. · Morning",
+        "bedId": "other",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 12,
+        "commandId": "visit.20",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 12″ × 12″ · Seedling established. True leaves visible.",
+        "bedId": "patch",
+        "plantingId": "crop12",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "milestone": "establishment"
+      },
+      {
+        "day": 12,
+        "commandId": "visit.20",
+        "type": "establish",
+        "text": "Plot 2 · Cherry Belle at 12″ × 12″ · Seedling established. True leaves visible.",
+        "bedId": "other",
+        "plantingId": "second",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "milestone": "establishment"
+      },
+      {
+        "day": 12,
+        "commandId": "visit.21",
+        "type": "inspect",
+        "text": "Plot 1 · Cherry Belle · 9 aphids · 0 lady beetles.",
+        "bedId": "patch",
+        "plantingId": "crop12",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "scout": {
+          "aphids": 9,
+          "beetles": 0,
+          "curled": false
+        }
+      },
+      {
+        "day": 12,
+        "commandId": "visit.21",
+        "type": "logPlot",
+        "text": "Plot 1 · Logged 1 plant. The surface is drying out.",
+        "bedId": "patch"
+      },
+      {
+        "day": 12,
+        "commandId": "visit.22",
+        "type": "inspect",
+        "text": "Plot 2 · Cherry Belle · 9 aphids · 0 lady beetles.",
+        "bedId": "other",
+        "plantingId": "second",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "scout": {
+          "aphids": 9,
+          "beetles": 0,
+          "curled": false
+        }
+      },
+      {
+        "day": 12,
+        "commandId": "visit.22",
+        "type": "logPlot",
+        "text": "Plot 2 · Logged 1 plant. The surface is drying out.",
+        "bedId": "other"
+      },
+      {
+        "day": 12,
+        "commandId": "visit.23",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "patch",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 12,
+        "commandId": "visit.23",
+        "type": "water",
+        "text": "Plot 2 · Watered by routine. · Morning",
+        "bedId": "other",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 13,
+        "commandId": "visit.24",
+        "type": "inspect",
+        "text": "Plot 1 · Cherry Belle · 12 aphids · 1 lady beetle.",
+        "bedId": "patch",
+        "plantingId": "crop12",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "scout": {
+          "aphids": 12,
+          "beetles": 1,
+          "curled": false
+        }
+      },
+      {
+        "day": 13,
+        "commandId": "visit.24",
+        "type": "logPlot",
+        "text": "Plot 1 · Logged 1 plant. The surface feels damp.",
+        "bedId": "patch"
+      },
+      {
+        "day": 13,
+        "commandId": "visit.25",
+        "type": "inspect",
+        "text": "Plot 2 · Cherry Belle · 12 aphids · 1 lady beetle.",
+        "bedId": "other",
+        "plantingId": "second",
+        "productId": "cherry-belle-seed",
+        "lotId": "source",
+        "scout": {
+          "aphids": 12,
+          "beetles": 1,
+          "curled": false
+        }
+      },
+      {
+        "day": 13,
+        "commandId": "visit.25",
+        "type": "logPlot",
+        "text": "Plot 2 · Logged 1 plant. The surface feels damp.",
+        "bedId": "other"
+      }
+    ],
+    "commands": [
+      {
+        "type": "build",
+        "x": 0,
+        "y": 0,
+        "kind": "native",
+        "rotated": false,
+        "id": "patch"
+      },
+      {
+        "type": "build",
+        "x": 6,
+        "y": 0,
+        "kind": "native",
+        "rotated": false,
+        "id": "other"
+      },
+      {
+        "type": "claimSeeds",
+        "id": "source"
+      },
+      {
+        "type": "purchase",
+        "item": "mesh",
+        "id": "visit.3"
+      },
+      {
+        "type": "purchase",
+        "item": "soap",
+        "id": "visit.4"
+      },
+      {
+        "type": "purchase",
+        "item": "pyrethroid",
+        "id": "visit.5"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.6"
+      },
+      {
+        "type": "plant",
+        "lotId": "source",
+        "bedId": "other",
+        "spot": {
+          "xIn": 12,
+          "yIn": 12,
+          "depthIn": 0.5
+        },
+        "id": "second"
+      },
+      {
+        "type": "routine",
+        "bedId": "other",
+        "routine": {
+          "mode": "assisted"
+        },
+        "id": "visit.8"
+      },
+      {
+        "type": "plant",
+        "lotId": "source",
+        "bedId": "patch",
+        "spot": {
+          "xIn": 12,
+          "yIn": 12,
+          "depthIn": 0.5
+        },
+        "id": "crop12"
+      },
+      {
+        "type": "routine",
+        "bedId": "patch",
+        "routine": {
+          "mode": "assisted"
+        },
+        "id": "visit.10"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.11"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.12"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.13"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.14"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.15"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.16"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.17"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.18"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.19"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.20"
+      },
+      {
+        "type": "logPlot",
+        "bedId": "patch",
+        "id": "visit.21"
+      },
+      {
+        "type": "logPlot",
+        "bedId": "other",
+        "id": "visit.22"
+      },
+      {
+        "type": "endDay",
+        "id": "visit.23"
+      },
+      {
+        "type": "logPlot",
+        "bedId": "patch",
+        "id": "visit.24"
+      },
+      {
+        "type": "logPlot",
+        "bedId": "other",
+        "id": "visit.25"
+      }
+    ]
+  },
+  "checksum": "b3b5b1fb6e18af69e611b1e5460175ef04705c43e96d1faad6ec59ff142a3342"
+}

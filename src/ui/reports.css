@@ -1,0 +1,112 @@
+.soil-reports {
+  margin-block: 8px;
+  min-width: 0;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.soil-reading,
+.pending-report {
+  background: #fffae6;
+  border: 2px solid #8c6945;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-block: 8px;
+  color: #543826;
+}
+.soil-reading.live-reading {
+  border-color: #48745e;
+  background: #e6f4d3;
+  color: #234b3b;
+}
+.soil-reports small {
+  display: block;
+  margin: 3px 0;
+}
+.soil-reports summary {
+  font-weight: bold;
+  cursor: pointer;
+  padding-block: 3px;
+}
+.soil-reports .report-ledger {
+  font-size: 14px;
+  margin: 5px 0 0;
+}
+.mineral-readings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(164px, 100%), 1fr));
+  gap: 2px 12px;
+  margin-block: 7px;
+  font-variant-numeric: tabular-nums;
+}
+.mineral-readings > :is(b, strong) {
+  border-left: 4px solid #34744e;
+  padding-left: 7px;
+}
+.mineral-readings > .available-p {
+  border-color: #bd6a35;
+}
+.mineral-readings > .available-k {
+  border-color: #716490;
+}
+.soil-reading .mineral-caution {
+  border-radius: 5px;
+  padding: 6px 8px;
+  background: #ffedc6;
+  color: #733b17;
+}
+.soil-reports .report-ledger table {
+  width: 100%;
+  max-width: 420px;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin: 4px 0 8px;
+}
+.soil-reports .report-ledger :is(th, td) {
+  text-align: right;
+  white-space: normal;
+  padding: 4px 3px;
+  border-bottom: 1px dotted #9d9566;
+}
+.soil-reports .report-ledger th:first-child {
+  text-align: left;
+  width: 46%;
+  font-weight: 500;
+}
+.tools-of-trade {
+  border-top: 2px dashed #a7804a;
+  margin-top: 12px;
+  padding-top: 10px;
+}
+.tools-of-trade summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 6px 0;
+}
+.shed-stock {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr));
+  gap: 8px;
+}
+.shed-stock button {
+  font-size: 15px;
+}
+.plot-sign {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+.plot-sign + small {
+  margin-top: 3px;
+}
+.soil-advice {
+  border-left: 4px solid #a36539;
+  padding: 0.5rem 0.75rem;
+  background: #fcf0cf;
+  color: #56391f;
+}
+.simulation-ledger > summary {
+  font-size: 0.92em;
+  padding: 0.45rem 0;
+  cursor: pointer;
+}

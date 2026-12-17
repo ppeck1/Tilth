@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "id": "plant.sun-gold",
+  "kind": "plant",
+  "revision": 1,
+  "status": "reference",
+  "name": "Sun Gold cherry tomato",
+  "scientificName": "Solanum lycopersicum",
+  "context": {
+    "regions": [],
+    "climate": "timing",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "tomatoes",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": null,
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": "vine",
+    "light": "sun",
+    "water": null,
+    "propagation": "sow",
+    "pruning": null,
+    "residue": null,
+    "spacingCm": { "min": 60.96, "max": 91.44, "claim": "gap" },
+    "rowSpacingCm": null,
+    "seedSpacingCm": { "min": 60.96, "max": 91.44, "claim": "gap" },
+    "seedsPerSpot": { "min": 3, "max": 3, "claim": "gap" },
+    "seedDepthCm": { "min": 0.3175, "max": 0.3175, "claim": "sow" },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": { "min": 5.08, "max": 5.08, "claim": "thin" },
+      "keepPerSpot": { "min": 1, "max": 1, "claim": "thin" },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emerge" },
+    "maturity": {
+      "min": 57,
+      "max": 57,
+      "claim": "pick",
+      "from": "transplant"
+    },
+    "responses": [
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "pollination"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "pick"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Indeterminate · Pole",
+      "source": "vine",
+      "locator": "Overview and Sun Gold entry",
+      "scope": "Sun Gold, tomato growth habit."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "F1 hybrid",
+      "source": "vine",
+      "locator": "Sun Gold entry",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "packet",
+      "locator": "Product badges above About this variety",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Tomato flowers usually pollinate themselves.",
+      "source": "tomatoes",
+      "locator": "Plant types · Self-pollinating plants",
+      "scope": "Tomatoes generally. Seed traits depend on the parent plants."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Let the fruit ripen fully for seed. Scoop out the seeds and surrounding gel, then clean and dry the seeds.",
+      "source": "tomatoes",
+      "locator": "Saving seeds · Tomatoes",
+      "scope": "Tomatoes generally. Seed traits depend on the parent plants."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "Clusters of small orange tomatoes hang from vigorous vines. A ripe, well-watered fruit can split.",
+      "source": "packet",
+      "locator": "About this variety and Harvesting",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Start indoors 4–6 weeks before transplanting. Cover seed with ⅛ inch of soil.",
+      "source": "packet",
+      "locator": "Plant specs · Seed depth and Growing guide",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "timing",
+      "topic": "climate",
+      "text": "Wait for the danger of frost to pass before moving tender vines outdoors.",
+      "source": "packet",
+      "locator": "Frost sensitivity and Start indoors",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Sow 3 seeds together every 24–36 inches. Keep that distance between the plants you leave.",
+      "source": "packet",
+      "locator": "Plant specs · Plant spacing and Thinning",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At 2 inches tall, thin the group to one plant.",
+      "source": "packet",
+      "locator": "Growing guide · Thinning",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a site in full sun.",
+      "source": "packet",
+      "locator": "Plant specs · Sun exposure",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "emerge",
+      "topic": "growth",
+      "text": "The packet estimates 5–10 days until seedlings emerge.",
+      "source": "packet",
+      "locator": "Plant specs · Days to emerge",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "The packet estimates 57 days after transplanting. To reduce cracking, pick fruit as the color changes and finish ripening it indoors.",
+      "source": "packet",
+      "locator": "Growing guide · Harvesting and Plant specs",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "vine",
+      "topic": "growth",
+      "text": "An indeterminate tomato keeps growing and ripens fruit over an extended period. Give the vine support.",
+      "source": "vine",
+      "locator": "Definition of indeterminate and Sun Gold entry",
+      "scope": "Sun Gold cherry tomato · Supplier’s description of this variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing, soil suitability and seed viability. The packet gives no separate timing for root emergence.",
+    "Which traits seedlings from this hybrid will inherit."
+  ],
+  "sources": [
+    {
+      "id": "vine",
+      "kind": "packet",
+      "title": "Indeterminate Tomato Varieties",
+      "publisher": "Johnny’s Selected Seeds",
+      "url": "https://www.johnnyseeds.com/indeterminate-tomatoes/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "Sun Gold Pole Cherry Tomato Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/sun-gold-cherry-tomato-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "tomatoes",
+      "kind": "extension",
+      "title": "Saving vegetable seeds",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

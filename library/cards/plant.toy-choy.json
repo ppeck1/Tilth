@@ -1,0 +1,215 @@
+{
+  "version": 2,
+  "id": "plant.toy-choy",
+  "kind": "plant",
+  "revision": 1,
+  "status": "reference",
+  "name": "Toy Choy bok choy",
+  "scientificName": "Brassica rapa subsp. chinensis",
+  "context": {
+    "regions": [],
+    "climate": "timing",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "asian",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": null,
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": null,
+    "light": "sun",
+    "water": null,
+    "propagation": "sow",
+    "pruning": null,
+    "residue": null,
+    "spacingCm": { "min": 15.24, "max": 15.24, "claim": "gap" },
+    "rowSpacingCm": null,
+    "seedSpacingCm": { "min": 15.24, "max": 15.24, "claim": "gap" },
+    "seedsPerSpot": { "min": 3, "max": 3, "claim": "gap" },
+    "seedDepthCm": { "min": 0.635, "max": 0.635, "claim": "sow" },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": { "min": 5.08, "max": 5.08, "claim": "thin" },
+      "keepPerSpot": { "min": 1, "max": 1, "claim": "thin" },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emerge" },
+    "maturity": null,
+    "responses": [
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "pollination"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "pick"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Bok choy · Pak choi",
+      "source": "packet",
+      "locator": "Product name and variety description",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Hybrid",
+      "source": "packet",
+      "locator": "Hybrid designation beside the species name",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "packet",
+      "locator": "Product badges above About this variety",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Bok choy, tatsoi and other Brassica rapa forms can cross. Grow several compatible plants together for seed and separate varieties that flower together.",
+      "source": "asian",
+      "locator": "Variety isolation and seed set",
+      "scope": "Brassica rapa. Crossing and seed set vary with the parents and timing."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Check the lowest pods first. Harvest stalks as those pods turn brown and crisp, before they split and scatter seed.",
+      "source": "asian",
+      "locator": "Seed maturity and harvest",
+      "scope": "Brassica rapa. Crossing and seed set vary with the parents and timing."
+    },
+    {
+      "id": "chart",
+      "topic": "pollination",
+      "text": "Insects carry pollen between flowering plants. Turnips of the same species can also cross with Asian greens.",
+      "source": "seed-chart",
+      "locator": "Turnip row · Brassica rapa and Asian greens",
+      "scope": "Brassica rapa. Crossing and seed set vary with the parents and timing."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "This miniature bok choy stands about 5 inches tall. Look for a tight cluster of glossy blades on thick white stalks.",
+      "source": "packet",
+      "locator": "About this variety and Harvesting",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Cover the seeds with ¼ inch of soil.",
+      "source": "packet",
+      "locator": "Plant specs · Seed depth and Growing guide",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "timing",
+      "topic": "climate",
+      "text": "For spring sowing, look for soil at or above 60°F in the weeks before the average last frost.",
+      "source": "packet",
+      "locator": "Sow outdoors",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Sow 3 seeds together every 6 inches. Keep that distance between the plants you leave.",
+      "source": "packet",
+      "locator": "Plant specs · Plant spacing and Thinning",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At 2 inches tall, thin the group to one plant.",
+      "source": "packet",
+      "locator": "Growing guide · Thinning",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a site in full sun.",
+      "source": "packet",
+      "locator": "Plant specs · Sun exposure",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "emerge",
+      "topic": "growth",
+      "text": "The packet estimates 5–10 days until seedlings emerge.",
+      "source": "packet",
+      "locator": "Plant specs · Days to emerge",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "Pick outer leaves as they grow or cut the whole plant at its base once mature.",
+      "source": "packet",
+      "locator": "Growing guide · Harvesting and Plant specs",
+      "scope": "Toy Choy bok choy · Supplier’s description of this variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing, soil suitability and seed viability. The packet gives no separate timing for root emergence.",
+    "Which traits seedlings from this hybrid will inherit."
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "Toy Choy Bok Choy Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/toy-choy-bok-choy-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "asian",
+      "kind": "seed-library",
+      "title": "Asian Greens and Turnip",
+      "publisher": "Seed Savers Connect",
+      "url": "https://www.seedsavers.org.au/2025/07/31/brassica-rapa/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "seed-chart",
+      "kind": "seed-library",
+      "title": "Crop-Specific Seed Saving Guide",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://www.wetcc.edu/wp-content/uploads/2026/06/Crop-specific-seed-saving-guide.pdf",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

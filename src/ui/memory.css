@@ -1,0 +1,208 @@
+.plot-log-bar {
+  margin: 8px 0 12px;
+}
+#panel .plot-log-bar .inline {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 7px;
+}
+#panel .plot-log-bar .inline button {
+  padding-inline: 4px;
+  min-width: 0;
+  font-size: 17px;
+  line-height: 1.15;
+}
+.plot-log-bar .inline button:only-child {
+  grid-column: 1/-1;
+}
+#panel .plot-log summary {
+  padding: 9px 0 0 1px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.plot-log ol {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  font-size: 14px;
+}
+.plot-log li {
+  border-left: 3px solid #d79e53;
+  padding: 4px 8px;
+  margin: 5px 0;
+  background: #fffbe4;
+  overflow-wrap: anywhere;
+}
+.plot-log small {
+  margin-top: 3px;
+}
+#panel.phone .plot-note textarea,
+#panel.plot-note textarea {
+  background: #fffbe4;
+  color: var(--ink);
+  border: 2px solid #995d3c;
+  box-shadow: inset 2px 3px #edc794;
+  font:
+    400 16px/1.45 'Segoe UI',
+    sans-serif;
+  border-radius: 4px;
+  resize: vertical;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+}
+#panel.phone .memory-open {
+  width: 100%;
+  margin-bottom: 14px;
+}
+.memory-grid,
+.memory-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 8px;
+}
+#panel.phone .memory-filters {
+  padding: 0 9px 8px;
+  margin: 10px 0 12px;
+  background: #e4eecb;
+  border-radius: 4px;
+}
+#panel.phone .memory-filters summary {
+  padding-top: 8px;
+}
+.memory-filters[open] summary {
+  margin-bottom: 12px;
+}
+#panel.phone .memory-filters label {
+  font:
+    600 14px/1.2 'Segoe UI',
+    sans-serif;
+  min-width: 0;
+  margin: 4px 0 7px;
+}
+.memory-filters input {
+  border-color: #598260;
+  box-shadow: inset 2px 3px #dbe9c9;
+  background: #f9fff0;
+  color: #254237;
+  font-size: 16px;
+}
+#panel.phone .memory-pickers label {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  align-items: center;
+  font-size: 20px;
+}
+#panel.phone .memory-pickers label:nth-child(2) select {
+  border-color: #897045;
+  box-shadow: inset 2px 3px #f5e2b6;
+  background: #fff7db;
+}
+.memory-pair {
+  gap: 0 3px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.memory-pair > b {
+  grid-column: 1/-1;
+  font-size: 13px;
+  padding: 8px 0 3px;
+}
+.memory-pair > div {
+  padding: 7px 6px;
+  background: #e3efcc;
+  border-radius: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.memory-pair > div:last-child {
+  background: #f8e6bd;
+}
+.memory-pins button {
+  width: 100%;
+  line-height: 1.2;
+}
+.memory-pins {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #fffae0;
+}
+#panel.phone .memory-page details {
+  border-bottom: 1px dashed #b9bc97;
+  padding-bottom: 9px;
+}
+.memory-page summary {
+  font-size: 16px;
+}
+.memory-page small {
+  margin-top: 6px;
+}
+.memory-scout > .memory-pair {
+  margin-top: 10px;
+}
+.memory-scout {
+  scroll-margin-top: 60px;
+}
+.memory-scout [data-scout-column]:only-child {
+  grid-column: 1/-1;
+  background: #e3efcc;
+}
+#panel.phone .memory-scout select {
+  font-size: 14px;
+  padding-inline: 6px;
+}
+.memory-one,
+#panel.phone .memory-scout select {
+  height: 40px;
+  margin-bottom: 6px;
+}
+.memory-one {
+  display: grid;
+  place-content: center;
+}
+.memory-trail {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.memory-trail li {
+  padding: 6px 2px;
+  line-height: 1.35;
+}
+.memory-trail li + li {
+  border-top: 1px dashed #b9bc97;
+}
+.memory-trail b,
+.memory-trail span {
+  display: block;
+}
+.memory-trail strong {
+  color: #234f61;
+}
+.memory-trail .memory-intervention {
+  margin-top: 4px;
+  padding: 3px 4px;
+  border-radius: 4px;
+  background: #fffbee;
+  color: #79401c;
+}
+.memory-trail small {
+  margin-top: 2px;
+}
+.memory-scout details summary {
+  font-size: 14px;
+}
+@media (max-width: 415px) {
+  .plot-log-bar button .icon {
+    display: none;
+  }
+  #panel .plot-log-bar .inline button {
+    font-size: 16px;
+  }
+  .memory-pair > div {
+    padding-inline: 4px;
+  }
+}

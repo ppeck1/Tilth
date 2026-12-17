@@ -1,0 +1,302 @@
+dialog#panel.time-sheet {
+  width: min(625px, 96vw);
+  overflow: hidden;
+}
+#panel.time-sheet[open],
+#panel.time-sheet section {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+#panel.time-sheet section {
+  padding: 0;
+}
+#panel.time-sheet header,
+#panel.time-sheet footer {
+  flex: none;
+}
+#panel.time-sheet [hidden] {
+  display: none;
+}
+.time-scroll {
+  min-height: 0;
+  padding: 14px 18px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scroll-padding: 12px;
+}
+#panel.time-sheet footer {
+  margin: 0;
+  padding: 10px 18px 14px;
+  justify-content: space-between;
+  background: #ffe6a7;
+  border-top: 2px solid #b56c3d;
+}
+#panel.time-sheet section button {
+  font-size: 17px;
+  padding-inline: 11px;
+}
+.time-sheet [role='alert']:not(:empty) {
+  padding: 8px 15px;
+}
+.time-route {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  text-align: center;
+  align-items: center;
+  padding: 9px 2px 21px;
+  color: #263d34;
+  background: #def2eb;
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #63412f;
+  border-radius: 5px;
+}
+.time-route::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, #94d1ed 0%, #abe0ec 30%, #fff4cb 86%, #f9da9f 100%);
+}
+.time-route::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 18px;
+  z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' shape-rendering='crispEdges' width='160' height='9'%3E%3Cpath fill='%238eae50' d='M0 3h8V2h5v1h7v1h6V3h5v1h8v1h11v1h20V5h7V4h5V2h5v1h6v1h7v1h4v1h14V5h12V4h12V3h8V2h4v1h6v6H0z'/%3E%3Cpath fill='%23467541' d='M0 6h14v1h9V6h4V5h6v1h7v1h15V6h4V5h9v1h5v1h8V6h5v1h15V6h4V5h10v1h8v1h12V6h4V5h7v1h14v3H0zM7 4h2V3h1v3H8zm87 1h1V3h1v3h-2z'/%3E%3Cpath fill='%23ffdf60' d='M32 6h2v1h-2zm15 1h1v1h-1zm48 0h2v1h-2zm35-1h2v1h-2zm23-2h1v1h-1z'/%3E%3Cpath fill='%23fff5dc' d='M6 5h1v1H6zm51 1h2v1h-2zm44-1h2v1h-2zm48 2h1v1h-1z'/%3E%3C/svg%3E")
+    center bottom / 320px 18px repeat-x;
+}
+.time-route span {
+  font:
+    700 26px/1 'Segoe UI',
+    sans-serif;
+}
+.time-route b,
+.time-store b {
+  font: 700 23px/1.15 var(--pixel);
+}
+.time-route small:first-child {
+  font-weight: 700;
+}
+.time-choices {
+  display: grid;
+  grid-template-columns: 1.1fr 0.85fr 0.85fr 1fr 1.25fr;
+  gap: 8px;
+  margin: 12px 0 13px;
+}
+#panel.time-sheet .time-choices button {
+  padding-inline: 5px;
+  text-wrap: balance;
+}
+.time-sheet label {
+  margin: 10px 0 4px;
+}
+.time-sheet label.time-date {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 14px;
+  margin: 0 0 10px;
+  align-items: center;
+}
+.time-sheet input[type='date'],
+.time-sheet select {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+}
+.time-guide {
+  color: #654123;
+}
+.time-warning,
+.time-preview {
+  margin: 12px 0;
+  padding: 8px 11px;
+  background: #ffdeb4;
+  border: 1px solid #d28842;
+  border-left: 5px solid #b65734;
+  border-radius: 4px;
+}
+.time-danger {
+  color: #8f341e;
+  font-weight: 600;
+}
+.time-preview {
+  background: #e9efc7;
+  border-color: #749048;
+  color: #2d4120;
+}
+.time-preview small {
+  margin-top: 4px;
+}
+.time-stops {
+  margin-top: 10px;
+  border: 1px solid #b67f44;
+  border-radius: 5px;
+  background: #ffecb5;
+}
+.time-stops summary {
+  cursor: pointer;
+  padding: 10px 12px;
+  font-weight: 600;
+}
+.time-stops > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0 12px 7px;
+  column-gap: 12px;
+}
+.time-stops label {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  margin: 0;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
+.time-stops input {
+  margin: 0;
+  flex: none;
+}
+.time-sky,
+.time-store,
+.time-store span {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.time-sky {
+  margin: 13px 0 12px;
+  padding: 7px 10px;
+  background: #f5dfaa;
+  border-radius: 4px;
+  color: #674022;
+  font-size: 15px;
+  font-weight: 600;
+}
+.time-store {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background: #daeee4;
+  color: #1d4645;
+  padding: 10px 13px;
+  border: 2px solid #6c8972;
+  border-radius: 5px;
+}
+.time-store progress {
+  accent-color: #347480;
+}
+.time-lines {
+  margin-top: 10px;
+  border-block: 1px dashed #a47445;
+  padding: 6px 0;
+}
+.time-lines summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 6px 0;
+}
+.time-lines article {
+  gap: 8px;
+  padding: 7px 0;
+  border: none;
+}
+.time-lines article div {
+  flex: 1;
+}
+.time-lines > small {
+  margin: 5px 0;
+}
+.time-frequency {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 10px;
+}
+.time-deliveries:not(:empty) {
+  padding: 0 2px 12px;
+  font-weight: 600;
+}
+.time-sheet .time-plot {
+  gap: 8px;
+  padding: 10px 0;
+}
+.time-sheet .time-plot > div:first-child {
+  min-width: 120px;
+}
+.time-plot strong {
+  color: #245264;
+}
+.time-plot:last-child {
+  border-bottom: 0;
+  padding-bottom: 5px;
+}
+.time-sheet .inline {
+  margin: 12px 0 4px;
+}
+.time-sheet .journal {
+  font-size: 15px;
+}
+@media (max-width: 580px) {
+  .time-scroll {
+    padding: 10px;
+  }
+  .time-choices {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .time-choices button {
+    grid-column: span 2;
+  }
+  .time-choices button:nth-last-child(-n + 2) {
+    grid-column: span 3;
+  }
+  #panel.time-sheet footer {
+    padding: 8px 10px 12px;
+    gap: 6px;
+    flex-wrap: nowrap;
+  }
+  #panel.time-sheet footer button {
+    padding-inline: 9px;
+  }
+}
+@media (max-width: 440px) {
+  .time-stops > div {
+    grid-template-columns: 1fr;
+  }
+  .time-sky {
+    font-size: 14px;
+    padding-inline: 7px;
+  }
+  .time-route b {
+    font-size: 20px;
+  }
+  .time-route small {
+    font-size: 13px;
+  }
+  .time-sheet label.time-date {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .time-sheet .inline button {
+    flex: auto;
+  }
+}
+@media (max-width: 360px), (max-height: 390px) {
+  #panel.time-sheet :is(footer, .time-plot) .icon {
+    display: none;
+  }
+  #panel.time-sheet section button {
+    font-size: 16px;
+  }
+  #panel.time-sheet header {
+    padding: 5px;
+  }
+  .time-choices {
+    gap: 6px;
+  }
+  .time-frequency {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

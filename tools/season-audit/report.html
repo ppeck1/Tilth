@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Three years in Tilth · v0.19</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f7f4e9;
+      color: #243e32;
+      font:
+        16px/1.52 system-ui,
+        sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    main,
+    header > div {
+      max-width: 1030px;
+      margin: auto;
+      padding: clamp(18px, 5vw, 56px);
+    }
+    header {
+      background: #153d33;
+      color: #f7f4e9;
+      border-bottom: 6px solid #dd994c;
+    }
+    header > div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    header p {
+      margin: 0;
+      color: #d1e5d2;
+    }
+    h1,
+    h2,
+    h3 {
+      font-family: Georgia, serif;
+      font-weight: 400;
+      line-height: 1.12;
+      margin: 0 0 0.35em;
+    }
+    h1 {
+      font-size: clamp(32px, 6vw, 61px);
+    }
+    h2 {
+      font-size: clamp(26px, 4.4vw, 37px);
+      margin-top: 1.35em;
+    }
+    h3 {
+      font-size: 23px;
+    }
+    p {
+      max-width: 74ch;
+    }
+    .eyebrow {
+      display: block;
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.16em;
+      margin-bottom: 13px;
+      color: #f3bd74;
+    }
+    .bed {
+      display: flex;
+      gap: 3px;
+      transform: rotate(-9deg);
+      flex-shrink: 0;
+    }
+    .bed svg {
+      width: 54px;
+      height: 84px;
+    }
+    .bed svg:nth-child(2) {
+      margin-top: 20px;
+    }
+    .stats,
+    nav,
+    .charts {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .stats div {
+      flex: 1;
+      min-width: 160px;
+      border-top: 1px solid #a5b6a2;
+      padding: 13px 0 4px;
+    }
+    .stats strong {
+      display: block;
+      font:
+        40px Georgia,
+        serif;
+    }
+    small,
+    .fine {
+      font-size: 14px;
+      color: #4a6656;
+    }
+    nav {
+      padding: 16px 0;
+      gap: 12px;
+      align-items: end;
+    }
+    label {
+      font-size: 14px;
+      font-weight: 600;
+      min-width: 130px;
+      flex: 1;
+    }
+    select {
+      display: block;
+      padding: 10px 12px;
+      margin-top: 5px;
+      font: inherit;
+      color: inherit;
+      background: #fffef7;
+      border: 1px solid #758974;
+      border-radius: 5px;
+      width: 100%;
+    }
+    .charts article {
+      padding: 20px;
+      flex: 1;
+      min-width: min(235px, 100%);
+      background: #fffdf6;
+      border: 1px solid #d8d8c8;
+      border-radius: 8px;
+    }
+    .mass {
+      border-top: 1px solid #dde2d2;
+      margin: 15px 0 0;
+      padding-top: 12px;
+      font-size: 14px;
+      color: #385e4d;
+    }
+    .mass strong {
+      display: block;
+      font:
+        25px Georgia,
+        serif;
+    }
+    .charts h3 {
+      margin: 0 0 15px;
+    }
+    .alert {
+      color: #944116;
+      font-weight: 600;
+    }
+    .subtitle {
+      max-width: 64ch;
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .bar span {
+      min-width: 30px;
+    }
+    .track {
+      background: #f1efe4;
+      flex: 1;
+      height: 12px;
+    }
+    .track b {
+      display: block;
+      background: #aa6138;
+      height: 100%;
+    }
+    .current .track b {
+      background: #267351;
+    }
+    .bar em {
+      min-width: 32px;
+      font-style: normal;
+      text-align: right;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th,
+    td {
+      text-align: right;
+      padding: 10px 8px;
+      border-bottom: 1px solid #d4d9ca;
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+      padding-left: 0;
+    }
+    td:last-child,
+    th:last-child {
+      font-weight: 600;
+      color: #1f674c;
+    }
+    table th {
+      font-size: 14px;
+    }
+    td small {
+      display: block;
+    }
+    tr {
+      break-inside: avoid;
+    }
+    aside {
+      border-left: 4px solid #c06b35;
+      padding: 6px 18px;
+      margin: 24px 0;
+      background: #eeeada;
+    }
+    a {
+      color: #185f47;
+      text-underline-offset: 3px;
+    }
+    @media (max-width: 620px) {
+      .bed {
+        display: none;
+      }
+      .stats {
+        gap: 10px;
+      }
+      .stats div {
+        min-width: 110px;
+      }
+      .stats strong {
+        font-size: 28px;
+      }
+      td,
+      th {
+        padding: 8px 4px;
+        font-size: 13px;
+      }
+      nav {
+        display: block;
+      }
+      label {
+        display: block;
+        margin-bottom: 10px;
+      }
+    }
+    @media print {
+      header,
+      header p,
+      .eyebrow {
+        background: none;
+        color: #193628;
+      }
+      .bed {
+        display: none;
+      }
+      main,
+      header > div {
+        padding: 10px;
+      }
+      body {
+        font-size: 12px;
+      }
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+      article,
+      aside,
+      nav {
+        break-inside: avoid;
+      }
+      * {
+        print-color-adjust: exact;
+      }
+    }
+
+    .chart-key {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      font-size: 14px;
+    }
+    .chart-key b::before {
+      content: '';
+      display: inline-block;
+      width: 0.75em;
+      height: 0.75em;
+      background: #aa6138;
+      margin-right: 6px;
+    }
+    .chart-key b + b::before {
+      background: #267351;
+    }
+    .stats strong {
+      font-variant-numeric: tabular-nums;
+    }
+    .scroll {
+      overflow-x: auto;
+    }
+    .compare small {
+      display: block;
+      color: #805131;
+    }
+    details {
+      margin: 22px 0;
+      padding: 14px 18px;
+      background: #fbfaf1;
+      border: 1px solid #bcc6b6;
+      border-radius: 7px;
+    }
+    summary {
+      cursor: pointer;
+      color: #205942;
+      font-weight: 650;
+    }
+    th {
+      font-size: 14px;
+    }
+    .legend {
+      margin: 0 0 10px;
+    }
+    @media (max-width: 620px) {
+      small,
+      td small {
+        font-size: 12px;
+      }
+      .compact th,
+      .compact td {
+        padding-inline: 2px;
+        font-size: 12px;
+      }
+      details {
+        padding: 10px;
+      }
+      .compact td:first-child {
+        max-width: 90px;
+      }
+      .compact th {
+        overflow-wrap: anywhere;
+      }
+    }
+    @media print {
+      details > * {
+        display: block;
+      }
+      .scroll {
+        overflow: visible;
+      }
+    }
+  </style>
+  <header>
+    <div>
+      <div>
+        <span class="eyebrow">Tilth · The Garden We Keep</span>
+        <h1>Three years in the garden</h1>
+        <p>v0.18 and v0.19 · March 20, 2026 to March 20, 2029</p>
+      </div>
+      <div class="bed" aria-hidden="true">
+        <svg viewBox="0 0 54 84">
+          <defs>
+            <g id="root">
+              <path
+                fill="#a0c678"
+                d="M24 35Q-12 18 8 9Q23 5 24 35M27 31Q16 0 33 2Q44 2 27 31M28 36Q45 3 51 18Q55 30 28 36"
+              />
+              <path fill="#ef8066" d="M25 31Q52 31 42 53L27 71L12 54Q-1 33 25 31" />
+              <path fill="#f7ecce" d="M16 58L36 59L26 80Z" />
+            </g>
+          </defs>
+          <use href="#root" /></svg
+        ><svg viewBox="0 0 54 84"><use href="#root" /></svg
+        ><svg viewBox="0 0 54 84"><use href="#root" /></svg>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="stats" id="stats"></div>
+    <h2>How much came back in year three?</h2>
+    <p id="finding"></p>
+    <nav aria-label="Trial filters">
+      <label
+        >Region<select id="place">
+          <option value="">Both regions</option>
+          <option value="columbus">Columbus, OH</option>
+          <option value="orlando">Orlando, FL</option>
+        </select></label
+      >
+      <label
+        >Soil care<select id="care">
+          <option value="no-feed">No added nutrients</option>
+          <option value="leaves">Compost at pale leaves</option>
+          <option value="rescue">Compost at first empty pool</option>
+        </select></label
+      >
+      <label
+        >Annual harvest<select id="crop">
+          <option value="roots">Cherry Belle roots</option>
+          <option value="fruit">Roma fruit</option>
+          <option value="blooms">Zinnias reaching bloom</option>
+        </select></label
+      >
+    </nav>
+    <section aria-live="polite">
+      <div class="chart-key legend"><b>v0.18</b><b>v0.19</b><span>Same planting dates</span></div>
+      <div class="charts" id="annual"></div>
+      <p class="fine" id="denom"></p>
+      <p class="fine">
+        Potential weights changed from 8–14 to 8–22 g per radish and from 50–70 to 70–170 g per Roma
+        fruit. Shortages, temperature and uneven moisture can reduce the picked weight. Woody roots and
+        soft fruit yield fewer usable grams.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Three-year result</th>
+            <th>v0.18</th>
+            <th>v0.19</th>
+          </tr>
+        </thead>
+        <tbody id="outcomes"></tbody>
+      </table>
+    </section>
+    <details>
+      <summary>Planting and harvest calendar</summary>
+      <p class="fine">
+        The first and last dates refer to the first pick from each productive plant, or the first open
+        flower. Dates do not include failed plants. A dash means none reached that milestone. The paired
+        columns show median elapsed days in each version.
+      </p>
+      <div class="scroll">
+        <table class="compact">
+          <thead>
+            <tr>
+              <th>Garden and sowing</th>
+              <th>v0.18 days</th>
+              <th>v0.19 days</th>
+              <th>v0.19 window</th>
+            </tr>
+          </thead>
+          <tbody id="calendar"></tbody>
+        </table>
+      </div>
+    </details>
+    <h2>What did an empty planting cost?</h2>
+    <p>
+      Both versions pay one coin per 4 g of usable radish or 10 g of usable tomato before rounding and
+      discounts. Higher revenue can come from larger simulated fruit even when fewer fruit ripen.
+    </p>
+    <p>
+      A small root still goes in the basket. An empty hole contributes zero grams. Compare the weight of a
+      successful pick with the return on every hole planted, including failures. Both versions record
+      usable weight after simulated trimming.
+    </p>
+    <div class="scroll">
+      <table class="compact compare">
+        <thead>
+          <tr>
+            <th>Radish year</th>
+            <th>Empty holes</th>
+            <th>Mean g per root</th>
+            <th>Mean g per hole</th>
+            <th>Median g per hole</th>
+          </tr>
+        </thead>
+        <tbody id="yield"></tbody>
+      </table>
+    </div>
+    <p class="fine">
+      Green values show v0.19. The smaller brown values underneath show v0.18. All weights in the table
+      are usable grams. A dash means there were no roots to weigh.
+    </p>
+    <details>
+      <summary>Radish grades and recovery by year</summary>
+      <p class="fine">
+        Each picked root appears in one grade. “Both” means small and woody. Grade counts do not include
+        lost plants.
+      </p>
+      <div class="scroll">
+        <table class="compact compare">
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>No defect</th>
+              <th>Small</th>
+              <th>Woody</th>
+              <th>Both</th>
+            </tr>
+          </thead>
+          <tbody id="grades"></tbody>
+        </table>
+      </div>
+      <p id="recovery"></p>
+    </details>
+    <h2>When did compost help?</h2>
+    <p>
+      The gardener either withheld amendments, acted on a pale-leaf message, or used the optional game
+      ledger to catch the first empty nutrient pool. A batch had to finish before another could begin. The
+      live sensor reads temperature and moisture.
+    </p>
+    <div class="scroll">
+      <table class="compact compare">
+        <thead>
+          <tr>
+            <th>Soil care</th>
+            <th>Year 3 roots</th>
+            <th>Usable kg</th>
+            <th>Visits</th>
+            <th>Zero days</th>
+          </tr>
+        </thead>
+        <tbody id="soil"></tbody>
+      </table>
+    </div>
+    <p class="fine" id="soil-note"></p>
+    <h2>Which warnings interrupted play?</h2>
+    <p>
+      A visit starts on the morning the script checks its plots and requests time. A zero-day stop returns
+      to that same morning. The script then chooses a single night to proceed. Grouping alerts can change
+      visit frequency and the time of the next harvest.
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Selected soil care</th>
+          <th>v0.18</th>
+          <th>v0.19</th>
+        </tr>
+      </thead>
+      <tbody id="alerts"></tbody>
+    </table>
+    <p class="fine">
+      A repeat morning is a later day with another critical shortage on the same plot and planting, before
+      new compost. Same-morning duplicate prompts are counted separately. One prompt can concern several
+      plants.
+    </p>
+    <h2>What if the player continues?</h2>
+    <p>
+      In 24 extra v0.19 gardens the player accepts the option to keep going after a nutrient loss. The
+      choice covers eligible plants on that trip only. These comparisons use the unamended gardens in the
+      selected region.
+    </p>
+    <div class="scroll">
+      <table class="compact">
+        <thead>
+          <tr>
+            <th>No compost</th>
+            <th>v0.18</th>
+            <th>v0.19</th>
+            <th>v0.19 opt-in</th>
+          </tr>
+        </thead>
+        <tbody id="consent"></tbody>
+      </table>
+    </div>
+    <p class="fine" id="opt-note"></p>
+    <aside>
+      <p>
+        Each arm reuses 12 garden identities in each pilot region. One gardener planted two radish seeds
+        per hole, thinned extras and checked plots at most seven days apart. The experiment compares the
+        same decisions under each build. It cannot tell us whether a player would notice a warning or
+        enjoy responding.
+      </p>
+    </aside>
+    <h2>Could a busy gardener keep playing?</h2>
+    <p>
+      Nine Columbus households varied plot count, watering, logging and aphid removal. Each backup
+      reopened and advanced another day. These routines are independent of the filters.
+    </p>
+    <div class="scroll">
+      <table class="compact">
+        <thead>
+          <tr>
+            <th>Plots and care</th>
+            <th>v0.18 actions</th>
+            <th>v0.19 actions</th>
+            <th>Usable kg <small>v0.19</small></th>
+          </tr>
+        </thead>
+        <tbody id="hands"></tbody>
+      </table>
+    </div>
+    <h2>When did Orlando tomatoes do best?</h2>
+    <p>
+      The same 72 Roma starts were tried on three dates with compost as needed. A plant may give a first
+      pick and later be lost. Values show v0.19 above v0.18, independent of the filters.
+    </p>
+    <div class="scroll">
+      <table class="compact compare">
+        <thead>
+          <tr>
+            <th>Start date</th>
+            <th>Fruiting</th>
+            <th>Fruit</th>
+            <th>Usable kg</th>
+            <th>Losses</th>
+          </tr>
+        </thead>
+        <tbody id="dates"></tbody>
+      </table>
+    </div>
+    <h2>Which surprises carried over?</h2>
+    <p id="life"></p>
+    <p id="replay"></p>
+    <h2>Reading the trial</h2>
+    <p>
+      Each garden year runs March 20 through March 19. The three years contain 365, 366 and 365 nights.
+      The 48 primary gardens compare two soil policies. The additional 24 pale-leaf gardens, 24 later
+      transplant trials and nine active households bring the total to 105. The opt-in question uses 24
+      separate repeats, for 129 full three-year runs.
+    </p>
+    <p>
+      The gardener used three loam plots and assisted watering, planting 16 radish holes, two Roma starts
+      and two zinnias per year. Food sold at the first opportunity. Trial cutoffs were 60 days for radish,
+      150 for tomato and 120 for zinnia. The later Orlando dates reuse the August trial as their control.
+    </p>
+    <p>
+      Matching schedules and annual weather totals help compare implementations. Prices, simulated weight,
+      nutrient reserves and loss thresholds are game rules. These observations cannot establish real-world
+      yields, probabilities, or horticultural advice.
+    </p>
+    <p>
+      <a href="paired.csv">Matched changes</a> · <a href="by-year.csv">Annual data</a> ·
+      <a href="by-planting.csv">Crop batches</a> · <a href="season-calendar.csv">Calendar</a> ·
+      <a href="soil-care.csv">Soil care</a> · <a href="warning-log.csv">Warnings</a> ·
+      <a href="zero-day-stops.csv">Zero days</a> · <a href="decisions.csv">Opt-ins</a> ·
+      <a href="paired-decisions.csv">Matched harvests</a> ·
+      <a href="active-play.csv">Active routines</a> · <a href="active-years.csv">Annual routines</a> ·
+      <a href="orlando.json">Orlando</a> · <a href="probes.json">Timing checks</a> ·
+      <a href="summary.json">Summary data</a> · <a href="verified.json">Replay checks</a> ·
+      <a href="recovery.json">Legacy recovery</a>
+    </p>
+  </main>
+  <script>
+    const data = /*trial-data*/ null
+    const el = (id) => document.getElementById(id)
+    const n = (x) => (x == null ? '—' : x.toLocaleString('en-US', { maximumFractionDigits: 1 }))
+    const kg = (x) => (x / 1000).toFixed(2)
+    const stat = (num, label, note) =>
+      '<div><strong>' + num + '</strong>' + label + '<br><small>' + note + '</small></div>'
+    const primary = (v) => v.arms['no-feed'].sameDay + v.arms.rescue.sameDay
+    const versions = [data.v18, data.v19]
+    const plans = { 'no-feed': 'No feed', leaves: 'Pale leaves', rescue: 'Ledger' }
+    const names = { columbus: 'Columbus', orlando: 'Orlando' }
+    const td = (x) => '<td>' + x + '</td>'
+    const tr = (name, ...cells) => '<tr>' + td(name) + cells.map(td).join('') + '</tr>'
+    const compare = (a, b) => '<b style="color:#1f674c">' + n(b) + '</b><small>' + n(a) + '</small>'
+    const table = (id, rows, fields) =>
+      (el(id).innerHTML = fields.map(([label, get]) => tr(label, ...rows.map((r) => n(get(r))))).join(''))
+    el('stats').innerHTML =
+      stat('105 + 24', 'Three-year runs', 'Core schedules and opt-ins') +
+      stat(data.v19.finished + ' / 9', 'Busy gardens finished', data.v18.finished + ' of 9 in v0.18') +
+      stat(n(primary(data.v19)), 'Zero-day stops', n(primary(data.v18)) + ' in v0.18 across 48 gardens')
+    el('dates').innerHTML = data.orlando[1]
+      .map((r, i) => {
+        const old = data.orlando[0][i]
+        return tr(
+          (r.date.startsWith('08') ? 'Aug ' : 'Sep ') + Number(r.date.slice(-2)),
+          compare(old.fruiting, r.fruiting),
+          compare(old.fruit, r.fruit),
+          compare(kg(old.usable), kg(r.usable)),
+          compare(old.exits.loss ?? 0, r.exits.loss ?? 0),
+        )
+      })
+      .join('')
+    const loose = data.volunteers
+    el('life').textContent =
+      'In 12 separate Orlando gardens, ' +
+      loose.emerged +
+      ' of ' +
+      loose.fallen +
+      ' tracked radish seeds sprouted as volunteers. ' +
+      loose.delayed +
+      ' rested for at least 150 days and ' +
+      loose.delayedEmerged +
+      ' of those later emerged. In ' +
+      data.beneficial +
+      ' paired encounters, hand removal spared a lady beetle larva while soap treatment removed it in the game.'
+    el('replay').textContent =
+      'All ' +
+      data.verified +
+      ' archived annual and high-activity saves reopened and advanced. Two previously locked gardens from v0.13 each reached March 20, 2029 under their original rules and the two upgrades (' +
+      data.legacy +
+      ' recovery tests).'
+    const cadence = (x) => (x === 1 ? 'daily' : x === 7 ? 'weekly' : 'off')
+    el('hands').innerHTML = data.v19.hands
+      .map((r, i) =>
+        tr(
+          r.plots +
+            ' plots · ' +
+            r.water +
+            '<small>Log ' +
+            cadence(r.log_interval) +
+            ' · Brush ' +
+            cadence(r.brush_interval) +
+            '</small>',
+          n(data.v18.hands[i].actions),
+          n(r.actions),
+          kg(r.roots_usable_g + r.fruit_usable_g),
+        ),
+      )
+      .join('')
+    function refresh() {
+      const place = el('place').value,
+        care = el('care').value,
+        crop = el('crop').value
+      const area = place || 'both'
+      const rows = versions.map((v) => (place ? v.arms[care][place] : v.arms[care]))
+      const stats = (version, plan = care, year = 'all') =>
+        data.care.find(
+          (r) => r.region === area && r.version === version && r.care === plan && r.year === year,
+        )
+      const last = [stats(18, 'no-feed', 2028), stats(19, 'no-feed', 2028)]
+      el('finding').textContent =
+        'Across ' +
+        last[1].gardens +
+        ' unamended gardens, year three produced ' +
+        last[1].roots +
+        ' of ' +
+        last[1].holes +
+        ' possible radishes in v0.19 and ' +
+        last[0].roots +
+        ' in v0.18. Responding to pale leaves produced ' +
+        stats(19, 'leaves', 2028).roots +
+        ' roots in v0.19.'
+      const scale = Math.max(1, ...rows.flatMap((r) => r.annually.map((y) => y[crop])))
+      el('annual').innerHTML = rows[0].annually
+        .map((y, i) => {
+          const bars = rows
+            .map((r, j) => {
+              const v = r.annually[i][crop]
+              return (
+                '<div class="bar ' +
+                (j ? 'current' : '') +
+                '"><span>0.' +
+                (18 + j) +
+                '</span><div class="track"><b style="width:' +
+                (100 * v) / scale +
+                '%"></b></div><em>' +
+                n(v) +
+                '</em></div>'
+              )
+            })
+            .join('')
+          const current = rows[1].annually[i]
+          const mass =
+            crop === 'blooms'
+              ? 'First open flowers'
+              : '<strong>' +
+                n(current[crop + '_usable_g']) +
+                ' g usable</strong>v0.18 · ' +
+                n(y[crop + '_usable_g']) +
+                ' g usable'
+          return '<article><h3>' + y.year + '</h3>' + bars + '<p class="mass">' + mass + '</p></article>'
+        })
+        .join('')
+      el('denom').textContent =
+        rows[1].count +
+        ' gardens per version · ' +
+        el('crop').selectedOptions[0].text +
+        ' per year · All bars share one scale.'
+      table('outcomes', rows, [
+        ['Roots harvested', (r) => r.radish.exits.harvest ?? 0],
+        ['Roots lost to depletion', (r) => r.radish.exhaustion],
+        ['Roots without a recorded defect', (r) => r.radish.quality.normal ?? 0],
+        ['Usable radish weight (g)', (r) => r.roots_usable_g],
+        ['Median days to a root', (r) => r.radish.days.median],
+        ['Roma starts producing fruit', (r) => r.roma.fruiting],
+        ['Roma fruit picked', (r) => r.roma.fruit],
+        ['Usable tomato weight (g)', (r) => r.fruit_usable_g],
+        ['Median days to first Roma pick', (r) => r.roma.days.median],
+        ['Zinnias reaching bloom', (r) => r.zinnia.bloomed],
+        ['Plants unfinished at deadline', (r) => r.annually.reduce((sum, y) => sum + y.deadline, 0)],
+        ['Compost applications', (r) => r.interventions],
+        ['Visits', (r) => r.visits],
+        ['Income from sales', (r) => r.revenue],
+        ['Median closing balance', (r) => r.closingCoins.median],
+      ])
+      const bed = crop === 'blooms' ? 'flowers' : crop
+      const calendar = data.calendar.filter(
+        (r) => r.bed === bed && r.care === care && (!place || r.region === place),
+      )
+      const stamp = (date) => (date ? date.slice(5) : '—')
+      el('calendar').innerHTML = calendar
+        .filter((r) => r.version === 19)
+        .map((r) => {
+          const b = calendar.find(
+            (x) => x.version === 18 && x.region === r.region && x.planted === r.planted,
+          )
+          return tr(
+            names[r.region] + '<small>' + r.planted + '</small>',
+            n(b.days_to_median),
+            n(r.days_to_median),
+            r.first ? stamp(r.first) + ' to ' + stamp(r.last) : '—',
+          )
+        })
+        .join('')
+      el('yield').innerHTML = [2026, 2027, 2028]
+        .map((year) => {
+          const a = stats(18, care, year),
+            b = stats(19, care, year)
+          return tr(
+            year,
+            ...['empty_holes', 'usable_mean_g', 'hole_mean_g', 'hole_median_g'].map((k) =>
+              compare(a[k], b[k]),
+            ),
+          )
+        })
+        .join('')
+      el('grades').innerHTML = [2026, 2027, 2028]
+        .map((year) => {
+          const a = stats(18, care, year),
+            b = stats(19, care, year)
+          return tr(
+            year,
+            ...['normal', 'small', 'woody', 'small_and_woody'].map((k) => compare(a[k], b[k])),
+          )
+        })
+        .join('')
+      const selected = stats(19)
+      el('recovery').textContent =
+        'In v0.19, ' +
+        n(selected.limited_roots_picked) +
+        ' picked roots experienced a nutrient shortfall. Of those, ' +
+        n(selected.recovered_roots_picked) +
+        ' caught up on their missing nutrients by harvest. Earlier stress can still reduce size.'
+      el('soil').innerHTML = Object.entries(plans)
+        .map(([key, label]) => {
+          const a = stats(18, key),
+            b = stats(19, key)
+          return tr(
+            label + '<small>' + b.compost + ' batches in v0.19</small>',
+            compare(stats(18, key, 2028).roots, stats(19, key, 2028).roots),
+            compare(kg(a.roots_usable_g), kg(b.roots_usable_g)),
+            compare(a.visits, b.visits),
+            compare(a.same_day, b.same_day),
+          )
+        })
+        .join('')
+      el('soil-note').textContent =
+        rows[1].count +
+        ' gardens per strategy in ' +
+        (names[place] || 'both regions') +
+        '. Usable radish weight, visits, batches and zero-day stops cover all three years.'
+      const hazards = [
+        ['Total zero-day stops', 'same_day'],
+        ['Pale leaves', 'pale'],
+        ['Severe growth stalls', 'stalled'],
+        ['Critical nutrient prompts', 'severe'],
+        ['Critical prompts with zero days', 'severe_same_day'],
+        ['Distinct critical plot mornings', 'severe_bed_mornings'],
+        ['Duplicate prompts that morning', 'severe_duplicates'],
+        ['Repeat mornings in a shortage', 'severe_repeat_mornings'],
+        ['Waterlogging risk', 'wet_loss_prompts'],
+        ['Dry soil risk', 'dry_loss_prompts'],
+        ['Freeze risk tonight', 'freeze_loss_prompts'],
+        ['Zero-day freeze forecasts', 'same_day_forecast'],
+        ['Additional risks on a single stop', 'additional_risks'],
+      ]
+      table(
+        'alerts',
+        [stats(18), stats(19)],
+        hazards.map(([label, k]) => [label, (r) => r[k]]),
+      )
+      const opt = stats(19, 'opt-in')
+      table(
+        'consent',
+        [stats(18, 'no-feed'), stats(19, 'no-feed'), opt],
+        [
+          ['Critical nutrient prompts', 'severe'],
+          ['Total zero-day stops', 'same_day'],
+          ['Repeat mornings', 'severe_repeat_mornings'],
+          ['Visits', 'visits'],
+          ['Plants lost to depletion', 'exhaustion'],
+          ['Roots picked', 'roots'],
+          ['Usable radish weight (g)', 'roots_usable_g'],
+        ].map(([label, k]) => [label, (r) => r[k]]),
+      )
+      const pairs = data.optInPairs.filter((r) => !place || r.region === place)
+      el('opt-note').textContent =
+        'The player accepted the option for ' +
+        n(opt.opt_ins) +
+        ' trips. In ' +
+        pairs.filter((r) => r.identicalFood && r.identicalDepletion).length +
+        ' of ' +
+        opt.gardens +
+        ' matched gardens, the same food plants yielded the same weights on the same dates, and the same plants were lost to depletion on the same mornings.'
+    }
+    document.querySelectorAll('select').forEach((s) => s.addEventListener('change', refresh))
+    refresh()
+  </script>
+</html>

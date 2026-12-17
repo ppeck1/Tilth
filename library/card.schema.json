@@ -1,0 +1,764 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:tilth:card:2",
+  "title": "Tilth field guide card v2",
+  "description": "One sourced reference per file. Use tools/check-cards.mjs to check cross-references and review state.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 2
+    },
+    "kind": {
+      "enum": ["plant", "pest", "disease", "weed"]
+    },
+    "id": {
+      "$ref": "#/definitions/cardId"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "status": {
+      "enum": ["draft", "reference"]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^(?!.*[<>\\u0000-\\u001f])\\S(?:.*\\S)?$"
+    },
+    "scientificName": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^(?!.*[<>\\u0000-\\u001f])\\S(?:.*\\S)?$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "context": {
+      "$ref": "#/definitions/context"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/source"
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/claim"
+      },
+      "minItems": 1,
+      "maxItems": 128
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/link"
+      },
+      "minItems": 0,
+      "maxItems": 128
+    },
+    "trials": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/trial"
+      },
+      "minItems": 0,
+      "maxItems": 48
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/note"
+      },
+      "minItems": 0,
+      "maxItems": 24,
+      "uniqueItems": true
+    },
+    "plant": {
+      "$ref": "#/definitions/plant"
+    },
+    "pest": {
+      "$ref": "#/definitions/pest"
+    },
+    "disease": {
+      "$ref": "#/definitions/disease"
+    },
+    "weed": {
+      "$ref": "#/definitions/weed"
+    }
+  },
+  "required": [
+    "version",
+    "kind",
+    "id",
+    "revision",
+    "status",
+    "name",
+    "scientificName",
+    "context",
+    "sources",
+    "claims",
+    "links",
+    "trials",
+    "unknowns"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "plant"
+          }
+        }
+      },
+      "then": {
+        "required": ["plant"],
+        "properties": {
+          "pest": false,
+          "disease": false,
+          "weed": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "pest"
+          }
+        }
+      },
+      "then": {
+        "required": ["pest"],
+        "properties": {
+          "plant": false,
+          "disease": false,
+          "weed": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "disease"
+          }
+        }
+      },
+      "then": {
+        "required": ["disease"],
+        "properties": {
+          "plant": false,
+          "pest": false,
+          "weed": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "weed"
+          }
+        }
+      },
+      "then": {
+        "required": ["weed"],
+        "properties": {
+          "plant": false,
+          "pest": false,
+          "disease": false
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "id": {
+      "type": "string",
+      "maxLength": 60,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "cardId": {
+      "type": "string",
+      "maxLength": 68,
+      "pattern": "^(plant|pest|disease|weed)\\.[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280,
+      "pattern": "^(?!.*[<>\\u0000-\\u001f])\\S(?:.*\\S)?$"
+    },
+    "optionalClaim": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "kind": {
+          "enum": ["extension", "packet", "research", "agency", "seed-library"]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "^(?!.*[<>\\u0000-\\u001f])\\S(?:.*\\S)?$"
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^(?!.*[<>\\u0000-\\u001f])\\S(?:.*\\S)?$"
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 768,
+          "pattern": "^https://[^\\s<>]+$"
+        },
+        "accessed": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "required": ["id", "kind", "title", "publisher", "url", "accessed"]
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "topic": {
+          "enum": [
+            "identification",
+            "observation",
+            "lookalike",
+            "region",
+            "climate",
+            "soil",
+            "water",
+            "spacing",
+            "light",
+            "growth",
+            "propagation",
+            "germination",
+            "thinning",
+            "pollination",
+            "scouting",
+            "prevention",
+            "pruning",
+            "harvest",
+            "impact",
+            "interaction",
+            "residue",
+            "trial"
+          ]
+        },
+        "text": {
+          "$ref": "#/definitions/note"
+        },
+        "source": {
+          "$ref": "#/definitions/id"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^(?!.*[<>\\u0000-\\u001f])\\S(?:.*\\S)?$"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^(?!.*[<>\\u0000-\\u001f])\\S(?:.*\\S)?$"
+        }
+      },
+      "required": ["id", "topic", "text", "source", "locator", "scope"]
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "relation": {
+          "enum": ["affects", "intercrop", "competes", "benefits", "resembles", "preys-on"]
+        },
+        "target": {
+          "$ref": "#/definitions/cardId"
+        },
+        "claim": {
+          "$ref": "#/definitions/id"
+        }
+      },
+      "required": ["relation", "target", "claim"]
+    },
+    "trial": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "endpoint": {
+          "enum": ["germination", "emergence", "establishment", "rooting", "transplant-survival"]
+        },
+        "population": {
+          "$ref": "#/definitions/note"
+        },
+        "setting": {
+          "$ref": "#/definitions/note"
+        },
+        "intervention": {
+          "$ref": "#/definitions/note"
+        },
+        "days": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "successes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        },
+        "sampleSize": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "uncertainty": {
+          "$ref": "#/definitions/note"
+        },
+        "claim": {
+          "$ref": "#/definitions/id"
+        }
+      },
+      "required": [
+        "endpoint",
+        "population",
+        "setting",
+        "intervention",
+        "days",
+        "successes",
+        "sampleSize",
+        "uncertainty",
+        "claim"
+      ]
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/definitions/id"
+              },
+              "claim": {
+                "$ref": "#/definitions/id"
+              }
+            },
+            "required": ["id", "claim"]
+          },
+          "minItems": 0,
+          "maxItems": 128
+        },
+        "climate": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "soil": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "textures": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "enum": [
+                      "sand",
+                      "loamy-sand",
+                      "sandy-loam",
+                      "sandy-clay-loam",
+                      "sandy-clay",
+                      "loam",
+                      "clay-loam",
+                      "clay",
+                      "silt",
+                      "silt-loam",
+                      "silty-clay-loam",
+                      "silty-clay"
+                    ]
+                  },
+                  "claim": {
+                    "$ref": "#/definitions/id"
+                  }
+                },
+                "required": ["id", "claim"]
+              },
+              "minItems": 0,
+              "maxItems": 12
+            },
+            "ph": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "min": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 14
+                    },
+                    "max": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 14
+                    },
+                    "claim": {
+                      "$ref": "#/definitions/id"
+                    }
+                  },
+                  "required": ["min", "max", "claim"]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "drainage": {
+              "$ref": "#/definitions/optionalClaim"
+            },
+            "fertility": {
+              "$ref": "#/definitions/optionalClaim"
+            },
+            "organicMatter": {
+              "$ref": "#/definitions/optionalClaim"
+            }
+          },
+          "required": ["textures", "ph", "drainage", "fertility", "organicMatter"]
+        }
+      },
+      "required": ["regions", "climate", "soil"]
+    },
+    "seedbed": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seedQuality": { "$ref": "#/definitions/optionalClaim" },
+        "moisture": { "$ref": "#/definitions/optionalClaim" },
+        "directSowSoilF": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "value": { "type": "number", "minimum": 32, "maximum": 130 },
+                "comparison": { "enum": ["above", "at-least"] },
+                "claim": { "$ref": "#/definitions/id" }
+              },
+              "required": ["value", "comparison", "claim"]
+            },
+            { "type": "null" }
+          ]
+        },
+        "germinationDays": { "$ref": "#/definitions/plant/properties/emergenceDays" }
+      },
+      "required": ["seedQuality", "moisture", "directSowSoilF", "germinationDays"]
+    },
+    "thinning": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cue": { "$ref": "#/definitions/optionalClaim" },
+        "heightCm": { "$ref": "#/definitions/plant/properties/spacingCm" },
+        "keepPerSpot": { "$ref": "#/definitions/plant/properties/seedsPerSpot" },
+        "method": { "$ref": "#/definitions/optionalClaim" }
+      },
+      "required": ["cue", "heightCm", "keepPerSpot", "method"]
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "stage": {
+          "enum": [
+            "sowing", "germination", "emergence", "seedling", "transplant", "vegetative",
+            "flowering", "fruiting", "harvest", "postharvest"
+          ]
+        },
+        "factor": {
+          "enum": [
+            "cold", "heat", "water", "light", "crowding", "roots", "canopy", "nutrition",
+            "pollination", "quality", "acclimation", "rotation", "residue", "mulch"
+          ]
+        },
+        "claim": { "$ref": "#/definitions/id" }
+      },
+      "required": ["stage", "factor", "claim"]
+    },
+    "plant": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "catalog": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "section": { "enum": ["roots", "tomatoes", "lettuce", "asian", "greens", "squash", "corn", "flowers", "herbs", "plant"] },
+            "type": { "$ref": "#/definitions/optionalClaim" },
+            "breeding": { "$ref": "#/definitions/optionalClaim" },
+            "heirloom": { "$ref": "#/definitions/optionalClaim" },
+            "engineering": { "$ref": "#/definitions/optionalClaim" },
+            "pollination": { "$ref": "#/definitions/optionalClaim" },
+            "seedHarvest": { "$ref": "#/definitions/optionalClaim" }
+          },
+          "required": ["section", "type", "breeding", "heirloom", "engineering", "pollination", "seedHarvest"]
+        },
+        "habit": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "light": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "water": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "propagation": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "pruning": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "residue": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "spacingCm": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "min": {
+                  "type": "number",
+                  "minimum": 0.001,
+                  "maximum": 100000
+                },
+                "max": {
+                  "type": "number",
+                  "minimum": 0.001,
+                  "maximum": 100000
+                },
+                "claim": {
+                  "$ref": "#/definitions/id"
+                }
+              },
+              "required": ["min", "max", "claim"]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rowSpacingCm": { "$ref": "#/definitions/plant/properties/spacingCm" },
+        "seedSpacingCm": { "$ref": "#/definitions/plant/properties/spacingCm" },
+        "seedsPerSpot": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "min": { "type": "integer", "minimum": 1, "maximum": 10000 },
+                "max": { "type": "integer", "minimum": 1, "maximum": 10000 },
+                "claim": { "$ref": "#/definitions/id" }
+              },
+              "required": ["min", "max", "claim"]
+            },
+            { "type": "null" }
+          ]
+        },
+        "seedDepthCm": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "min": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "max": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "claim": {
+                  "$ref": "#/definitions/id"
+                }
+              },
+              "required": ["min", "max", "claim"]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seedbed": { "$ref": "#/definitions/seedbed" },
+        "thinning": { "$ref": "#/definitions/thinning" },
+        "successionDays": { "$ref": "#/definitions/plant/properties/emergenceDays" },
+        "responses": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/response" },
+          "uniqueItems": true,
+          "maxItems": 128
+        },
+        "emergenceDays": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "min": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 9999
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 9999
+                },
+                "claim": {
+                  "$ref": "#/definitions/id"
+                }
+              },
+              "required": ["min", "max", "claim"]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "maturity": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "min": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 99999
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 99999
+                },
+                "claim": {
+                  "$ref": "#/definitions/id"
+                },
+                "from": {
+                  "enum": ["sowing", "transplant"]
+                }
+              },
+              "required": ["min", "max", "claim", "from"]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "habit",
+        "light",
+        "water",
+        "propagation",
+        "pruning",
+        "residue",
+        "spacingCm",
+        "rowSpacingCm",
+        "seedSpacingCm",
+        "seedsPerSpot",
+        "seedDepthCm",
+        "seedbed",
+        "thinning",
+        "successionDays",
+        "responses",
+        "emergenceDays",
+        "maturity"
+      ]
+    },
+    "pest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "feeding": {
+          "$ref": "#/definitions/id"
+        },
+        "naturalEnemies": { "$ref": "#/definitions/optionalClaim" },
+        "recheck": { "$ref": "#/definitions/optionalClaim" },
+        "prevention": { "$ref": "#/definitions/optionalClaim" }
+      },
+      "required": ["feeding", "naturalEnemies", "recheck", "prevention"]
+    },
+    "disease": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "affectedPart": {
+          "$ref": "#/definitions/id"
+        },
+        "consequence": { "$ref": "#/definitions/optionalClaim" },
+        "recheck": { "$ref": "#/definitions/optionalClaim" },
+        "prevention": { "$ref": "#/definitions/optionalClaim" }
+      },
+      "required": ["affectedPart", "consequence", "recheck", "prevention"]
+    },
+    "weed": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "lifeCycle": {
+          "$ref": "#/definitions/optionalClaim"
+        },
+        "competition": {
+          "$ref": "#/definitions/id"
+        },
+        "wildlife": { "$ref": "#/definitions/optionalClaim" },
+        "seedBank": { "$ref": "#/definitions/optionalClaim" },
+        "recheck": { "$ref": "#/definitions/optionalClaim" },
+        "prevention": { "$ref": "#/definitions/optionalClaim" }
+      },
+      "required": ["lifeCycle", "competition", "wildlife", "seedBank", "recheck", "prevention"]
+    }
+  }
+}

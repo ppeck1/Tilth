@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "id": "disease.powdery-mildew",
+  "kind": "disease",
+  "revision": 1,
+  "status": "reference",
+  "name": "Powdery mildew of zinnia",
+  "scientificName": null,
+  "context": {
+    "regions": [],
+    "climate": "humidity",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "disease": {
+    "affectedPart": "where",
+    "consequence": "damage",
+    "recheck": "check",
+    "prevention": "space"
+  },
+  "claims": [
+    {
+      "id": "sign",
+      "topic": "identification",
+      "text": "Pale, powdery patches may cover part of a zinnia leaf. Look for white or gray surface growth.",
+      "source": "zinnia",
+      "locator": "Powdery Mildew",
+      "scope": "Zinnia leaves. A visual clue alone cannot confirm the cause."
+    },
+    {
+      "id": "where",
+      "topic": "observation",
+      "text": "Look low on the plant first. Check stems and flower parts as well as leaves.",
+      "source": "zinnia",
+      "locator": "Powdery Mildew",
+      "scope": "Zinnia leaf comparisons."
+    },
+    {
+      "id": "other",
+      "topic": "lookalike",
+      "text": "Alternaria blight can also leave pale marks. Look for a gray center inside a round reddish-brown spot.",
+      "source": "zinnia",
+      "locator": "Alternaria Blight and Powdery Mildew",
+      "scope": "Leaf and petal symptoms in zinnia."
+    },
+    {
+      "id": "damage",
+      "topic": "impact",
+      "text": "Affected zinnia leaves can twist or turn yellow.",
+      "source": "zinnia",
+      "locator": "Powdery Mildew",
+      "scope": "Visible changes in zinnia."
+    },
+    {
+      "id": "host",
+      "topic": "interaction",
+      "text": "Powdery mildew can affect zinnias as well as other garden flowers.",
+      "source": "flowers",
+      "locator": "Plants affected by powdery mildew",
+      "scope": "General host list for flowering plants."
+    },
+    {
+      "id": "humidity",
+      "topic": "climate",
+      "text": "Cool, humid nights and warm, dry days can favor powdery mildew. Rain on the leaf is unnecessary.",
+      "source": "flowers",
+      "locator": "How does powdery mildew survive and spread?",
+      "scope": "Minnesota flower gardens. Weather alone does not establish disease."
+    },
+    {
+      "id": "check",
+      "topic": "scouting",
+      "text": "Check whether flowering or growth has changed since the last visit. A few patches can be tolerated if the plant continues to thrive.",
+      "source": "flowers",
+      "locator": "No management necessary",
+      "scope": "Flowering garden plants with low levels of visible symptoms."
+    },
+    {
+      "id": "space",
+      "topic": "prevention",
+      "text": "Allow air to move between leaves. Look for resistant varieties when choosing seed for a new planting.",
+      "source": "flowers",
+      "locator": "Plant resistant varieties and Reduce humidity in the plant canopy",
+      "scope": "General flower garden guidance."
+    }
+  ],
+  "links": [
+    {
+      "relation": "affects",
+      "target": "plant.garden-zinnia",
+      "claim": "host"
+    }
+  ],
+  "trials": [],
+  "unknowns": [
+    "The cause of any particular leaf mark.",
+    "Local occurrence and resistance of the fictional Garden Zinnia mix."
+  ],
+  "sources": [
+    {
+      "id": "zinnia",
+      "kind": "extension",
+      "title": "Zinnia · Spots or blotches on leaves",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://apps.extension.umn.edu/garden/diagnose/plant/annualperennial/zinnia/leavesblotchesorspots.html",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "flowers",
+      "kind": "extension",
+      "title": "Powdery mildew in the flower garden",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/powdery-mildew-in-the-flower-garden",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "format": "tilth.garden",
+  "schema": 6,
+  "kind": "personal",
+  "simulation": "6.0.0",
+  "catalog": "1.0.0",
+  "catalogHash": "757e6120d7c6eaed6d04b09d5a4c42c833d9a686e8de51d82ab4a6a6eb598384",
+  "exportedAt": "2026-12-16T19:00:22.397Z",
+  "eventCursor": 23,
+  "garden": {
+    "worldId": "v6-garden",
+    "living": true,
+    "stock": {
+      "meter": 1,
+      "sensor": 0,
+      "kit": 0
+    },
+    "samples": [
+      {
+        "id": "v6.16",
+        "day": 10,
+        "dueDay": 12,
+        "bedId": "v6.0",
+        "soil": "loam",
+        "depthIn": 6,
+        "nutrition": {
+          "available": 120,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "held": 0,
+        "mulch": false
+      }
+    ],
+    "purchases": [
+      {
+        "id": "v6.4",
+        "item": "meter",
+        "cost": 20,
+        "day": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      },
+      {
+        "id": "v6.5",
+        "item": "sensor",
+        "cost": 36,
+        "day": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      },
+      {
+        "id": "v6.6",
+        "item": "kit",
+        "cost": 12,
+        "day": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      }
+    ],
+    "seasonal": true,
+    "seedbeds": true,
+    "trays": [],
+    "layout": "plots",
+    "cuttings": [],
+    "soil": "loam",
+    "name": "Kitchen garden",
+    "region": "orlando",
+    "revision": 18,
+    "day": 10,
+    "phase": "morning",
+    "coins": 182,
+    "beds": [
+      {
+        "id": "v6.0",
+        "kind": "native",
+        "x": 0,
+        "y": 0,
+        "rotated": false,
+        "width": 4,
+        "height": 2,
+        "watered": false,
+        "plant": null,
+        "living": true,
+        "surface": 1.5,
+        "seasonal": true,
+        "seedbed": true,
+        "moisture": 1.5,
+        "plants": [
+          {
+            "xIn": 12,
+            "yIn": 9,
+            "depthIn": 0.5,
+            "seasonal": true,
+            "id": "v6.2",
+            "lotId": "v6.1",
+            "productId": "cherry-belle-seed",
+            "stage": "sprout",
+            "plantedDay": 1,
+            "progress": 8,
+            "establishment": "emerged",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 0,
+            "pauses": 1,
+            "holeId": "v6.2",
+            "seedIndex": 1,
+            "seedCount": 2,
+            "lightDebt": 0.5,
+            "creditN": 0,
+            "lastReason": "Growth continued."
+          },
+          {
+            "xIn": 12,
+            "yIn": 9,
+            "depthIn": 0.5,
+            "seasonal": true,
+            "id": "v6.2~2",
+            "lotId": "v6.1",
+            "productId": "cherry-belle-seed",
+            "stage": "sprout",
+            "plantedDay": 1,
+            "progress": 8,
+            "establishment": "emerged",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 0,
+            "pauses": 1,
+            "holeId": "v6.2",
+            "seedIndex": 2,
+            "seedCount": 2,
+            "lightDebt": 0.5,
+            "creditN": 0,
+            "lastReason": "Growth continued."
+          }
+        ],
+        "fieldDay": 1,
+        "nutrition": {
+          "available": 120,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "routine": {
+          "mode": "assisted"
+        },
+        "sensor": true
+      }
+    ],
+    "orders": [],
+    "lots": [
+      {
+        "id": "v6.1",
+        "productId": "cherry-belle-seed",
+        "source": "community",
+        "receivedDay": 1,
+        "remaining": 10
+      }
+    ],
+    "journal": [
+      {
+        "day": 1,
+        "commandId": "v6.0",
+        "type": "build",
+        "text": "Dug a free in-ground patch in plot 1.",
+        "bedId": "v6.0"
+      },
+      {
+        "day": 1,
+        "commandId": "v6.1",
+        "type": "claimSeeds",
+        "text": "Picked up a free Cherry Belle packet at the swap box.",
+        "lotId": "v6.1",
+        "productId": "cherry-belle-seed"
+      },
+      {
+        "day": 1,
+        "commandId": "v6.2",
+        "type": "plant",
+        "text": "Sowed Cherry Belle in plot 1 at 12″ × 9″ · #1 of 2 · 0.5″ seed depth.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2",
+        "lotId": "v6.1",
+        "productId": "cherry-belle-seed",
+        "seedIndex": 1,
+        "seedCount": 2
+      },
+      {
+        "day": 1,
+        "commandId": "v6.2",
+        "type": "plant",
+        "text": "Sowed Cherry Belle in plot 1 at 12″ × 9″ · #2 of 2 · 0.5″ seed depth.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2~2",
+        "lotId": "v6.1",
+        "productId": "cherry-belle-seed",
+        "seedIndex": 2,
+        "seedCount": 2
+      },
+      {
+        "day": 1,
+        "commandId": "v6.3",
+        "type": "routine",
+        "text": "Plot 1 · Watering · Assisted.",
+        "bedId": "v6.0"
+      },
+      {
+        "day": 1,
+        "commandId": "v6.4",
+        "type": "purchase",
+        "text": "Ordered Water meter for 20 coins. Due March 21."
+      },
+      {
+        "day": 1,
+        "commandId": "v6.5",
+        "type": "purchase",
+        "text": "Ordered Soil sensor for 36 coins. Due March 21."
+      },
+      {
+        "day": 1,
+        "commandId": "v6.6",
+        "type": "purchase",
+        "text": "Ordered Soil test kit for 12 coins. Due March 21."
+      },
+      {
+        "day": 1,
+        "commandId": "v6.7",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine.",
+        "bedId": "v6.0",
+        "automatic": true,
+        "applied": 6
+      },
+      {
+        "day": 2,
+        "commandId": "v6.7",
+        "type": "delivery",
+        "text": "Water meter arrived in the shed."
+      },
+      {
+        "day": 2,
+        "commandId": "v6.7",
+        "type": "delivery",
+        "text": "Soil sensor arrived in the shed."
+      },
+      {
+        "day": 2,
+        "commandId": "v6.7",
+        "type": "delivery",
+        "text": "Soil test kit arrived in the shed."
+      },
+      {
+        "day": 4,
+        "commandId": "v6.9",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 12″ × 9″ · #1 of 2 · Germinated below the surface.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2",
+        "productId": "cherry-belle-seed",
+        "lotId": "v6.1",
+        "milestone": "germination"
+      },
+      {
+        "day": 4,
+        "commandId": "v6.9",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 12″ × 9″ · #2 of 2 · Germinated below the surface.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2~2",
+        "productId": "cherry-belle-seed",
+        "lotId": "v6.1",
+        "milestone": "germination"
+      },
+      {
+        "day": 4,
+        "commandId": "v6.10",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine.",
+        "bedId": "v6.0",
+        "automatic": true,
+        "applied": 6
+      },
+      {
+        "day": 7,
+        "commandId": "v6.12",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 12″ × 9″ · #1 of 2 · Emerged above the soil.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2",
+        "productId": "cherry-belle-seed",
+        "lotId": "v6.1",
+        "milestone": "emergence"
+      },
+      {
+        "day": 7,
+        "commandId": "v6.12",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 12″ × 9″ · #2 of 2 · Emerged above the soil.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2~2",
+        "productId": "cherry-belle-seed",
+        "lotId": "v6.1",
+        "milestone": "emergence"
+      },
+      {
+        "day": 7,
+        "commandId": "v6.13",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine.",
+        "bedId": "v6.0",
+        "automatic": true,
+        "applied": 6
+      },
+      {
+        "day": 9,
+        "commandId": "v6.14",
+        "type": "conditions",
+        "text": "Plot 1 · Cherry Belle at 12″ × 9″ · #1 of 2 · March 27. Neighbor shade slowed growth.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2",
+        "productId": "cherry-belle-seed",
+        "lotId": "v6.1"
+      },
+      {
+        "day": 9,
+        "commandId": "v6.14",
+        "type": "conditions",
+        "text": "Plot 1 · Cherry Belle at 12″ × 9″ · #2 of 2 · March 27. Neighbor shade slowed growth.",
+        "bedId": "v6.0",
+        "plantingId": "v6.2~2",
+        "productId": "cherry-belle-seed",
+        "lotId": "v6.1"
+      },
+      {
+        "day": 9,
+        "commandId": "v6.15",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine.",
+        "bedId": "v6.0",
+        "automatic": true,
+        "applied": 6
+      },
+      {
+        "day": 10,
+        "commandId": "v6.16",
+        "type": "sample",
+        "text": "Plot 1 · Sent a soil sample. Report due March 31.",
+        "bedId": "v6.0"
+      },
+      {
+        "day": 10,
+        "commandId": "v6.17",
+        "type": "equip",
+        "text": "Plot 1 · Soil sensor installed.",
+        "bedId": "v6.0"
+      }
+    ],
+    "commands": [
+      {
+        "id": "v6.0",
+        "type": "build",
+        "kind": "native",
+        "x": 0,
+        "y": 0,
+        "rotated": false
+      },
+      {
+        "id": "v6.1",
+        "type": "claimSeeds"
+      },
+      {
+        "id": "v6.2",
+        "type": "plant",
+        "bedId": "v6.0",
+        "lotId": "v6.1",
+        "spot": {
+          "xIn": 12,
+          "yIn": 9,
+          "depthIn": 0.5
+        },
+        "count": 2
+      },
+      {
+        "id": "v6.3",
+        "type": "routine",
+        "bedId": "v6.0",
+        "routine": {
+          "mode": "assisted"
+        }
+      },
+      {
+        "id": "v6.4",
+        "type": "purchase",
+        "item": "meter"
+      },
+      {
+        "id": "v6.5",
+        "type": "purchase",
+        "item": "sensor"
+      },
+      {
+        "id": "v6.6",
+        "type": "purchase",
+        "item": "kit"
+      },
+      {
+        "id": "v6.7",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.8",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.9",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.10",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.11",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.12",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.13",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.14",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.15",
+        "type": "endDay"
+      },
+      {
+        "id": "v6.16",
+        "type": "sample",
+        "bedId": "v6.0"
+      },
+      {
+        "id": "v6.17",
+        "type": "equip",
+        "item": "sensor",
+        "install": true,
+        "bedId": "v6.0"
+      }
+    ]
+  },
+  "checksum": "611a6f57dd51d098f0722781d1eb152930556e6dd5d833545ab5e624f4a91a21"
+}

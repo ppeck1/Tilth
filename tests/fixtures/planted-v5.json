@@ -1,0 +1,330 @@
+{
+  "format": "tilth.garden",
+  "schema": 5,
+  "kind": "personal",
+  "simulation": "5.0.0",
+  "catalog": "1.0.0",
+  "catalogHash": "757e6120d7c6eaed6d04b09d5a4c42c833d9a686e8de51d82ab4a6a6eb598384",
+  "exportedAt": "2026-12-16T18:30:32.945Z",
+  "eventCursor": 15,
+  "garden": {
+    "worldId": "garden",
+    "seasonal": true,
+    "seedbeds": true,
+    "trays": [],
+    "layout": "plots",
+    "cuttings": [],
+    "soil": "loam",
+    "name": "trial",
+    "region": "orlando",
+    "revision": 18,
+    "day": 14,
+    "phase": "morning",
+    "coins": 246,
+    "beds": [
+      {
+        "id": "bed",
+        "kind": "native",
+        "x": 0,
+        "y": 0,
+        "rotated": false,
+        "width": 4,
+        "height": 2,
+        "watered": false,
+        "plant": null,
+        "seasonal": true,
+        "seedbed": true,
+        "moisture": 0,
+        "plants": [
+          {
+            "xIn": 24,
+            "yIn": 24,
+            "depthIn": 0.5,
+            "seasonal": true,
+            "id": "c-3",
+            "lotId": "lot",
+            "productId": "cherry-belle-seed",
+            "stage": "growing",
+            "plantedDay": 2,
+            "progress": 12,
+            "establishment": "established",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 1,
+            "pauses": 0,
+            "holeId": "c-3",
+            "seedIndex": 1,
+            "seedCount": 1,
+            "lightDebt": 0,
+            "creditN": 0,
+            "lastReason": "Growth · 2 mm and 0 N points."
+          }
+        ],
+        "fieldDay": 1,
+        "nutrition": {
+          "available": 119,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "routine": {
+          "mode": "threshold",
+          "below": 3
+        }
+      }
+    ],
+    "orders": [
+      {
+        "id": "lot",
+        "productId": "cherry-belle-seed",
+        "quantity": 1,
+        "cost": 4,
+        "orderedDay": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      }
+    ],
+    "lots": [
+      {
+        "id": "lot",
+        "productId": "cherry-belle-seed",
+        "source": "nursery",
+        "receivedDay": 2,
+        "remaining": 11
+      }
+    ],
+    "journal": [
+      {
+        "day": 1,
+        "commandId": "bed",
+        "type": "build",
+        "text": "Dug a free in-ground patch in plot 1.",
+        "bedId": "bed"
+      },
+      {
+        "day": 1,
+        "commandId": "lot",
+        "type": "order",
+        "text": "Ordered 1 × Cherry Belle seed for 4 coins. Due March 21.",
+        "productId": "cherry-belle-seed"
+      },
+      {
+        "day": 2,
+        "commandId": "c-2",
+        "type": "delivery",
+        "text": "Received 1 × Cherry Belle seed from the nursery.",
+        "productId": "cherry-belle-seed",
+        "lotId": "lot"
+      },
+      {
+        "day": 2,
+        "commandId": "c-3",
+        "type": "plant",
+        "text": "Sowed Cherry Belle in plot 1 at 24″ × 24″ · 0.5″ seed depth.",
+        "bedId": "bed",
+        "plantingId": "c-3",
+        "lotId": "lot",
+        "productId": "cherry-belle-seed",
+        "seedIndex": 1,
+        "seedCount": 1
+      },
+      {
+        "day": 2,
+        "commandId": "c-4",
+        "type": "routine",
+        "text": "Plot 1 · Watering · Assisted.",
+        "bedId": "bed"
+      },
+      {
+        "day": 2,
+        "commandId": "c-5",
+        "type": "routine",
+        "text": "Plot 1 · Watering · Below 3 mm.",
+        "bedId": "bed"
+      },
+      {
+        "day": 2,
+        "commandId": "clock-2",
+        "type": "water",
+        "text": "Plot 1 · Below 3 mm · Watered 6 mm, retained 6 mm.",
+        "bedId": "bed",
+        "automatic": true
+      },
+      {
+        "day": 4,
+        "commandId": "clock-4",
+        "type": "water",
+        "text": "Plot 1 · Below 3 mm · Watered 6 mm, retained 6 mm.",
+        "bedId": "bed",
+        "automatic": true
+      },
+      {
+        "day": 5,
+        "commandId": "clock-4",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 24″ × 24″ · Germinated below the surface.",
+        "bedId": "bed",
+        "plantingId": "c-3",
+        "productId": "cherry-belle-seed",
+        "lotId": "lot",
+        "milestone": "germination"
+      },
+      {
+        "day": 7,
+        "commandId": "clock-7",
+        "type": "water",
+        "text": "Plot 1 · Below 3 mm · Watered 6 mm, retained 6 mm.",
+        "bedId": "bed",
+        "automatic": true
+      },
+      {
+        "day": 8,
+        "commandId": "clock-7",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 24″ × 24″ · Emerged above the soil.",
+        "bedId": "bed",
+        "plantingId": "c-3",
+        "productId": "cherry-belle-seed",
+        "lotId": "lot",
+        "milestone": "emergence"
+      },
+      {
+        "day": 8,
+        "commandId": "clock-8",
+        "type": "water",
+        "text": "Plot 1 · Below 3 mm · Watered 6 mm, retained 6 mm.",
+        "bedId": "bed",
+        "automatic": true
+      },
+      {
+        "day": 10,
+        "commandId": "clock-10",
+        "type": "water",
+        "text": "Plot 1 · Below 3 mm · Watered 6 mm, retained 6 mm.",
+        "bedId": "bed",
+        "automatic": true
+      },
+      {
+        "day": 12,
+        "commandId": "clock-11",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 24″ × 24″ · Seedling established. True leaves visible.",
+        "bedId": "bed",
+        "plantingId": "c-3",
+        "productId": "cherry-belle-seed",
+        "lotId": "lot",
+        "milestone": "establishment"
+      },
+      {
+        "day": 12,
+        "commandId": "clock-12",
+        "type": "water",
+        "text": "Plot 1 · Below 3 mm · Watered 6 mm, retained 6 mm.",
+        "bedId": "bed",
+        "automatic": true
+      }
+    ],
+    "commands": [
+      {
+        "id": "bed",
+        "type": "build",
+        "x": 0,
+        "y": 0,
+        "rotated": false,
+        "kind": "native"
+      },
+      {
+        "id": "lot",
+        "type": "order",
+        "productId": "cherry-belle-seed",
+        "quantity": 1
+      },
+      {
+        "id": "c-2",
+        "type": "endDay"
+      },
+      {
+        "id": "c-3",
+        "type": "plant",
+        "bedId": "bed",
+        "lotId": "lot",
+        "count": 1,
+        "spot": {
+          "xIn": 24,
+          "yIn": 24,
+          "depthIn": 0.5
+        }
+      },
+      {
+        "id": "c-4",
+        "type": "routine",
+        "bedId": "bed",
+        "routine": {
+          "mode": "assisted"
+        }
+      },
+      {
+        "id": "c-5",
+        "type": "routine",
+        "bedId": "bed",
+        "routine": {
+          "mode": "threshold",
+          "below": 3
+        }
+      },
+      {
+        "type": "endDay",
+        "id": "clock-2"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-3"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-4"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-5"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-6"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-7"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-8"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-9"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-10"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-11"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-12"
+      },
+      {
+        "type": "endDay",
+        "id": "clock-13"
+      }
+    ]
+  },
+  "checksum": "8cc2488b2fbfd87e4114caf216379d7b495194708bf2f91e3e4a1a46e6ebdcd5"
+}

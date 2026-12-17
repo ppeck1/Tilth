@@ -1,0 +1,222 @@
+{
+  "version": 2,
+  "id": "plant.strawberry-popcorn",
+  "kind": "plant",
+  "revision": 1,
+  "status": "reference",
+  "name": "Strawberry popcorn",
+  "scientificName": "Zea mays",
+  "context": {
+    "regions": [],
+    "climate": "timing",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "corn",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": null,
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": null,
+    "light": "sun",
+    "water": null,
+    "propagation": "sow",
+    "pruning": null,
+    "residue": null,
+    "spacingCm": { "min": 30.48, "max": 30.48, "claim": "gap" },
+    "rowSpacingCm": null,
+    "seedSpacingCm": { "min": 30.48, "max": 30.48, "claim": "gap" },
+    "seedsPerSpot": { "min": 2, "max": 2, "claim": "gap" },
+    "seedDepthCm": { "min": 2.54, "max": 3.81, "claim": "sow" },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": { "min": 10.16, "max": 10.16, "claim": "thin" },
+      "keepPerSpot": { "min": 1, "max": 1, "claim": "thin" },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emerge" },
+    "maturity": null,
+    "responses": [
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "pollination"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "pick"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Popcorn",
+      "source": "packet",
+      "locator": "Product name and variety description",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Open-pollinated",
+      "source": "glossary",
+      "locator": "Open Pollinated and Heirloom",
+      "scope": "Strawberry popcorn · This supplier specifies open pollination unless its packet says hybrid. See the variety listing in the same card."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "packet",
+      "locator": "Product badges above About this variety",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Wind moves pollen from tassels onto the silks. A block of short rows catches more pollen than a single row. Gaps between kernels can indicate missed pollination.",
+      "source": "corn",
+      "locator": "Pollination and isolation",
+      "scope": "Corn. Isolation requirements vary with the corn type and nearby pollen."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Leave seed ears to dry on the plant until the husks look brown and papery. Sweet corn picked at the milky eating stage still has immature seed.",
+      "source": "kernels",
+      "locator": "Corn, page 7",
+      "scope": "Corn. Isolation requirements vary with the corn type and nearby pollen."
+    },
+    {
+      "id": "cross",
+      "topic": "pollination",
+      "text": "Keep popcorn and sweet corn apart during flowering. Cross-pollination can change the taste or popping quality of kernels on this season’s ears.",
+      "source": "corn",
+      "locator": "Pollination and isolation",
+      "scope": "Corn. Isolation requirements vary with the corn type and nearby pollen."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "The short, tapered ears look like strawberries. Ruby-red kernels cover each little cob.",
+      "source": "packet",
+      "locator": "About this variety and Harvesting",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Sow 1–1½ inches deep.",
+      "source": "packet",
+      "locator": "Plant specs · Seed depth and Growing guide",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "timing",
+      "topic": "climate",
+      "text": "Direct sow after the last expected frost once soil reaches at least 60°F.",
+      "source": "packet",
+      "locator": "Sow outdoors",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Sow 2 seeds together every 12 inches. Keep that distance between the plants you leave.",
+      "source": "packet",
+      "locator": "Plant specs · Plant spacing and Thinning",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At 4 inches tall, thin the group to one plant.",
+      "source": "packet",
+      "locator": "Growing guide · Thinning",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a site in full sun.",
+      "source": "packet",
+      "locator": "Plant specs · Sun exposure",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "emerge",
+      "topic": "growth",
+      "text": "The packet estimates 5–10 days until seedlings emerge.",
+      "source": "packet",
+      "locator": "Plant specs · Days to emerge",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "Let the ears dry on the stalk. Check for hard kernels that resist a fingernail, then finish drying the ears off the plant for popping.",
+      "source": "packet",
+      "locator": "Growing guide · Harvesting and Plant specs",
+      "scope": "Strawberry popcorn · Supplier’s description of this variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing, soil suitability and seed viability. The packet gives no separate timing for root emergence."
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "Strawberry Popcorn Corn Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/strawberry-popcorn-corn-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "glossary",
+      "kind": "packet",
+      "title": "Common Gardening Terms",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/blogs/learn/garden-glossary",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "corn",
+      "kind": "extension",
+      "title": "Growing popcorn in home gardens",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-popcorn",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "kernels",
+      "kind": "extension",
+      "title": "Vegetable Seed Saving for Home Gardeners and Small-scale Farmers",
+      "publisher": "New Mexico State University",
+      "url": "https://pubs.nmsu.edu/_h/H262.pdf#page=7",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

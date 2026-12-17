@@ -1,0 +1,384 @@
+{
+  "format": "tilth.garden",
+  "schema": 3,
+  "kind": "personal",
+  "simulation": "3.0.0",
+  "catalog": "1.0.0",
+  "catalogHash": "757e6120d7c6eaed6d04b09d5a4c42c833d9a686e8de51d82ab4a6a6eb598384",
+  "exportedAt": "2026-12-16T17:05:00.320Z",
+  "eventCursor": 25,
+  "garden": {
+    "worldId": "demo",
+    "layout": "plots",
+    "cuttings": [],
+    "soil": "loam",
+    "name": "Demonstration Garden",
+    "region": "columbus",
+    "revision": 14,
+    "day": 5,
+    "phase": "morning",
+    "coins": 112,
+    "beds": [
+      {
+        "id": "first",
+        "kind": "raised",
+        "x": 1,
+        "y": 1,
+        "rotated": false,
+        "width": 4,
+        "height": 2,
+        "watered": false,
+        "plant": null,
+        "moisture": 13,
+        "plants": [
+          {
+            "xIn": 40,
+            "yIn": 24,
+            "depthIn": 0.5,
+            "id": "plant-first",
+            "lotId": "featured",
+            "productId": "cherry-belle-seed",
+            "stage": "ready",
+            "plantedDay": 2,
+            "progress": 3,
+            "establishment": "established",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 3,
+            "pauses": 0,
+            "lastReason": "Growth · 3 mm and 1 N points."
+          }
+        ],
+        "fieldDay": 1,
+        "nutrition": { "available": 117, "roots": 0, "tops": 0, "exported": 0, "added": 0 },
+        "coverDays": 3
+      },
+      {
+        "id": "second",
+        "kind": "native",
+        "x": 7,
+        "y": 2,
+        "rotated": false,
+        "width": 4,
+        "height": 2,
+        "watered": false,
+        "plant": null,
+        "moisture": 13,
+        "plants": [
+          {
+            "xIn": 40,
+            "yIn": 24,
+            "depthIn": 1,
+            "id": "plant-second",
+            "lotId": "other",
+            "productId": "italian-roma-bush-start",
+            "stage": "growing",
+            "plantedDay": 2,
+            "progress": 0,
+            "establishment": "waiting",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 0,
+            "pauses": 3,
+            "lastReason": "A low of 25°F paused tomatoes."
+          }
+        ],
+        "fieldDay": 1,
+        "nutrition": { "available": 120, "roots": 0, "tops": 0, "exported": 0, "added": 0 },
+        "coverDays": 3
+      }
+    ],
+    "orders": [
+      {
+        "id": "featured",
+        "productId": "cherry-belle-seed",
+        "quantity": 1,
+        "cost": 4,
+        "orderedDay": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      },
+      {
+        "id": "other",
+        "productId": "italian-roma-bush-start",
+        "quantity": 1,
+        "cost": 14,
+        "orderedDay": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      }
+    ],
+    "lots": [
+      {
+        "id": "featured",
+        "productId": "cherry-belle-seed",
+        "source": "nursery",
+        "receivedDay": 2,
+        "remaining": 11
+      },
+      {
+        "id": "other",
+        "productId": "italian-roma-bush-start",
+        "source": "nursery",
+        "receivedDay": 2,
+        "remaining": 0
+      }
+    ],
+    "journal": [
+      {
+        "day": 1,
+        "commandId": "first",
+        "type": "build",
+        "text": "Built a raised bed for 120 coins in plot 1.",
+        "bedId": "first"
+      },
+      {
+        "day": 1,
+        "commandId": "second",
+        "type": "build",
+        "text": "Dug a free in-ground patch in plot 2.",
+        "bedId": "second"
+      },
+      {
+        "day": 1,
+        "commandId": "featured",
+        "type": "order",
+        "text": "Ordered 1 × Cherry Belle seed for 4 coins. Due March 21.",
+        "productId": "cherry-belle-seed"
+      },
+      {
+        "day": 1,
+        "commandId": "other",
+        "type": "order",
+        "text": "Ordered 1 × Italian Roma Bush start for 14 coins. Due March 21.",
+        "productId": "italian-roma-bush-start"
+      },
+      {
+        "day": 2,
+        "commandId": "arrival",
+        "type": "delivery",
+        "text": "Received 1 × Cherry Belle seed from the nursery.",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured"
+      },
+      {
+        "day": 2,
+        "commandId": "arrival",
+        "type": "delivery",
+        "text": "Received 1 × Italian Roma Bush start from the nursery.",
+        "productId": "italian-roma-bush-start",
+        "lotId": "other"
+      },
+      {
+        "day": 2,
+        "commandId": "plant-first",
+        "type": "plant",
+        "text": "Sowed Cherry Belle in plot 1 at 40″ × 24″ · 0.5″ seed depth.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "lotId": "featured",
+        "productId": "cherry-belle-seed"
+      },
+      {
+        "day": 2,
+        "commandId": "plant-second",
+        "type": "plant",
+        "text": "Transplanted Italian Roma Bush in plot 2 at 40″ × 24″ · 1″ stem buried.",
+        "bedId": "second",
+        "plantingId": "plant-second",
+        "lotId": "other",
+        "productId": "italian-roma-bush-start"
+      },
+      {
+        "day": 2,
+        "commandId": "water-0",
+        "type": "water",
+        "text": "Watered plot 1. Added 6 mm, retained 6 mm.",
+        "bedId": "first"
+      },
+      {
+        "day": 2,
+        "commandId": "water-second",
+        "type": "water",
+        "text": "Watered plot 2. Added 6 mm, retained 6 mm.",
+        "bedId": "second"
+      },
+      {
+        "day": 3,
+        "commandId": "sleep-0",
+        "type": "conditions",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · March 21. Growth · 3 mm and 1 N points. 0 mm rain · 10 mm stored.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured"
+      },
+      {
+        "day": 3,
+        "commandId": "sleep-0",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · Germinated below the surface.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured",
+        "milestone": "germination"
+      },
+      {
+        "day": 3,
+        "commandId": "sleep-0",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · Emerged above the soil.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured",
+        "milestone": "emergence"
+      },
+      {
+        "day": 3,
+        "commandId": "sleep-0",
+        "type": "conditions",
+        "text": "Plot 2 · Italian Roma Bush at 40″ × 24″ · March 21. A low of 28°F paused tomatoes. 0 mm rain · 10 mm stored.",
+        "bedId": "second",
+        "plantingId": "plant-second",
+        "productId": "italian-roma-bush-start",
+        "lotId": "other"
+      },
+      {
+        "day": 3,
+        "commandId": "water-1",
+        "type": "water",
+        "text": "Watered plot 1. Added 6 mm, retained 6 mm.",
+        "bedId": "first"
+      },
+      {
+        "day": 4,
+        "commandId": "sleep-1",
+        "type": "cover",
+        "text": "Plot 1 · A volunteer appeared after two cool, damp days. Check the soil beside your crop.",
+        "bedId": "first"
+      },
+      {
+        "day": 4,
+        "commandId": "sleep-1",
+        "type": "conditions",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · March 22. Growth · 3 mm and 1 N points. 3 mm rain · 13 mm stored.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured"
+      },
+      {
+        "day": 4,
+        "commandId": "sleep-1",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · Seedling established.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured",
+        "milestone": "establishment"
+      },
+      {
+        "day": 4,
+        "commandId": "sleep-1",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · Growing.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured"
+      },
+      {
+        "day": 4,
+        "commandId": "sleep-1",
+        "type": "cover",
+        "text": "Plot 2 · A volunteer appeared after two cool, damp days. Check the soil beside your crop.",
+        "bedId": "second"
+      },
+      {
+        "day": 4,
+        "commandId": "sleep-1",
+        "type": "conditions",
+        "text": "Plot 2 · Italian Roma Bush at 40″ × 24″ · March 22. A low of 26°F paused tomatoes. 3 mm rain · 10 mm stored.",
+        "bedId": "second",
+        "plantingId": "plant-second",
+        "productId": "italian-roma-bush-start",
+        "lotId": "other"
+      },
+      {
+        "day": 4,
+        "commandId": "water-2",
+        "type": "water",
+        "text": "Watered plot 1. Added 6 mm, retained 3 mm.",
+        "bedId": "first"
+      },
+      {
+        "day": 5,
+        "commandId": "sleep-2",
+        "type": "conditions",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · March 23. Growth · 3 mm and 1 N points. 12 mm rain · 13 mm stored.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured"
+      },
+      {
+        "day": 5,
+        "commandId": "sleep-2",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 40″ × 24″ · Ready for harvest.",
+        "bedId": "first",
+        "plantingId": "plant-first",
+        "productId": "cherry-belle-seed",
+        "lotId": "featured"
+      },
+      {
+        "day": 5,
+        "commandId": "sleep-2",
+        "type": "conditions",
+        "text": "Plot 2 · Italian Roma Bush at 40″ × 24″ · March 23. A low of 25°F paused tomatoes. 12 mm rain · 13 mm stored.",
+        "bedId": "second",
+        "plantingId": "plant-second",
+        "productId": "italian-roma-bush-start",
+        "lotId": "other"
+      }
+    ],
+    "commands": [
+      { "id": "first", "type": "build", "kind": "raised", "x": 1, "y": 1, "rotated": false },
+      { "id": "second", "type": "build", "kind": "native", "x": 7, "y": 2, "rotated": false },
+      { "id": "featured", "type": "order", "productId": "cherry-belle-seed", "quantity": 1 },
+      { "id": "other", "type": "order", "productId": "italian-roma-bush-start", "quantity": 1 },
+      { "id": "arrival", "type": "endDay" },
+      {
+        "id": "plant-first",
+        "type": "plant",
+        "bedId": "first",
+        "lotId": "featured",
+        "spot": { "xIn": 40, "yIn": 24, "depthIn": 0.5 }
+      },
+      {
+        "id": "plant-second",
+        "type": "plant",
+        "bedId": "second",
+        "lotId": "other",
+        "spot": { "xIn": 40, "yIn": 24, "depthIn": 1 }
+      },
+      { "id": "water-0", "type": "water", "bedId": "first" },
+      { "id": "water-second", "type": "water", "bedId": "second" },
+      { "id": "sleep-0", "type": "endDay" },
+      { "id": "water-1", "type": "water", "bedId": "first" },
+      { "id": "sleep-1", "type": "endDay" },
+      { "id": "water-2", "type": "water", "bedId": "first" },
+      { "id": "sleep-2", "type": "endDay" }
+    ]
+  },
+  "checksum": "726fc5f5c2a9e29099dc42d2d08700a6f0804243a6f795ed329aee81c56f4329"
+}

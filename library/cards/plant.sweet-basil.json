@@ -1,0 +1,225 @@
+{
+  "version": 2,
+  "id": "plant.sweet-basil",
+  "kind": "plant",
+  "revision": 2,
+  "status": "reference",
+  "name": "Sweet basil",
+  "scientificName": "Ocimum basilicum",
+  "context": {
+    "regions": [],
+    "climate": "frost",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": "drainage",
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "herbs",
+      "type": null,
+      "breeding": null,
+      "heirloom": null,
+      "engineering": null,
+      "pollination": "cross",
+      "seedHarvest": null
+    },
+    "habit": "annual",
+    "light": "sun",
+    "water": "roots",
+    "propagation": "sow",
+    "pruning": "trim",
+    "residue": null,
+    "spacingCm": {
+      "min": 15.24,
+      "max": 30.48,
+      "claim": "gap"
+    },
+    "rowSpacingCm": null,
+    "seedSpacingCm": null,
+    "seedsPerSpot": null,
+    "seedDepthCm": {
+      "min": 0.635,
+      "max": 0.635,
+      "claim": "sow"
+    },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": "moist",
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "method": null,
+      "heightCm": null,
+      "keepPerSpot": null
+    },
+    "successionDays": null,
+    "emergenceDays": null,
+    "maturity": null,
+    "responses": [
+      {
+        "stage": "sowing",
+        "factor": "cold",
+        "claim": "frost"
+      },
+      {
+        "stage": "emergence",
+        "factor": "water",
+        "claim": "moist"
+      },
+      {
+        "stage": "seedling",
+        "factor": "crowding",
+        "claim": "gap"
+      },
+      {
+        "stage": "vegetative",
+        "factor": "canopy",
+        "claim": "trim"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "cross",
+      "topic": "pollination",
+      "text": "Insects move pollen between basil plants. Different varieties can cross when they flower together.",
+      "source": "seed-chart",
+      "locator": "Basil row and key",
+      "scope": "Sweet basil in general. The variety is unknown."
+    },
+    {
+      "id": "features",
+      "topic": "identification",
+      "text": "Sweet basil belongs to the mint family. Its aromatic leaves can have a scent reminiscent of cloves.",
+      "source": "guide",
+      "locator": "Introduction and Harvesting",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "seedling",
+      "topic": "observation",
+      "text": "Watch the first pair of broad seed leaves. Each looks like a D, with the two straight edges facing each other.",
+      "source": "guide",
+      "locator": "Planting, Direct seeding",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "annual",
+      "topic": "growth",
+      "text": "Basil is a tender annual. It eventually flowers and finishes its life cycle even if it grows indoors.",
+      "source": "guide",
+      "locator": "Bringing basil indoors",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a sunny site with six to eight hours of bright light each day.",
+      "source": "guide",
+      "locator": "Introduction",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "drainage",
+      "topic": "soil",
+      "text": "Choose soil that drains freely. A container needs drainage holes.",
+      "source": "guide",
+      "locator": "Introduction and Watering",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "frost",
+      "topic": "climate",
+      "text": "Wait until the risk of spring frost has passed before direct sowing outdoors.",
+      "source": "guide",
+      "locator": "Planting, Direct seeding",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Cover seed with ¼ inch of soil. For a head start, sow indoors six to eight weeks before planting out.",
+      "source": "guide",
+      "locator": "Planting, Direct seeding and Starting seeds indoors",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "moist",
+      "topic": "water",
+      "text": "Keep the seedbed moist while seedlings emerge.",
+      "source": "guide",
+      "locator": "Planting, Direct seeding",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "Thin or move seedlings when two to three pairs of true leaves appear above the seed leaves.",
+      "source": "guide",
+      "locator": "Planting, Direct seeding",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Leave 6–12 inches between established plants.",
+      "source": "guide",
+      "locator": "Planting, Direct seeding",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "roots",
+      "topic": "water",
+      "text": "Water deeply enough to reach the roots. Check containers more often, since they can dry faster than beds.",
+      "source": "guide",
+      "locator": "Watering",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "trim",
+      "topic": "pruning",
+      "text": "If you grow basil for its leaves, trim it regularly. Flowering and seed production bring woodier stems and fewer leaves.",
+      "source": "guide",
+      "locator": "Pruning",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "Pick young leaves as needed. When taking a whole stem, cut above a pair of leaves and watch for new growth.",
+      "source": "guide",
+      "locator": "Harvesting",
+      "scope": "Sweet basil in Minnesota gardens. Check local conditions and the chosen variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "The cultivar, germination rate and days to harvest under local conditions.",
+    "The cited guide gives germination timing without distinguishing the first root from visible emergence."
+  ],
+  "sources": [
+    {
+      "id": "seed-chart",
+      "kind": "seed-library",
+      "title": "Crop-Specific Seed Saving Guide",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://www.wetcc.edu/wp-content/uploads/2026/06/Crop-specific-seed-saving-guide.pdf",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "guide",
+      "kind": "extension",
+      "title": "Growing basil in home gardens",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

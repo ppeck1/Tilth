@@ -1,0 +1,13 @@
+.stall-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-wrap: anywhere;
+  font:
+    400 26px/1 'VT323',
+    monospace;
+  background: #fdf1c6;
+  border-top: 9px solid;
+  border-image: repeating-linear-gradient(to right, #bf5846 0 28px, #fff7da 28px 56px) 9;
+  padding: 12px;
+}

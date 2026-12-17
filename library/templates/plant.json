@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "id": "plant.replace-me",
+  "kind": "plant",
+  "revision": 1,
+  "status": "draft",
+  "name": "TODO Common name",
+  "scientificName": null,
+  "context": {
+    "regions": [
+      {
+        "id": "replace-me",
+        "claim": "local"
+      }
+    ],
+    "climate": "season",
+    "soil": {
+      "textures": [
+        {
+          "id": "replace-me",
+          "claim": "texture"
+        }
+      ],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "plant",
+      "type": null,
+      "breeding": null,
+      "heirloom": null,
+      "engineering": null,
+      "pollination": null,
+      "seedHarvest": null
+    },
+    "habit": null,
+    "light": null,
+    "water": null,
+    "propagation": null,
+    "pruning": null,
+    "residue": null,
+    "spacingCm": null,
+    "rowSpacingCm": null,
+    "seedSpacingCm": null,
+    "seedsPerSpot": null,
+    "seedDepthCm": null,
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": null,
+      "heightCm": null,
+      "keepPerSpot": null,
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": null,
+    "maturity": null,
+    "responses": []
+  },
+  "claims": [
+    {
+      "id": "features",
+      "topic": "identification",
+      "text": "TODO Name the crop and distinguishing cultivar traits.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "position",
+      "topic": "observation",
+      "text": "TODO Describe what to look for at a named stage.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "local",
+      "topic": "region",
+      "text": "TODO Give guidance for one supported area. Remove this claim and its context entry if unavailable.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "season",
+      "topic": "climate",
+      "text": "TODO Explain a supported seasonal pattern. Remove this claim and set climate to null if unavailable.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    },
+    {
+      "id": "texture",
+      "topic": "soil",
+      "text": "TODO Explain implications for one supported soil texture. Remove this claim and its context entry if unavailable.",
+      "source": "guide",
+      "locator": "TODO Exact section, page, table or figure",
+      "scope": "TODO Relevant crop, region, setting and limits"
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": ["TODO List a specific gap or use an empty array."],
+  "sources": [
+    {
+      "id": "guide",
+      "kind": "extension",
+      "title": "TODO Full source title",
+      "publisher": "TODO Publishing institution",
+      "url": "https://replace-me.invalid/page",
+      "accessed": "YYYY-MM-DD"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+dialog#panel.tending {
+  width: min(800px, 95vw);
+}
+.tend-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 24px;
+}
+.tend-stock {
+  scroll-margin: 20px;
+}
+.thin-reminder {
+  border: 1px solid #b87946;
+  background: #f7e6b5;
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+}
+.thin-reminder button {
+  margin-top: 6px;
+}
+.tend-info p {
+  margin: 6px 0 9px;
+}
+.tend-info progress {
+  margin: 3px 0;
+}
+.tend-info .inline,
+.tend-layout .inline {
+  gap: 8px;
+}
+.tending .inline button {
+  font-size: 17px;
+  padding-inline: 10px;
+}
+.tend-info .forecast,
+.residue,
+.soil-pools div {
+  background: #f6e3b4;
+  border: 1px solid #d8a469;
+  border-radius: 4px;
+  padding: 9px 12px;
+}
+.tend-info .forecast {
+  margin: 10px 0 12px;
+  background: #edf0c6;
+  border-color: #b7bd79;
+}
+.soil-pools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.soil-pools div {
+  text-align: center;
+  padding: 8px 4px;
+}
+.soil-pools dt {
+  font-size: 14px;
+}
+.soil-pools dd {
+  font: 700 25px var(--pixel);
+  margin: 3px 0;
+}
+.tend-stock {
+  margin-top: 16px;
+  border-top: 2px dashed #ab774b;
+  padding-top: 13px;
+}
+.tend-stock summary {
+  font: 700 22px var(--pixel);
+  cursor: pointer;
+}
+.tend-stock .inline {
+  margin-top: 12px;
+}
+@media (min-width: 800px) {
+  .sowing footer {
+    margin-top: 11px;
+  }
+  .tending .tend-stock {
+    margin-top: 12px;
+    padding-top: 9px;
+  }
+}
+@media (max-width: 660px) {
+  .tend-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .tending .plot-surface:not(.tall) {
+    max-width: min(calc(100% - 28px), 244px);
+  }
+  .tend-layout .plot-picker {
+    margin-bottom: 5px;
+  }
+  .tending .inline button {
+    flex: auto;
+  }
+  .tending .plot-picker .plot-surface.tall {
+    max-width: 85px;
+  }
+}
+.tend-layout > *,
+.plot-crop > div {
+  min-width: 0;
+}
+.plot-crop {
+  display: grid;
+  grid-template-columns: 31% minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+}
+.plot-crop .whole-plant {
+  width: calc(100% - 12px);
+  margin: 6px;
+}
+#panel .plot-crop h3 {
+  font-size: 20px;
+}
+#panel .plot-crop p {
+  font-size: 15px;
+  line-height: 1.2;
+  margin: 4px auto;
+}
+#panel .plot-crop small {
+  font-size: 13px;
+}
+#panel .plot-crop .depth-caption {
+  font-size: 14px;
+  line-height: 1.3;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+#panel .tend-stock summary {
+  font-size: 19px;
+  padding: 8px 9px;
+  cursor: pointer;
+  border-radius: 5px;
+  color: #24482d;
+  border: 2px solid #748149;
+  background: #eef0bd;
+}
+#panel .tend-stock summary small {
+  display: inline;
+  font:
+    500 13px 'Segoe UI',
+    sans-serif;
+  float: right;
+  margin-top: 3px;
+}
+#panel .tend-stock {
+  border: 0;
+  padding-top: 0;
+}
+#panel .plot-log-bar {
+  padding-top: 9px;
+  border-top: 2px dashed #ca965b;
+  margin: 12px 0 0;
+}
+#panel .plot-log-bar button {
+  font-size: 16px;
+  padding-inline: 7px;
+}
+#panel .garden-extra {
+  margin: 10px 0 2px;
+}
+#panel .garden-extra summary {
+  width: fit-content;
+  cursor: pointer;
+  padding: 5px 1px;
+  color: #674627;
+  font: 600 17px var(--pixel);
+}
+.garden-extra .inline {
+  margin-top: 8px;
+}
+.bed-care {
+  border-top: 2px dashed #ba8554;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 10px 24px;
+  margin-top: 15px;
+  padding-top: 9px;
+  align-items: center;
+}
+.bed-care .inline {
+  grid-column: 1/-1;
+}
+#panel .bed-care .inline button {
+  flex: 1 1 auto;
+  font-size: 16px;
+  min-height: 39px;
+}
+.plot-weeds {
+  grid-column: 1/-1;
+}
+#panel .plot-sign {
+  margin-top: 0;
+}
+.hand-water {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: end;
+}
+#panel .hand-water .garden-hour {
+  margin: 0;
+  flex: auto;
+}
+#panel .hand-water label {
+  display: block;
+  font-size: 15px;
+}
+#panel .hand-water select {
+  margin-top: 3px;
+}
+#panel .hand-water button {
+  align-self: flex-end;
+  min-height: 38px;
+  max-width: 54%;
+  font-size: 17px;
+  padding-inline: 8px;
+}
+.clear-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin-top: 8px;
+}
+#panel .clear-options label {
+  margin: 0;
+  font-size: 14px;
+}
+#panel .clear-options select {
+  width: 100%;
+  min-width: 0;
+  font-size: 16px;
+  padding-inline: 4px;
+}
+#panel.clearing .hand-frame {
+  max-width: min(45dvh, 365px);
+}
+@media (max-width: 660px) {
+  .bed-care {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #panel.tending section {
+    padding: 13px 14px;
+  }
+  #panel .tend-stock {
+    margin-top: 9px;
+  }
+  #panel .tend-layout .inline button {
+    min-height: 40px;
+  }
+  #panel.tending .thin-reminder {
+    padding: 7px;
+  }
+  .tend-layout {
+    gap: 12px;
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "version": 2,
+  "id": "plant.italian-roma-bush",
+  "kind": "plant",
+  "revision": 3,
+  "status": "reference",
+  "name": "Italian Roma Bush tomato",
+  "scientificName": "Solanum lycopersicum",
+  "context": {
+    "regions": [
+      {
+        "id": "columbus",
+        "claim": "ohio"
+      },
+      {
+        "id": "orlando",
+        "claim": "florida"
+      }
+    ],
+    "climate": "season",
+    "soil": {
+      "textures": [
+        {
+          "id": "sand",
+          "claim": "sand"
+        },
+        {
+          "id": "clay",
+          "claim": "clay"
+        }
+      ],
+      "ph": { "min": 5.5, "max": 7, "claim": "soil" },
+      "drainage": null,
+      "fertility": "nitrogen",
+      "organicMatter": "compost"
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "tomatoes",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": "heritage",
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": "habit",
+    "light": "light",
+    "water": "moisture",
+    "propagation": "seed",
+    "pruning": "prune",
+    "residue": "residue",
+    "spacingCm": { "min": 60.96, "max": 60.96, "claim": "spacing" },
+    "rowSpacingCm": { "min": 91.44, "max": 91.44, "claim": "spacing" },
+    "seedSpacingCm": { "min": 60.96, "max": 60.96, "claim": "spacing" },
+    "seedsPerSpot": { "min": 3, "max": 3, "claim": "spacing" },
+    "seedDepthCm": { "min": 0.635, "max": 0.635, "claim": "seed" },
+    "seedbed": {
+      "seedQuality": "quality",
+      "moisture": "air",
+      "directSowSoilF": {
+        "value": 60,
+        "comparison": "at-least",
+        "claim": "outside"
+      },
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": { "min": 5.08, "max": 5.08, "claim": "thin" },
+      "keepPerSpot": { "min": 1, "max": 1, "claim": "thin" },
+      "method": "snip"
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emergence" },
+    "maturity": {
+      "min": 80,
+      "max": 80,
+      "claim": "harvest",
+      "from": "transplant"
+    },
+    "responses": [
+      { "stage": "germination", "factor": "water", "claim": "air" },
+      { "stage": "seedling", "factor": "light", "claim": "light-start" },
+      { "stage": "transplant", "factor": "acclimation", "claim": "acclimate" },
+      { "stage": "transplant", "factor": "cold", "claim": "cold" },
+      { "stage": "transplant", "factor": "roots", "claim": "roots" },
+      { "stage": "transplant", "factor": "rotation", "claim": "rotation" },
+      { "stage": "vegetative", "factor": "canopy", "claim": "canopy" },
+      { "stage": "vegetative", "factor": "nutrition", "claim": "nitrogen" },
+      { "stage": "flowering", "factor": "canopy", "claim": "prune" },
+      { "stage": "flowering", "factor": "heat", "claim": "heat" },
+      { "stage": "flowering", "factor": "pollination", "claim": "set" },
+      { "stage": "fruiting", "factor": "water", "claim": "moisture" },
+      { "stage": "harvest", "factor": "quality", "claim": "harvest" },
+      { "stage": "postharvest", "factor": "residue", "claim": "residue" }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Determinate · Bush",
+      "source": "roma",
+      "locator": "Product name and variety description",
+      "scope": "Italian Roma Bush tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Open-pollinated",
+      "source": "glossary",
+      "locator": "Open Pollinated and Heirloom",
+      "scope": "Italian Roma Bush tomato · This supplier specifies open pollination unless its packet says hybrid. See the variety listing in the same card."
+    },
+    {
+      "id": "heritage",
+      "topic": "identification",
+      "text": "Heirloom",
+      "source": "roma",
+      "locator": "About this variety",
+      "scope": "Italian Roma Bush tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "roma",
+      "locator": "Product badges above About this variety",
+      "scope": "Italian Roma Bush tomato · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Tomato flowers usually pollinate themselves.",
+      "source": "tomatoes",
+      "locator": "Plant types · Self-pollinating plants",
+      "scope": "Tomatoes generally. Seed traits depend on the parent plants."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Let the fruit ripen fully for seed. Scoop out the seeds and surrounding gel, then clean and dry the seeds.",
+      "source": "tomatoes",
+      "locator": "Saving seeds · Tomatoes",
+      "scope": "Tomatoes generally. Seed traits depend on the parent plants."
+    },
+    {
+      "id": "fruit",
+      "topic": "identification",
+      "text": "A compact tomato with oblong red fruit and relatively few seeds.",
+      "source": "roma",
+      "locator": "About Italian Roma Bush Tomato Seeds",
+      "scope": "Italian Roma Bush seed packet"
+    },
+    {
+      "id": "shoot",
+      "topic": "observation",
+      "text": "Look in the angle where a leaf joins the main stem. A new stem growing there is a sucker.",
+      "source": "pruning",
+      "locator": "How to Remove Suckers",
+      "scope": "Tomato side shoots"
+    },
+    {
+      "id": "habit",
+      "topic": "growth",
+      "text": "This determinate variety ripens much of its fruit around the same time.",
+      "source": "roma",
+      "locator": "Product description and variety information",
+      "scope": "Italian Roma Bush seed packet"
+    },
+    {
+      "id": "light",
+      "topic": "light",
+      "text": "Give it full sun.",
+      "source": "roma",
+      "locator": "Plant specs, Sun exposure",
+      "scope": "Italian Roma Bush seed packet"
+    },
+    {
+      "id": "season",
+      "topic": "climate",
+      "text": "Tomatoes need a long, warm growing season. Wait for warm soil and the end of frost risk before transplanting.",
+      "source": "umtom",
+      "locator": "Quick facts and Introduction",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "ohio",
+      "topic": "region",
+      "text": "For central Ohio, the extension table suggests moving tomato starts outdoors around May 15 in a typical year.",
+      "source": "ohio",
+      "locator": "Table 2, Tomatoes, Set Plants In Garden",
+      "scope": "Central Ohio, typical season for tomato transplants"
+    },
+    {
+      "id": "florida",
+      "topic": "region",
+      "text": "For supported tomatoes in central Florida, planting windows are January to February and August to September.",
+      "source": "fl",
+      "locator": "Page 8, Tomatoes (supported) row, Central column",
+      "scope": "Central Florida, supported tomatoes"
+    },
+    {
+      "id": "soil",
+      "topic": "soil",
+      "text": "The suggested soil pH range is 5.5 to 7. Use a soil test to see where your bed falls.",
+      "source": "umtom",
+      "locator": "Soil pH and fertility",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "nitrogen",
+      "topic": "soil",
+      "text": "Excess nitrogen can give you a leafy plant that is slow to set fruit. Base phosphorus and potassium additions on a soil test.",
+      "source": "umtom",
+      "locator": "Soil testing, fertilizer and mulch",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "compost",
+      "topic": "soil",
+      "text": "Compost adds organic matter and can reduce the need for fertilizer.",
+      "source": "umtom",
+      "locator": "Soil testing, fertilizer and mulch",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "sand",
+      "topic": "water",
+      "text": "Very sandy beds may need more frequent watering. Check the root zone first.",
+      "source": "umtom",
+      "locator": "Watering",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "clay",
+      "topic": "water",
+      "text": "In heavy clay, a given amount of water may wet a shallower layer than in sand. Check beneath the surface.",
+      "source": "umtom",
+      "locator": "Watering",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "moisture",
+      "topic": "water",
+      "text": "Keep moisture steady as fruit grows. Big swings can contribute to blossom-end rot.",
+      "source": "umtom",
+      "locator": "Watering",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "seed",
+      "topic": "propagation",
+      "text": "Start seed indoors 4 to 6 weeks before transplanting. Sow a quarter inch deep.",
+      "source": "roma",
+      "locator": "Planting details, Start Indoors and Seed Depth",
+      "scope": "Italian Roma Bush seed packet"
+    },
+    {
+      "id": "spacing",
+      "topic": "spacing",
+      "text": "For direct sowing, space groups of three seeds 24 inches apart. Allow 36 inches between rows.",
+      "source": "roma",
+      "locator": "Planting details, Seed Spacing, Row Spacing and Thinning",
+      "scope": "Italian Roma Bush seed packet"
+    },
+    {
+      "id": "emergence",
+      "topic": "growth",
+      "text": "The packet estimates 5 to 10 days to emergence.",
+      "source": "roma",
+      "locator": "Plant specs, Days to emerge",
+      "scope": "Italian Roma Bush seed packet"
+    },
+    {
+      "id": "prune",
+      "topic": "pruning",
+      "text": "Once you reach the first flower cluster, leave higher suckers on this determinate plant. Removing them offers no expected yield gain.",
+      "source": "pruning",
+      "locator": "How to Remove Suckers, determinate tomatoes",
+      "scope": "Determinate tomato guidance"
+    },
+    {
+      "id": "cutting",
+      "topic": "propagation",
+      "text": "A side shoot that has developed roots can become another tomato plant. Rooting and surviving a move into a bed are separate milestones.",
+      "source": "mississippi",
+      "locator": "Paragraph on a second planting with rooted cuttings",
+      "scope": "General tomato guidance, no cultivar-specific survival rate"
+    },
+    {
+      "id": "harvest",
+      "topic": "harvest",
+      "text": "Expect around 80 days from transplanting. Check for red fruit that gives slightly to a gentle squeeze.",
+      "source": "roma",
+      "locator": "Plant specs, Days to maturity and Growing & Harvesting",
+      "scope": "Italian Roma Bush seed packet"
+    },
+    {
+      "id": "residue",
+      "topic": "residue",
+      "text": "As plant remains decay, soil organisms can release nitrogen or tie it up for a while. The balance depends in part on the carbon and nitrogen in the material.",
+      "source": "residues",
+      "locator": "Discussion of carbon-to-nitrogen ratios and decomposition",
+      "scope": "General decomposition process, no crop-specific nutrient credit"
+    },
+    {
+      "id": "quality",
+      "topic": "germination",
+      "text": "Older seed may lose vigor or fail to germinate. A seed lot’s age alone cannot predict how many seedlings will come up.",
+      "source": "osuseed",
+      "locator": "Germination, factors affecting germination, seed age",
+      "scope": "General seed physiology. Viability of this packet is unknown."
+    },
+    {
+      "id": "air",
+      "topic": "water",
+      "text": "Seeds need moisture, oxygen and a suitable temperature. The first tiny root can grow underground before you see a shoot.",
+      "source": "osuseed",
+      "locator": "Germination, first two paragraphs",
+      "scope": "General seed physiology. The moisture needed at this depth has not been measured."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At 2 inches tall, keep one seedling per group, 24 inches apart.",
+      "source": "roma",
+      "locator": "Planting details, Thinning",
+      "scope": "Italian Roma Bush Tomato Seeds packet"
+    },
+    {
+      "id": "snip",
+      "topic": "thinning",
+      "text": "Cut surplus seedlings at soil level with small scissors. This leaves the roots of nearby keepers undisturbed.",
+      "source": "snipping",
+      "locator": "Thinning tips, step 3 and photo caption",
+      "scope": "Vegetable seedlings in general, Florida guidance"
+    },
+    {
+      "id": "outside",
+      "topic": "propagation",
+      "text": "Direct sowing is an option in mild climates. Wait until 1 to 2 weeks after the usual last frost and check that soil has reached at least 60°F.",
+      "source": "roma",
+      "locator": "Planting details, Direct Sow",
+      "scope": "Italian Roma Bush packet, outdoor sowing guidance"
+    },
+    {
+      "id": "light-start",
+      "topic": "light",
+      "text": "Without bright overhead light, indoor seedlings can stretch and lean.",
+      "source": "umtom",
+      "locator": "Starting seeds indoors, steps 4 and 5",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "acclimate",
+      "topic": "propagation",
+      "text": "Acclimate indoor starts gradually. Begin sheltered from wind with a few hours of sun, increase exposure over a week or two and bring them in if nights approach freezing.",
+      "source": "umtom",
+      "locator": "Starting seeds indoors, steps 7 and 8",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "cold",
+      "topic": "climate",
+      "text": "Frost can injure exposed tomato shoots. Wait for warm soil and an end to frost risk before setting plants out.",
+      "source": "maryland",
+      "locator": "Hardiness and Planting",
+      "scope": "Home-grown tomatoes, Maryland guidance. Degree of injury varies."
+    },
+    {
+      "id": "roots",
+      "topic": "propagation",
+      "text": "Long, leggy tomatoes can root along buried stem. Keep the upper leaves above ground and avoid putting the root ball deep in cold soil.",
+      "source": "maryland",
+      "locator": "Growing and care of tomatoes, transplanting and horizontal planting",
+      "scope": "Tomato transplants. Other crops may respond differently to stem burial."
+    },
+    {
+      "id": "rotation",
+      "topic": "prevention",
+      "text": "Check previous crops before choosing a bed. Minnesota advises keeping tomatoes out of soil that grew tomatoes, potatoes, peppers, eggplants or tomatillos in the past 3 to 4 years.",
+      "source": "umtom",
+      "locator": "Transplanting, Location",
+      "scope": "Garden tomatoes, Minnesota extension guidance"
+    },
+    {
+      "id": "canopy",
+      "topic": "growth",
+      "text": "Bush tomatoes stop growing at their tips when flower clusters form there. Look for those clusters before deciding what to trim.",
+      "source": "umtom",
+      "locator": "Bush-type (determinate), terminal growing point",
+      "scope": "General determinate tomato habit"
+    },
+    {
+      "id": "heat",
+      "topic": "climate",
+      "text": "Sustained air temperatures above 85°F by day and 70°F at night can stress flowering tomatoes. Watch for dropped blossoms.",
+      "source": "hot-days",
+      "locator": "Hot day and nighttime temperatures cause flowers to drop",
+      "scope": "Tomatoes generally, no exact cultivar threshold or yield estimate"
+    },
+    {
+      "id": "set",
+      "topic": "pollination",
+      "text": "Heat can interfere with pollination. Follow each cluster to see whether fruit begins to form, even when flowers stay on the plant.",
+      "source": "hot-days",
+      "locator": "Hot day and nighttime temperatures cause flowers to drop",
+      "scope": "Tomatoes generally. Flower count alone cannot predict fruit count."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Germination, cutting establishment and transplant survival for this cultivar and site.",
+    "Exact spacing penalty, nutrient return from residues and local pest pressure.",
+    "The packet uses 5 to 10 days for both emergence and germination. It gives no separate timing for the first root underground.",
+    "No measured seed lot vigor, heat tolerance or fruit set rate for this planting."
+  ],
+  "sources": [
+    {
+      "id": "glossary",
+      "kind": "packet",
+      "title": "Common Gardening Terms",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/blogs/learn/garden-glossary",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "tomatoes",
+      "kind": "extension",
+      "title": "Saving vegetable seeds",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "roma",
+      "kind": "packet",
+      "title": "Italian Roma Bush Tomato Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/italian-roma-bush-tomato-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "pruning",
+      "kind": "extension",
+      "title": "Pruning Tomatoes in the Home Garden",
+      "publisher": "Iowa State University Extension and Outreach",
+      "url": "https://yardandgarden.extension.iastate.edu/how-to/pruning-tomatoes-home-garden",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "umtom",
+      "kind": "extension",
+      "title": "Growing tomatoes in home gardens",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "ohio",
+      "kind": "extension",
+      "title": "Planning for the Garden",
+      "publisher": "Ohio State University Extension",
+      "url": "https://wayne.osu.edu/sites/wayne/files/imce/Program_Pages/ANR/Garden/Planning%20and%20Planting%20%20the%20Garden.pdf",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "fl",
+      "kind": "extension",
+      "title": "Florida Vegetable Gardening Guide",
+      "publisher": "University of Florida IFAS Extension",
+      "url": "https://ask.ifas.ufl.edu/publication/VH021/pdf#page=8",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "mississippi",
+      "kind": "extension",
+      "title": "Tomatoes",
+      "publisher": "Mississippi State University Extension Service",
+      "url": "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/tomatoes",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "residues",
+      "kind": "extension",
+      "title": "Soil organic matter in cropping systems",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-organic-matter-in-cropping-systems",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "osuseed",
+      "kind": "extension",
+      "title": "Reproductive plant parts",
+      "publisher": "Oregon State University Extension Service",
+      "url": "https://extension.oregonstate.edu/catalog/em-9900-reproductive-plant-parts",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "snipping",
+      "kind": "extension",
+      "title": "Thinning Vegetable Seedlings",
+      "publisher": "UF/IFAS Extension Escambia County",
+      "url": "https://blogs.ifas.ufl.edu/escambiaco/2014/09/30/thinning-vegetable-seedlings-2/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "maryland",
+      "kind": "extension",
+      "title": "Growing Tomatoes in a Home Garden",
+      "publisher": "University of Maryland Extension",
+      "url": "https://www.extension.umd.edu/resource/growing-tomatoes-home-garden",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "hot-days",
+      "kind": "extension",
+      "title": "How excessive heat affects the vegetable garden",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-excessive-heat-affects-the-vegetable-garden",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

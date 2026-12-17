@@ -1,0 +1,351 @@
+{
+  "format": "tilth.garden",
+  "schema": 7,
+  "kind": "personal",
+  "simulation": "7.0.0",
+  "catalog": "1.0.0",
+  "catalogHash": "757e6120d7c6eaed6d04b09d5a4c42c833d9a686e8de51d82ab4a6a6eb598384",
+  "exportedAt": "2026-12-16T19:30:48.820Z",
+  "eventCursor": 15,
+  "garden": {
+    "worldId": "old-plot",
+    "memory": true,
+    "living": true,
+    "stock": {
+      "pyrethroid": 0
+    },
+    "samples": [],
+    "purchases": [
+      {
+        "id": "spray",
+        "item": "pyrethroid",
+        "cost": 16,
+        "day": 1,
+        "dueDay": 2,
+        "status": "delivered"
+      }
+    ],
+    "seasonal": true,
+    "seedbeds": true,
+    "trays": [],
+    "layout": "plots",
+    "cuttings": [],
+    "soil": "loam",
+    "name": "Clover",
+    "region": "orlando",
+    "revision": 15,
+    "day": 8,
+    "phase": "morning",
+    "coins": 234,
+    "beds": [
+      {
+        "id": "plot",
+        "kind": "native",
+        "x": 0,
+        "y": 0,
+        "rotated": false,
+        "width": 4,
+        "height": 2,
+        "watered": false,
+        "plant": null,
+        "living": true,
+        "surface": 2,
+        "seasonal": true,
+        "seedbed": true,
+        "moisture": 2,
+        "plants": [
+          {
+            "xIn": 12,
+            "yIn": 16,
+            "depthIn": 0.5,
+            "seasonal": true,
+            "id": "first",
+            "lotId": "packet",
+            "productId": "cherry-belle-seed",
+            "stage": "sprout",
+            "plantedDay": 2,
+            "progress": 6,
+            "establishment": "emerged",
+            "stressed": 0,
+            "delay": 0,
+            "lower": true,
+            "upper": true,
+            "picks": 0,
+            "heldN": 0,
+            "pauses": 0,
+            "when": "evening",
+            "holeId": "first",
+            "seedIndex": 1,
+            "seedCount": 1,
+            "lightDebt": 0,
+            "heldP": 0,
+            "heldK": 0,
+            "creditN": 0,
+            "lastReason": "The seedbed stayed moist."
+          }
+        ],
+        "fieldDay": 1,
+        "nutrition": {
+          "available": 120,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "phosphorus": {
+          "available": 32,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "potassium": {
+          "available": 56,
+          "roots": 0,
+          "tops": 0,
+          "exported": 0,
+          "added": 0
+        },
+        "routine": {
+          "mode": "assisted",
+          "when": "morning"
+        },
+        "treatment": {
+          "item": "pyrethroid",
+          "targets": ["first"],
+          "day": 8
+        }
+      }
+    ],
+    "orders": [],
+    "lots": [
+      {
+        "id": "packet",
+        "productId": "cherry-belle-seed",
+        "source": "community",
+        "receivedDay": 1,
+        "remaining": 11
+      }
+    ],
+    "journal": [
+      {
+        "day": 1,
+        "commandId": "plot",
+        "type": "build",
+        "text": "Dug a free in-ground patch in plot 1.",
+        "bedId": "plot"
+      },
+      {
+        "day": 1,
+        "commandId": "packet",
+        "type": "claimSeeds",
+        "text": "Picked up a free Cherry Belle packet at the swap box.",
+        "lotId": "packet",
+        "productId": "cherry-belle-seed"
+      },
+      {
+        "day": 1,
+        "commandId": "spray",
+        "type": "purchase",
+        "text": "Ordered Broad-spectrum spray for 16 coins. Due March 21."
+      },
+      {
+        "day": 2,
+        "commandId": "a3",
+        "type": "delivery",
+        "text": "Broad-spectrum spray arrived in the shed."
+      },
+      {
+        "day": 2,
+        "commandId": "first",
+        "type": "plant",
+        "text": "Sowed Cherry Belle in plot 1 at 12″ × 16″ · 0.5″ seed depth. · Evening",
+        "bedId": "plot",
+        "plantingId": "first",
+        "lotId": "packet",
+        "productId": "cherry-belle-seed",
+        "seedIndex": 1,
+        "seedCount": 1,
+        "when": "evening"
+      },
+      {
+        "day": 2,
+        "commandId": "a5",
+        "type": "routine",
+        "text": "Plot 1 · Watering · Assisted · Morning.",
+        "bedId": "plot"
+      },
+      {
+        "day": 2,
+        "commandId": "a6",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "plot",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 5,
+        "commandId": "a8",
+        "type": "establish",
+        "text": "Plot 1 · Cherry Belle at 12″ × 16″ · Germinated below the surface.",
+        "bedId": "plot",
+        "plantingId": "first",
+        "productId": "cherry-belle-seed",
+        "lotId": "packet",
+        "milestone": "germination"
+      },
+      {
+        "day": 6,
+        "commandId": "a10",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "plot",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 7,
+        "commandId": "a11",
+        "type": "water",
+        "text": "Plot 1 · Watered by routine. · Morning",
+        "bedId": "plot",
+        "automatic": true,
+        "applied": 6,
+        "when": "morning",
+        "delivered": 6
+      },
+      {
+        "day": 8,
+        "commandId": "a11",
+        "type": "growth",
+        "text": "Plot 1 · Cherry Belle at 12″ × 16″ · Emerged above the soil.",
+        "bedId": "plot",
+        "plantingId": "first",
+        "productId": "cherry-belle-seed",
+        "lotId": "packet",
+        "milestone": "emergence"
+      },
+      {
+        "day": 8,
+        "commandId": "a12",
+        "type": "inspect",
+        "text": "Plot 1 · Cherry Belle · Practice observation. Small pear-shaped insects cluster under a leaf.",
+        "bedId": "plot",
+        "plantingId": "first",
+        "productId": "cherry-belle-seed",
+        "lotId": "packet"
+      },
+      {
+        "day": 8,
+        "commandId": "a12",
+        "type": "logPlot",
+        "text": "Plot 1 · Logged 1 plant. The surface feels damp.",
+        "bedId": "plot"
+      },
+      {
+        "day": 8,
+        "commandId": "a13",
+        "type": "logPlot",
+        "text": "Plot 1 · My note · Check for visitors after rain.",
+        "bedId": "plot"
+      },
+      {
+        "day": 8,
+        "commandId": "a14",
+        "type": "applyProduct",
+        "text": "Plot 1 · Practice treatment · Broad-spectrum spray on 1 logged plant. Visitors avoid this bed for a week.",
+        "bedId": "plot"
+      }
+    ],
+    "commands": [
+      {
+        "type": "build",
+        "id": "plot",
+        "kind": "native",
+        "x": 0,
+        "y": 0,
+        "rotated": false
+      },
+      {
+        "type": "claimSeeds",
+        "id": "packet"
+      },
+      {
+        "type": "purchase",
+        "id": "spray",
+        "item": "pyrethroid"
+      },
+      {
+        "type": "endDay",
+        "id": "a3"
+      },
+      {
+        "type": "plant",
+        "id": "first",
+        "bedId": "plot",
+        "lotId": "packet",
+        "spot": {
+          "xIn": 12,
+          "yIn": 16,
+          "depthIn": 0.5
+        },
+        "when": "evening"
+      },
+      {
+        "type": "routine",
+        "id": "a5",
+        "bedId": "plot",
+        "routine": {
+          "mode": "assisted"
+        }
+      },
+      {
+        "type": "endDay",
+        "id": "a6"
+      },
+      {
+        "type": "endDay",
+        "id": "a7"
+      },
+      {
+        "type": "endDay",
+        "id": "a8"
+      },
+      {
+        "type": "endDay",
+        "id": "a9"
+      },
+      {
+        "type": "endDay",
+        "id": "a10"
+      },
+      {
+        "type": "endDay",
+        "id": "a11"
+      },
+      {
+        "type": "logPlot",
+        "id": "a12",
+        "bedId": "plot"
+      },
+      {
+        "type": "logPlot",
+        "id": "a13",
+        "bedId": "plot",
+        "note": "Check for visitors after rain."
+      },
+      {
+        "type": "applyProduct",
+        "id": "a14",
+        "bedId": "plot",
+        "item": "pyrethroid"
+      }
+    ]
+  },
+  "checksum": "c47aa240d2dbd95d239f9df00207d71262a5e5c217096a682c64726a7ee77d86"
+}

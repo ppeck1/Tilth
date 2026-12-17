@@ -1,0 +1,55 @@
+/* Each hit area covers its sign and the furniture beneath it. */
+.shed .room {
+  container-type: inline-size;
+}
+.shed .spot {
+  top: 4%;
+  bottom: 30%;
+  width: 20%;
+}
+.shed [data-do='seeds'] {
+  left: 0;
+}
+.shed [data-do='tools'] {
+  left: 20%;
+  top: 9%;
+}
+.shed [data-do='tray'] {
+  left: 40%;
+}
+.shed [data-do='orders'] {
+  left: 60%;
+  top: 9%;
+}
+.shed [data-do='yard'] {
+  left: 80%;
+}
+.shed [data-near='seeds'] [data-do='seeds'] span,
+.shed [data-near='tools'] [data-do='tools'] span,
+.shed [data-near='tray'] [data-do='tray'] span,
+.shed [data-near='orders'] [data-do='orders'] span,
+.shed [data-near='yard'] [data-do='yard'] span {
+  box-shadow:
+    0 0 0 2px #ffcb5f,
+    0 4px #30192599,
+    inset 0 2px #fffadc,
+    inset 0 -3px #eaba71;
+}
+@container (max-width: 685px) {
+  .shed .spot .icon {
+    display: none;
+  }
+  .shed .spot span {
+    padding: 5px 6px;
+    font-size: clamp(12px, 3.5cqw, 18px);
+    border-width: 2px;
+  }
+}
+@container (max-width: 360px) {
+  .shed .spot span {
+    padding: 5px 3px;
+  }
+  .shed [data-do='tray'] span {
+    font-size: 3.15cqw;
+  }
+}

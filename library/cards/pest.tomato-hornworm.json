@@ -1,0 +1,130 @@
+{
+  "version": 2,
+  "id": "pest.tomato-hornworm",
+  "kind": "pest",
+  "revision": 1,
+  "status": "reference",
+  "name": "Tomato hornworm",
+  "scientificName": "Manduca quinquemaculata",
+  "context": {
+    "regions": [],
+    "climate": null,
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "pest": {
+    "feeding": "damage",
+    "naturalEnemies": "wasps",
+    "recheck": "return",
+    "prevention": "hosts"
+  },
+  "claims": [
+    {
+      "id": "markings",
+      "topic": "identification",
+      "text": "A mature tomato hornworm is a large caterpillar with pale V-shaped side markings and a dark horn at its rear.",
+      "source": "compare",
+      "locator": "Appearance",
+      "scope": "Maryland. Newly hatched caterpillars may look different."
+    },
+    {
+      "id": "shape",
+      "topic": "identification",
+      "text": "Look for eight chevrons down each side of a tomato hornworm.",
+      "source": "species",
+      "locator": "Hornworms and Description of the Pest",
+      "scope": "California tomato guide. Species and markings."
+    },
+    {
+      "id": "look",
+      "topic": "observation",
+      "text": "Inspect upper tomato stems where leaves have gone missing. Look below them for dark droppings. A green caterpillar blends into foliage.",
+      "source": "garden",
+      "locator": "Damage caused by tomato hornworms",
+      "scope": "Minnesota home gardens. Damage alone does not establish the cause."
+    },
+    {
+      "id": "tobacco",
+      "topic": "lookalike",
+      "text": "The tobacco hornworm also feeds on tomatoes. Compare its seven diagonal stripes and reddish horn with the tomato hornworm’s markings.",
+      "source": "compare",
+      "locator": "Appearance and Host plants",
+      "scope": "Comparison of mature caterpillars on tomato."
+    },
+    {
+      "id": "damage",
+      "topic": "impact",
+      "text": "Large hornworms can strip leaves from tomato plants and chew into fruit.",
+      "source": "garden",
+      "locator": "Damage caused by tomato hornworms",
+      "scope": "General tomatoes. Susceptibility of a particular cultivar is unknown."
+    },
+    {
+      "id": "wasps",
+      "topic": "interaction",
+      "text": "White structures like grains of rice on the caterpillar can be wasp cocoons. Leave these caterpillars in place so the beneficial wasps can emerge.",
+      "source": "garden",
+      "locator": "Natural enemies can help manage hornworms",
+      "scope": "Parasitized tomato hornworms."
+    },
+    {
+      "id": "return",
+      "topic": "scouting",
+      "text": "In summer, inspect plants twice a week or more. Compare fresh chewing and droppings with your previous visit.",
+      "source": "garden",
+      "locator": "Damage caused by tomato hornworms and How to protect your plants",
+      "scope": "Summer checks in Minnesota gardens."
+    },
+    {
+      "id": "hosts",
+      "topic": "prevention",
+      "text": "Identify nearby weeds that also host hornworms. Removing those plants can limit places for the moths to lay eggs.",
+      "source": "garden",
+      "locator": "Damage caused by tomato hornworms and Change the environment",
+      "scope": "Applies to alternate hosts, including some nightshades."
+    }
+  ],
+  "links": [
+    {
+      "relation": "affects",
+      "target": "plant.italian-roma-bush",
+      "claim": "damage"
+    }
+  ],
+  "trials": [],
+  "unknowns": [
+    "Whether either species is present here.",
+    "Local timing, cultivar susceptibility and yield effects."
+  ],
+  "sources": [
+    {
+      "id": "compare",
+      "kind": "extension",
+      "title": "Tobacco and Tomato Hornworm on Vegetables",
+      "publisher": "University of Maryland Extension",
+      "url": "https://www.extension.umd.edu/resource/tobacco-and-tomato-hornworm-vegetables",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "species",
+      "kind": "extension",
+      "title": "Hornworms · Tomato",
+      "publisher": "University of California Statewide IPM Program",
+      "url": "https://ipm.ucanr.edu/agriculture/tomato/hornworms/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "garden",
+      "kind": "extension",
+      "title": "Tomato hornworms in home gardens",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/tomato-hornworms",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

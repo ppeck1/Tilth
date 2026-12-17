@@ -1,0 +1,230 @@
+{
+  "version": 2,
+  "id": "plant.black-beauty",
+  "kind": "plant",
+  "revision": 1,
+  "status": "reference",
+  "name": "Black Beauty zucchini",
+  "scientificName": "Cucurbita pepo",
+  "context": {
+    "regions": [],
+    "climate": "timing",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": null,
+      "organicMatter": null
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "squash",
+      "type": "type",
+      "breeding": "breeding",
+      "heirloom": "heritage",
+      "engineering": "engineering",
+      "pollination": "pollination",
+      "seedHarvest": "seed-harvest"
+    },
+    "habit": null,
+    "light": "sun",
+    "water": null,
+    "propagation": "sow",
+    "pruning": null,
+    "residue": null,
+    "spacingCm": null,
+    "rowSpacingCm": null,
+    "seedSpacingCm": null,
+    "seedsPerSpot": { "min": 2, "max": 3, "claim": "gap" },
+    "seedDepthCm": { "min": 1.27, "max": 2.54, "claim": "sow" },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": null,
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": null,
+      "keepPerSpot": { "min": 1, "max": 1, "claim": "thin" },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": { "min": 5, "max": 10, "claim": "emerge" },
+    "maturity": null,
+    "responses": [
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "pollination"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "pick"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "type",
+      "topic": "identification",
+      "text": "Summer squash",
+      "source": "packet",
+      "locator": "Product name and variety description",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "breeding",
+      "topic": "identification",
+      "text": "Open-pollinated",
+      "source": "glossary",
+      "locator": "Open Pollinated and Heirloom",
+      "scope": "Black Beauty zucchini · This supplier specifies open pollination unless its packet says hybrid. See the variety listing in the same card."
+    },
+    {
+      "id": "heritage",
+      "topic": "identification",
+      "text": "Heirloom",
+      "source": "packet",
+      "locator": "About this variety",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "engineering",
+      "topic": "identification",
+      "text": "Non-GMO",
+      "source": "packet",
+      "locator": "Product badges above About this variety",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "pollination",
+      "topic": "pollination",
+      "text": "Bees move pollen from male flowers to separate female flowers. Watch for visits to both kinds of bloom.",
+      "source": "bees",
+      "locator": "Squash flowers and vining crops",
+      "scope": "Typical seed-grown garden squash."
+    },
+    {
+      "id": "seed-harvest",
+      "topic": "harvest",
+      "text": "Let summer squash grow far beyond eating size for seed. Look for a hard rind and dry stem. Winter squash usually reaches seed maturity near eating maturity. Seeds can keep maturing after harvest.",
+      "source": "squash",
+      "locator": "Assessing seed maturity and harvesting",
+      "scope": "Typical seed-grown garden squash."
+    },
+    {
+      "id": "cross",
+      "topic": "pollination",
+      "text": "Different varieties of the same squash species can cross. Check the botanical name when keeping a variety separate for seed.",
+      "source": "squash",
+      "locator": "Saving seed and isolation",
+      "scope": "Typical seed-grown garden squash."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "This bush bears glossy dark green zucchini. A female bloom has a tiny squash at its base. Male flowers sit on longer stems.",
+      "source": "packet",
+      "locator": "About this variety and Harvesting",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "Sow ½–1 inch deep.",
+      "source": "packet",
+      "locator": "Plant specs · Seed depth and Growing guide",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "timing",
+      "topic": "climate",
+      "text": "Direct sow after the last expected frost when soil is 70–85°F.",
+      "source": "packet",
+      "locator": "Sow outdoors",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "gap",
+      "topic": "spacing",
+      "text": "Sow 2–3 seeds per mound.",
+      "source": "packet",
+      "locator": "Plant specs · Plant spacing and Thinning",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "Keep one plant per mound when seedlings have three leaves.",
+      "source": "packet",
+      "locator": "Growing guide · Thinning",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a site in full sun.",
+      "source": "packet",
+      "locator": "Plant specs · Sun exposure",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "emerge",
+      "topic": "growth",
+      "text": "The packet estimates 5–10 days until seedlings emerge.",
+      "source": "packet",
+      "locator": "Plant specs · Days to emerge",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    },
+    {
+      "id": "pick",
+      "topic": "harvest",
+      "text": "Cut young zucchini with a little stem attached. Around 6–8 inches long, the fruit still has tender skin and immature seeds.",
+      "source": "packet",
+      "locator": "Growing guide · Harvesting and Plant specs",
+      "scope": "Black Beauty zucchini · Supplier’s description of this variety."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Local timing, soil suitability and seed viability. The packet gives no separate timing for root emergence."
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "Black Beauty Summer Squash Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/black-beauty-summer-squash-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "glossary",
+      "kind": "packet",
+      "title": "Common Gardening Terms",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/blogs/learn/garden-glossary",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "bees",
+      "kind": "extension",
+      "title": "Fruits and vegetables that require pollination",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/pollination/requirements",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "squash",
+      "kind": "seed-library",
+      "title": "Growing Guide · Squash",
+      "publisher": "Seed Savers Exchange",
+      "url": "https://seedsavers.org/grow-squash/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

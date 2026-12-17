@@ -1,0 +1,159 @@
+{
+  "version": 2,
+  "id": "pest.aphids",
+  "kind": "pest",
+  "revision": 2,
+  "status": "reference",
+  "name": "Aphids",
+  "scientificName": null,
+  "context": {
+    "regions": [],
+    "climate": "season",
+    "soil": {
+      "textures": [],
+      "ph": null,
+      "drainage": null,
+      "fertility": "nitrogen",
+      "organicMatter": null
+    }
+  },
+  "pest": {
+    "feeding": "feeding",
+    "naturalEnemies": "predators",
+    "recheck": "follow",
+    "prevention": "arrival"
+  },
+  "claims": [
+    {
+      "id": "shape",
+      "topic": "identification",
+      "text": "Look for clusters of tiny, pear-shaped insects. Most aphids have two short tubes sticking out of the rear of the body.",
+      "source": "aphids",
+      "locator": "Identification",
+      "scope": "General aphid guide from California"
+    },
+    {
+      "id": "leaf",
+      "topic": "observation",
+      "text": "Turn a leaf over and check the underside. Also look for clusters along tender stems and for sticky droplets on leaves.",
+      "source": "aphids",
+      "locator": "Identification, Damage and Monitoring",
+      "scope": "General aphid guide from California"
+    },
+    {
+      "id": "hoppers",
+      "topic": "lookalike",
+      "text": "Leafhoppers can look similar. They usually move away quickly when disturbed, while most aphids stay put.",
+      "source": "aphids",
+      "locator": "Identification",
+      "scope": "General aphid guide from California"
+    },
+    {
+      "id": "feeding",
+      "topic": "impact",
+      "text": "Aphids take sap from plants. Curled leaves can follow, but many established plants tolerate a few aphids.",
+      "source": "aphids",
+      "locator": "In brief and Damage",
+      "scope": "General aphid guide from California"
+    },
+    {
+      "id": "predators",
+      "topic": "interaction",
+      "text": "Check for lady beetles and lacewing larvae near a cluster. Both eat aphids.",
+      "source": "aphids",
+      "locator": "Natural enemies",
+      "scope": "General aphid guide from California"
+    },
+    {
+      "id": "season",
+      "topic": "climate",
+      "text": "Many aphid species cause more damage during warm, mild weather in late spring.",
+      "source": "aphids",
+      "locator": "Monitoring",
+      "scope": "General aphid guide from California"
+    },
+    {
+      "id": "nitrogen",
+      "topic": "soil",
+      "text": "Excess nitrogen fertilizer can favor aphids. A rich bed alone cannot tell you whether they are present.",
+      "source": "aphids",
+      "locator": "Cultural control",
+      "scope": "General aphid guide from California"
+    },
+    {
+      "id": "radish",
+      "topic": "interaction",
+      "text": "Cabbage aphids can feed on radishes.",
+      "source": "hosts",
+      "locator": "Cabbage aphid, plant hosts",
+      "scope": "Utah crop host list, cabbage aphid"
+    },
+    {
+      "id": "tomato",
+      "topic": "interaction",
+      "text": "Tomato is one host of the green peach aphid.",
+      "source": "aphids",
+      "locator": "Table of common aphids, Myzus persicae",
+      "scope": "California host table, green peach aphid"
+    },
+    {
+      "id": "follow",
+      "topic": "scouting",
+      "text": "During rapid growth, turn leaves over at least twice a week. Compare cluster sizes and check for swollen tan aphid shells. They may indicate tiny parasitic wasps at work.",
+      "source": "aphids",
+      "locator": "Monitoring and Biological Control, aphid mummies",
+      "scope": "General aphid scouting, California guidance"
+    },
+    {
+      "id": "arrival",
+      "topic": "prevention",
+      "text": "Look for aphids on incoming transplants before adding them to a bed. Nearby weeds may shelter aphids as well as their natural enemies.",
+      "source": "aphids",
+      "locator": "Cultural Control, checking transplants and nearby weeds",
+      "scope": "Vegetable transplants, California guidance"
+    },
+    {
+      "id": "ants",
+      "topic": "interaction",
+      "text": "Ants can guard aphids against predators. Ant activity is a reason to look more closely, since other insects also produce honeydew.",
+      "source": "aphids",
+      "locator": "Monitoring, ants and honeydew",
+      "scope": "Especially trees and shrubs. Ants alone do not identify the insect."
+    }
+  ],
+  "links": [
+    {
+      "relation": "affects",
+      "target": "plant.cherry-belle",
+      "claim": "radish"
+    },
+    {
+      "relation": "affects",
+      "target": "plant.italian-roma-bush",
+      "claim": "tomato"
+    }
+  ],
+  "trials": [],
+  "unknowns": [
+    "Exact aphid species in a particular cluster.",
+    "Local pressure, cultivar susceptibility and any yield loss in this bed."
+  ],
+  "sources": [
+    {
+      "id": "aphids",
+      "kind": "extension",
+      "title": "Aphids",
+      "publisher": "University of California Statewide IPM Program",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "hosts",
+      "kind": "extension",
+      "title": "Aphids on Vegetables",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/planthealth/research/aphid-pests-on-vegetables",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

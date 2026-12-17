@@ -1,0 +1,74 @@
+.square-zoom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+}
+#panel .square-zoom select {
+  min-width: 0;
+  width: 100%;
+  min-height: 38px;
+  font:
+    600 15px/1.2 'Segoe UI',
+    sans-serif;
+  padding: 5px 6px;
+}
+#panel .square-zoom button {
+  min-height: 38px;
+  padding: 5px 8px 7px;
+  font-size: 16px;
+}
+.square-zoom small {
+  grid-column: 1/-1;
+  text-align: center;
+  font-size: 13px;
+}
+#panel .plot-surface.zoomed {
+  width: min(100%, 42dvh, 340px);
+  max-width: calc(100% - 12px);
+  margin: 24px auto 16px;
+}
+#panel .plot-surface.zoomed .plot-marker[hidden] {
+  display: none;
+}
+#panel .plot-surface.zoomed .plot-marker canvas {
+  bottom: 54%;
+}
+#panel .plot-surface.zoomed button.plot-marker canvas {
+  pointer-events: auto;
+}
+#panel .plot-surface.zoomed .plot-marker[aria-pressed='true'] canvas {
+  filter: drop-shadow(0 0 2px #fff7a1);
+}
+.plot-surface.zoomed .plot-axes {
+  display: none;
+}
+.plot-axes {
+  font:
+    700 12px/1 'Segoe UI',
+    sans-serif;
+  color: #673522;
+  pointer-events: none;
+}
+.plot-axes span {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  translate: -50% 0;
+}
+.plot-axes .row-label {
+  bottom: auto;
+  right: calc(100% + 8px);
+  translate: 0 -50%;
+}
+#panel .sow-bed .plot-surface:not(.zoomed) {
+  margin-top: 20px;
+}
+.plot-picker .plot-surface:not(.zoomed) {
+  cursor: zoom-in;
+}
+@media (max-height: 500px) {
+  #panel .plot-surface.zoomed {
+    width: min(100%, 60dvh);
+  }
+}

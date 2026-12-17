@@ -1,0 +1,386 @@
+{
+  "version": 2,
+  "id": "plant.garden-zinnia",
+  "kind": "plant",
+  "revision": 2,
+  "status": "reference",
+  "name": "Garden Zinnia",
+  "scientificName": "Zinnia elegans",
+  "context": {
+    "regions": [
+      {
+        "id": "columbus",
+        "claim": "ohio-spring"
+      },
+      {
+        "id": "orlando",
+        "claim": "florida-spring"
+      }
+    ],
+    "climate": "season",
+    "soil": {
+      "textures": [
+        {
+          "id": "loam",
+          "claim": "site"
+        }
+      ],
+      "ph": {
+        "min": 5.5,
+        "max": 7.5,
+        "claim": "acidity"
+      },
+      "drainage": "site",
+      "fertility": null,
+      "organicMatter": "site"
+    }
+  },
+  "plant": {
+    "catalog": {
+      "section": "flowers",
+      "type": null,
+      "breeding": null,
+      "heirloom": null,
+      "engineering": null,
+      "pollination": "cross",
+      "seedHarvest": "dry"
+    },
+    "habit": "habit",
+    "light": "sun",
+    "water": "watering",
+    "propagation": "sow",
+    "pruning": "cut",
+    "residue": null,
+    "spacingCm": {
+      "min": 30.48,
+      "max": 30.48,
+      "claim": "groups"
+    },
+    "rowSpacingCm": {
+      "min": 30.48,
+      "max": 45.72,
+      "claim": "rows"
+    },
+    "seedSpacingCm": {
+      "min": 30.48,
+      "max": 30.48,
+      "claim": "groups"
+    },
+    "seedsPerSpot": {
+      "min": 3,
+      "max": 3,
+      "claim": "groups"
+    },
+    "seedDepthCm": {
+      "min": 0.635,
+      "max": 0.635,
+      "claim": "sow"
+    },
+    "seedbed": {
+      "seedQuality": null,
+      "moisture": null,
+      "directSowSoilF": {
+        "value": 70,
+        "comparison": "at-least",
+        "claim": "sow"
+      },
+      "germinationDays": null
+    },
+    "thinning": {
+      "cue": "thin",
+      "heightCm": {
+        "min": 5.08,
+        "max": 5.08,
+        "claim": "thin"
+      },
+      "keepPerSpot": {
+        "min": 1,
+        "max": 1,
+        "claim": "thin"
+      },
+      "method": null
+    },
+    "successionDays": null,
+    "emergenceDays": {
+      "min": 3,
+      "max": 10,
+      "claim": "emergence"
+    },
+    "maturity": {
+      "min": 56,
+      "max": 84,
+      "claim": "flowers",
+      "from": "sowing"
+    },
+    "responses": [
+      {
+        "stage": "vegetative",
+        "factor": "crowding",
+        "claim": "crowding"
+      },
+      {
+        "stage": "flowering",
+        "factor": "heat",
+        "claim": "season"
+      },
+      {
+        "stage": "flowering",
+        "factor": "canopy",
+        "claim": "cut"
+      },
+      {
+        "stage": "flowering",
+        "factor": "pollination",
+        "claim": "cross"
+      },
+      {
+        "stage": "harvest",
+        "factor": "quality",
+        "claim": "dry"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "identity",
+      "topic": "identification",
+      "text": "Common zinnia belongs to the aster family. Its many cultivated forms include cut flowers in a wide range of colors.",
+      "source": "nc",
+      "locator": "Description, opening paragraph",
+      "scope": "Zinnia elegans at species level. Garden Zinnia is a fictional mix."
+    },
+    {
+      "id": "habit",
+      "topic": "growth",
+      "text": "An upright annual can carry successive blooms from summer into fall.",
+      "source": "nc",
+      "locator": "Description, first two paragraphs",
+      "scope": "Zinnia elegans in a garden with cool summers."
+    },
+    {
+      "id": "appearance",
+      "topic": "observation",
+      "text": "Look at the petals around each flower head. Some forms show a single ring and others have several layers.",
+      "source": "florida",
+      "locator": "Characteristics, flower forms",
+      "scope": "Garden zinnias vary by cultivar."
+    },
+    {
+      "id": "ohio-spring",
+      "topic": "region",
+      "text": "Let the weather warm and the danger of frost pass before planting outside.",
+      "source": "ohio",
+      "locator": "ZINNIA, opening gardening advice",
+      "scope": "Clark County, Ohio. A regional cue for Columbus, without an exact date."
+    },
+    {
+      "id": "florida-spring",
+      "topic": "region",
+      "text": "For a spring planting, wait until after the last frost. Give plants room and keep leaves dry to limit disease in humid weather.",
+      "source": "florida",
+      "locator": "Planting and Care, first two paragraphs",
+      "scope": "Florida statewide spring advice, including Orlando."
+    },
+    {
+      "id": "season",
+      "topic": "climate",
+      "text": "Direct sow after frost. Flower production can slow at the hottest part of summer.",
+      "source": "nc",
+      "locator": "Description, planting and flowering",
+      "scope": "Garden zinnia. The response depends on site and climate."
+    },
+    {
+      "id": "site",
+      "topic": "soil",
+      "text": "Choose a bed that drains well, with loam or soil rich in organic matter.",
+      "source": "nc",
+      "locator": "Description, planting site",
+      "scope": "Zinnia elegans in garden soil."
+    },
+    {
+      "id": "acidity",
+      "topic": "soil",
+      "text": "Zinnias prefer a soil pH between 5.5 and 7.5.",
+      "source": "umn",
+      "locator": "Growing outdoors, site selection",
+      "scope": "General zinnia preference, without a measured yield response."
+    },
+    {
+      "id": "sun",
+      "topic": "light",
+      "text": "Choose a spot in full sun.",
+      "source": "nc",
+      "locator": "Description, planting site",
+      "scope": "Zinnia elegans planted outdoors."
+    },
+    {
+      "id": "watering",
+      "topic": "water",
+      "text": "For established plants, check the top inch or two of soil. When it feels dry, water at the base so leaves stay dry.",
+      "source": "umn",
+      "locator": "Feeding and watering",
+      "scope": "Plants growing in a bed. Sprouting seeds need separate attention."
+    },
+    {
+      "id": "sow",
+      "topic": "propagation",
+      "text": "For direct sowing, wait for soil at least 70°F and cover seed with ¼ inch of soil.",
+      "source": "umn",
+      "locator": "Growing outdoors, direct seeding",
+      "scope": "Outdoor zinnia seed. A sowing guideline, without a success rate."
+    },
+    {
+      "id": "groups",
+      "topic": "spacing",
+      "text": "Sow a group of three seeds every 12 inches. Leave one plant per group after thinning.",
+      "source": "packet",
+      "locator": "Planting details, Seed Spacing and Thinning",
+      "scope": "California Giants Blend packet example. Other mixes can differ."
+    },
+    {
+      "id": "rows",
+      "topic": "spacing",
+      "text": "For multiple rows, allow 12 to 18 inches between rows.",
+      "source": "clemson",
+      "locator": "Spacing & Air Circulation",
+      "scope": "Outdoor zinnias. Adjust for the cultivar and airflow."
+    },
+    {
+      "id": "thin",
+      "topic": "thinning",
+      "text": "At 2 inches tall, thin each group to one seedling.",
+      "source": "packet",
+      "locator": "Planting details, Thinning",
+      "scope": "California Giants Blend packet example. Other mixes can differ."
+    },
+    {
+      "id": "emergence",
+      "topic": "growth",
+      "text": "Seedlings may appear in 3 to 10 days.",
+      "source": "packet",
+      "locator": "Plant specs, Days to emerge",
+      "scope": "California Giants Blend packet example. Other mixes can differ."
+    },
+    {
+      "id": "flowers",
+      "topic": "harvest",
+      "text": "Expect the first blooms roughly 8 to 12 weeks after direct sowing. Seed ripening comes later.",
+      "source": "clemson",
+      "locator": "Direct sowing, time to bloom",
+      "scope": "General flowering interval for zinnias, independent of the game clock."
+    },
+    {
+      "id": "cut",
+      "topic": "pruning",
+      "text": "When cutting a flower, leave a leafy section of stem to support new growth. Removing faded blooms can prolong flowering.",
+      "source": "florida",
+      "locator": "Planting and Care, cutting flowers",
+      "scope": "Garden zinnias with growing time left."
+    },
+    {
+      "id": "crowding",
+      "topic": "impact",
+      "text": "Crowding makes disease more likely. Give the foliage room to dry.",
+      "source": "florida",
+      "locator": "Planting and Care, spacing and foliage",
+      "scope": "Zinnias grown in humid weather."
+    },
+    {
+      "id": "visitors",
+      "topic": "pollination",
+      "text": "Bees and butterflies visit zinnias.",
+      "source": "nc",
+      "locator": "Wildlife Value",
+      "scope": "Zinnia elegans. A sighting cannot establish seed set."
+    },
+    {
+      "id": "rewards",
+      "topic": "pollination",
+      "text": "Check the cultivar when planting for visitors. Some zinnias produce little or no pollen or nectar.",
+      "source": "umn",
+      "locator": "Good to know, attracting pollinators",
+      "scope": "Varies with selection and flower type."
+    },
+    {
+      "id": "cross",
+      "topic": "pollination",
+      "text": "Zinnias can cross-pollinate. Seed from a mixed planting may grow into plants that differ from the seed parent.",
+      "source": "uc",
+      "locator": "Page 6, Zinnia elegans",
+      "scope": "Seed saving without varietal isolation."
+    },
+    {
+      "id": "dry",
+      "topic": "harvest",
+      "text": "For seed, let the head turn brown and dry. Once it is completely dry, break it apart and separate seeds from chaff.",
+      "source": "uc",
+      "locator": "Page 6, Zinnia elegans",
+      "scope": "Zinnia elegans. Dry appearance alone cannot verify viability."
+    }
+  ],
+  "links": [],
+  "trials": [],
+  "unknowns": [
+    "Garden Zinnia is a fictional open-pollinated mix. The example packet describes California Giants Blend.",
+    "Actual days to dry seed, seed yield per head, germination rate and offspring color remain unknown.",
+    "Local disease risk and visitor effects on seed set have no measured values here."
+  ],
+  "sources": [
+    {
+      "id": "nc",
+      "kind": "extension",
+      "title": "Zinnia elegans",
+      "publisher": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zinnia-elegans/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "umn",
+      "kind": "extension",
+      "title": "Zinnia",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "ohio",
+      "kind": "extension",
+      "title": "Blades and Blooms, February 2016",
+      "publisher": "Ohio State University Extension, Master Gardeners of Clark County",
+      "url": "https://clark.osu.edu/sites/clark/files/imce/Program_Pages/MasterGardener/BBNewsletters/2016/February2016B%26B.pdf#page=6",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "florida",
+      "kind": "extension",
+      "title": "Zinnia",
+      "publisher": "University of Florida IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/zinnia/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "packet",
+      "kind": "packet",
+      "title": "California Giants Blend Zinnia Seeds",
+      "publisher": "Botanical Interests",
+      "url": "https://www.botanicalinterests.com/products/california-giants-zinnia-seeds",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "clemson",
+      "kind": "extension",
+      "title": "How to Grow Zinnias: The Best Varieties & Care Tips",
+      "publisher": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/how-to-grow-zinnias-the-best-varieties-care-tips/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "id": "uc",
+      "kind": "extension",
+      "title": "Seed Saving Instructions",
+      "publisher": "University of California Agriculture and Natural Resources",
+      "url": "https://class.ucanr.edu/sites/default/files/2025-03/UCANR_387072.pdf#page=6",
+      "accessed": "2026-12-16"
+    }
+  ]
+}
