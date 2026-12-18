@@ -10,7 +10,11 @@
 
 </div>
 
-A zinnia you never planted is growing in Plot 6. Before you pull it, check its parent. It might be the first thing last summer left you.
+In the Living Garden demo, a zinnia you never planted has turned up in Plot 6. Before you pull it, see if you can trace it back to the parent flower.
+
+For a shorter visit, choose **Visit Demo** and open **Plot 5**. Harvest a radish and compare what you picked with what you can sell. Your saved garden waits for you while you experiment.
+
+[Play in the browser](https://ppeck.me/games/tilth/play/) · [Open the garden wiki](https://ppeck.me/games/tilth/wiki/) · [See how the game weighs a harvest](https://github.com/ppeck1/Tilth/blob/main/src/core/harvest.ts)
 
 **Tilth** is a single-player browser game about keeping a garden over many seasons. Choose a patch of soil in Columbus, Ohio or Orlando, Florida. Set each seed's depth, decide which seedlings to keep, and come back after winter to see what carried over. Your garden waits for you. Time moves only when you choose **End day**.
 
